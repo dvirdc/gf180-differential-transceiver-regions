@@ -1,0 +1,61 @@
+{
+  "description": "Wide central counter band; SPI/snapshot above, PHY/TX/RX/BIST below, clock support centrally besidePHY. All81rowlevels,1.68umverticalwellclearancechannels.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        184.8,
+        215.6,
+        346.08,
+        321.44
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        0.56,
+        215.6,
+        183.12,
+        321.44
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        0.56,
+        125.44,
+        346.08,
+        215.6
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        224,
+        3.92,
+        346.08,
+        125.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        74.48,
+        137.2,
+        125.44
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        138.88,
+        3.92,
+        222.32,
+        78.4
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        138.88,
+        82.32,
+        222.32,
+        125.44
+      ]
+    }
+  }
+}

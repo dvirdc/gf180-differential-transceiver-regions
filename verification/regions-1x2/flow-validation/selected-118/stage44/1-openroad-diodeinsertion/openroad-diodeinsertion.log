@@ -1,0 +1,35 @@
+Reading timing models for corner nom_tt_025C_3v30…
+Reading timing library for the 'nom_tt_025C_3v30' corner at '/pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib'…
+Reading timing library for the 'nom_tt_025C_3v30' corner at '/pdk/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_3v30.lib'…
+Reading OpenROAD database at '/work/physical/runs/regions_118/42-openroad-repairdesignpostgrt/tt_um_dvirdc_gf180_diff8.odb'…
+Reading design constraints file at '/work/physical/signoff.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ functional_pre_grt_repair_antennas gf180mcu_fd_sc_mcu7t5v0__antenna -iterations 3 -ratio_margin 10
+[INFO GRT-0012] Found 8 antenna violations.
+[INFO GRT-0302] Inserted 4 jumpers for 4 nets.
+[INFO GRT-0012] Found 4 antenna violations.
+[INFO GRT-0015] Inserted 4 diodes.
+[INFO GRT-0012] Found 0 antenna violations.
+FUNCTIONAL_PRE_GRT_ANTENNA_REPAIR preserved 3872 originals; assigned 4 new diodes; restored 7 fence links; all row rectangles unchanged.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+phy matched with phy
+[INFO ODB-0403] 16 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Macro                                     1    8125.00
+  Endcap cell                             300    1317.12
+  Tap cell                                640    2809.86
+  Antenna cell                              4      17.56
+  Tie cell                                 32     280.99
+  Buffer                                    9     118.54
+  Clock buffer                            175    3073.28
+  Timing Repair Buffer                     93    3639.64
+  Inverter                                169    1497.13
+  Clock inverter                           42     803.44
+  Clock gate cell                          16     983.45
+  Sequential cell                         598   42988.60
+  Multi-Input combinational cell         1797   33134.35
+  Total                                  3876   98788.96
+Writing OpenROAD database to '/work/physical/runs/regions_118/44-openroad-repairantennas/1-openroad-diodeinsertion/tt_um_dvirdc_gf180_diff8.odb'…
+Writing layout to '/work/physical/runs/regions_118/44-openroad-repairantennas/1-openroad-diodeinsertion/tt_um_dvirdc_gf180_diff8.def'…

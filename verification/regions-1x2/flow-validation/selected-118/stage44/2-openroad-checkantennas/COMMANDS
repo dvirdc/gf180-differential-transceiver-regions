@@ -1,0 +1,1 @@
+openroad -exit -threads 4 -no_splash -metrics /work/physical/runs/regions_118/44-openroad-repairantennas/2-openroad-checkantennas/or_metrics_out.json /nix/store/9k9an9gig3wy8psajmpm2c6pzl9qkiv1-python3-3.13.13-env/lib/python3.13/site-packages/librelane/scripts/openroad/antenna_check.tcl

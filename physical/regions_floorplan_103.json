@@ -1,0 +1,61 @@
+{
+  "description": "Measured CTS-aware1x2 pack: TX9rows,RX8,BIST19,SPI23; counters48/snapshot32; one-site sides and staggered channels.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        0.56,
+        231.28,
+        190.4,
+        321.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        78.4,
+        190.4,
+        113.68
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        0.56,
+        117.6,
+        190.4,
+        148.96
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        152.88,
+        190.4,
+        227.36
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        191.52,
+        3.92,
+        346.08,
+        192.08
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        191.52,
+        196,
+        346.08,
+        321.44
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        136.64,
+        3.92,
+        190.4,
+        74.48
+      ]
+    }
+  }
+}

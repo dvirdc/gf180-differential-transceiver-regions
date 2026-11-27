@@ -1,0 +1,61 @@
+{
+  "description": "1x2 balanced islands with one added TX/RX row recovered by moving the unchanged PHY down3.92um; RX widened for observed hold-repair buffers.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        0.56,
+        231.28,
+        190.4,
+        321.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        74.48,
+        95.2,
+        145.04
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        96.32,
+        74.48,
+        183.68,
+        145.04
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        148.96,
+        183.68,
+        227.36
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        184.8,
+        3.92,
+        346.08,
+        192.08
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        191.52,
+        196,
+        346.08,
+        321.44
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        136.64,
+        3.92,
+        183.68,
+        74.48
+      ]
+    }
+  }
+}

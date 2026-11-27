@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archive a fully checked physically partitioned 2x2 candidate into a NEW build directory only.
+"""Archive a fully checked physically partitioned 1x2 or 2x2 candidate into a NEW build directory only.
 
 This is a local artifact/evidence bundle, not promotion of root release files,
 remote CI attestation, or shuttle submission. All original reports and hashes
@@ -8,14 +8,14 @@ are retained. The verified 1x2 release and its verification tree are untouched.
 from pathlib import Path
 import argparse, gzip, json, shutil, sys, tempfile
 from audit_regions_candidate import (ROOT, TOP, REVISION, require, load, sha,
-    one, relative, check_hashes, bound_hashes, actual_path, write_json, audit)
+    one, relative, check_hashes, bound_hashes, actual_path, write_json, audit, FRAMES)
 
 
 def validate(run, candidate, rtl_path, actual_mapped_path):
     evidence = candidate/'physical-audit'
     check_hashes(load(evidence/'manifest.json'), evidence)
     physical = load(evidence/'summary.json')
-    require(physical.get('passed') is True and physical.get('frame') == '2x2', 'Region candidate physical audit has not passed')
+    require(physical.get('passed') is True and physical.get('frame') in FRAMES, 'Region candidate physical audit has not passed')
     require(physical['run'] == run.name, 'Region candidate audit describes another run')
     check_hashes(physical['candidate_sha256'], candidate)
     check_hashes(physical['source_input_sha256'], ROOT)
@@ -51,7 +51,7 @@ def package(run,candidate,output,physical,digital):
     require(not output.is_relative_to(candidate) and not candidate.is_relative_to(output), 'Output and candidate must be separate directories')
     root_before={relative(p):sha(p) for p in [ROOT/'PROVENANCE.json',ROOT/'info.yaml',ROOT/'gds'/(TOP+'.gds'),ROOT/'gds'/(TOP+'.v'),ROOT/'lef'/(TOP+'.lef')]}
     with tempfile.TemporaryDirectory(prefix='regions-package-',dir=ROOT/'build') as tmp:
-        stage=Path(tmp); evidence=stage/'verification/regions-2x2'; evidence.mkdir(parents=True)
+        stage=Path(tmp); evidence=stage/('verification/regions-'+physical['frame']); evidence.mkdir(parents=True)
         index={}
         def copy(p,rel,compress=False):
             p=p.resolve();dest=evidence/rel;dest.parent.mkdir(parents=True,exist_ok=True)
@@ -143,12 +143,12 @@ def package(run,candidate,output,physical,digital):
             p=candidate/name;dest=stage/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
         write_json(evidence/'archive-index.json',index)
         summary={'passed':True,'status':'LOCAL_REGIONS_GATES_PASSED','target':'ttgf26e','pdk_revision':REVISION,
-            'run':relative(run),'frame':'2x2','die_um':[711.2,325.36],'analog_pins':4,'gds_sha256':physical['final_gds_sha256'],
+            'run':relative(run),'frame':physical['frame'],'die_um':physical['die_um'],'analog_pins':4,'gds_sha256':physical['final_gds_sha256'],
             'rtl_tests':44,'actual_synthesis_functional_tests':44,'routed_tests_each_mode':44,
             'timing_corners':9,'clocked_FFs':598,'native_ICGs':16,'analog_loaded_cases':60,'analog_bit_decisions':7200,'official_precheck_tests':12,
             'publication':'Isolated local artifact/evidence bundle only. No root files, repository state or remote settings changed.',
             'limitations':physical['notes']+physical['compact_analog']['limitations'],
-            'remaining':['Promote a reviewed separate 2x2 regions release with matching docs, canonical macro/rebuild instructions and source manifest.','Verify GitHub artifact/Docs/precheck workflows at the promoted exact commit.','Shuttle integration, post-fill electrical, board/package and silicon qualification.']}
+            'remaining':['Promote a reviewed separate '+physical['frame']+' regions release with matching docs, canonical macro/rebuild instructions and source manifest.','Verify GitHub artifact/Docs/precheck workflows at the promoted exact commit.','Shuttle integration, post-fill electrical, board/package and silicon qualification.']}
         write_json(evidence/'summary.json',summary)
         hashes={str(p.relative_to(stage)):sha(p) for p in stage.rglob('*') if p.is_file()}
         write_json(stage/'PROVENANCE.json',{'schema':1,'status':'LOCAL_REGIONS_GATES_PASSED','bundle_only':True,

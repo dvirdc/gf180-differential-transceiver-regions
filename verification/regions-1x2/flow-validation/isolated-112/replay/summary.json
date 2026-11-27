@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "stage": "/work/physical/runs/regions_112/44-openroad-repairantennas/1-openroad-diodeinsertion",
+  "native_command": "repair_antennas gf180mcu_fd_sc_mcu7t5v0__antenna -iterations 3 -ratio_margin 10",
+  "pinned_openroad": "dcf36133a369abc8f3c5e5738cd4d82e4903c0e0",
+  "native_source": "https://github.com/The-OpenROAD-Project/OpenROAD/blob/dcf36133a369abc8f3c5e5738cd4d82e4903c0e0/src/grt/src/RepairAntennas.cpp#L134-L226",
+  "state_out": "/work/build/pregrt-antenna-replay-112-v2/step/state_out.json",
+  "inputs_unchanged": true
+}

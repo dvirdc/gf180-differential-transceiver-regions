@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "written": false,
+  "run": "regions_118",
+  "final_gds_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a"
+}
+{
+  "passed": true,
+  "scope": "Read-only independent release/archive verification plus strict selected-candidate audit replay; no root promotion or CI/shuttle attestation.",
+  "release": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-release",
+  "release_provenance_sha256": "211645b245785ad6689a3074fd25e3a8e07a5c209b4365191c0a64e0447cf9b8",
+  "archive_index_sha256": "fe74ad2ed6dc623e456725147f9252b33efe956ad94ae17eb0407acb513af584",
+  "evidence_file_count": 1955,
+  "archive_payload_count": 1948,
+  "gzip_payload_count": 63,
+  "total_release_bytes": 63660787,
+  "complete_release_inventory_and_hashes_verified": true,
+  "all_archive_source_bytes_and_gzip_round_trips_verified": true,
+  "strict_package_validate_replay_matches_selected_audit": true,
+  "selected_candidate_artifacts_identical": true,
+  "final_gds_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+  "original_prelaunch_receipt_sha256": "69a0ca7dc4c685b34a03122afb11114cad7b19fdb6d2f245970b94af43a2d2dd",
+  "historical_input_exceptions": [],
+  "checked_script_sha256": {
+    "scripts/audit_regions_candidate.py": "af22e713d35444a62319d5f627067a28240c538ac562c15e3044ee4bcb9c1c54",
+    "scripts/package_regions_candidate.py": "7f98af3c2808037368fe3f65728687490c535d8a3422f45048f8b1ab26c77773"
+  },
+  "inputs_before": {
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-release/PROVENANCE.json": "211645b245785ad6689a3074fd25e3a8e07a5c209b4365191c0a64e0447cf9b8",
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-release/verification/regions-1x2/archive-index.json": "fe74ad2ed6dc623e456725147f9252b33efe956ad94ae17eb0407acb513af584",
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/audit_regions_candidate.py": "af22e713d35444a62319d5f627067a28240c538ac562c15e3044ee4bcb9c1c54",
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/package_regions_candidate.py": "7f98af3c2808037368fe3f65728687490c535d8a3422f45048f8b1ab26c77773"
+  },
+  "inputs_after": {
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-release/PROVENANCE.json": "211645b245785ad6689a3074fd25e3a8e07a5c209b4365191c0a64e0447cf9b8",
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-release/verification/regions-1x2/archive-index.json": "fe74ad2ed6dc623e456725147f9252b33efe956ad94ae17eb0407acb513af584",
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/audit_regions_candidate.py": "af22e713d35444a62319d5f627067a28240c538ac562c15e3044ee4bcb9c1c54",
+    "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/package_regions_candidate.py": "7f98af3c2808037368fe3f65728687490c535d8a3422f45048f8b1ab26c77773"
+  },
+  "inputs_unchanged": true,
+  "limits": [
+    "Package intentionally omits analog wave.dat files while preserving their hashes; full fresh replay needs original toolchain, PDK and workspace inputs.",
+    "Root docs, canonical selected configuration, macro/rebuild instructions and source manifest require consistent promotion.",
+    "Any supplemental evidence copied into the final release must be added to its final hash manifest."
+  ]
+}

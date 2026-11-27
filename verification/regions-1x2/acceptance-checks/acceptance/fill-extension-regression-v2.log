@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "written": false,
+  "run": "regions_06",
+  "final_gds_sha256": "b7424df0f43129673d7b9ebcc0f8c98a385a4f5eae81935188ef7f78f128d64c"
+}
+{
+  "python_syntax": "passed",
+  "both_pinned_frames_accepted": true,
+  "negative_frame_cases": [
+    {
+      "case": "1x2 template with 2x2 dimensions",
+      "reason": "Official frame and die dimensions disagree"
+    },
+    {
+      "case": "2x2 template with 1x2 dimensions",
+      "reason": "Official frame and die dimensions disagree"
+    },
+    {
+      "case": "unknown frame",
+      "reason": "Unsupported or misplaced official frame"
+    },
+    {
+      "case": "known basename outside pinned path",
+      "reason": "Unsupported or misplaced official frame"
+    },
+    {
+      "case": "changed 1x2 template bytes",
+      "reason": "Wrong official 1x2 frame bytes"
+    }
+  ],
+  "existing_2x2_full_audit_and_package_validation": "passed with exact unchanged physical summary",
+  "existing_2x2_final_gds_sha256": "b7424df0f43129673d7b9ebcc0f8c98a385a4f5eae81935188ef7f78f128d64c",
+  "source_sha256": {
+    "scripts/audit_regions_candidate.py": "af22e713d35444a62319d5f627067a28240c538ac562c15e3044ee4bcb9c1c54",
+    "scripts/package_regions_candidate.py": "7f98af3c2808037368fe3f65728687490c535d8a3422f45048f8b1ab26c77773"
+  }
+}

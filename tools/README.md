@@ -24,7 +24,7 @@ The working Mac reused an already built image by adding the local `gf26e-eda:loc
 
 ## Macro staging and region implementation
 
-The selected flow is `GF180RegionsClassic`, registered by `tools/gf180_regions_flow.py`. It preserves pinned balanced-clock synthesis, then creates functional placement regions and cut-row islands. The selected configuration is `physical/regions_06.json`; rectangles are in `physical/regions_floorplan_03.json`. `physical/integrated.json` is the promoted release copy of the selected config.
+The selected flow is `GF180RegionsClassic`, registered by `tools/gf180_regions_flow.py`. It preserves pinned balanced-clock synthesis, then creates functional placement regions and cut-row islands. The selected configuration is `physical/regions_118.json`; rectangles are in `physical/regions_floorplan_116.json`. `physical/integrated.json` is the release copy of the selected configuration; a fresh implementation should use the explicit numbered config above.
 
 On a fresh clone:
 
@@ -33,23 +33,25 @@ python3 experiments/compact-phy/check_package.py
 mkdir -p build/physical/phy
 cp experiments/compact-phy/selected/gf180_diff_phy.gds experiments/compact-phy/selected/gf180_diff_phy.lef build/physical/phy/
 python3 scripts/test_rtl.py
-export GF_RUN=regions_06
-python3 tools/run_regions_trial.py "$GF_RUN" --reason 'Reproduce selected separated 2x2 layout'
+export GF_RUN=regions_118
+python3 tools/run_regions_trial.py "$GF_RUN" --reason 'Reproduce selected compact 1x2 regional layout'
 ```
 
-The launcher records exact prelaunch hashes and commands, snapshots inputs and refuses to overwrite a run or receipt. If `regions_06` already exists, choose an unused numeric tag and copy the selected config to that matching filename:
+The launcher binds the selected config's actual frame, map, macro, RTL and SDC inputs, records immutable prelaunch hashes/commands and refuses to overwrite run, receipt, snapshot, log or result paths. For a fresh repeat, choose an unused numeric tag and copy the selected config to its matching filename:
 
 ```sh
-cp physical/regions_06.json physical/regions_07.json
-export GF_RUN=regions_07
-python3 tools/run_regions_trial.py "$GF_RUN" --reason 'Fresh repeat of selected separated 2x2 layout'
+cp physical/regions_118.json physical/regions_201.json
+export GF_RUN=regions_201
+python3 tools/run_regions_trial.py "$GF_RUN" --reason 'Fresh repeat of selected compact 1x2 regional layout'
 ```
 
-Do not overwrite existing config/run/evidence paths. Original selected receipts cannot serve as a new run's prelaunch snapshot.
+Do not overwrite existing config/run/evidence paths. Original selected receipts cannot serve as a new run's prelaunch snapshot. Continuations must use the launcher's complete recorded initial-state/phase mechanism.
 
-Selected macro GDS SHA-256 is `8d7696a723315a539f7b4901cae311f87cca9b35516c7dda7cf917dba3faca2b`; LEF SHA-256 is `334a0c0fe722d1ff21fc40b0cbc3aa7c6436c3a4579e08634cf80b372ebfd3fb`. Stage these immutable views. `analog/layout/` and the original `scripts/route_phy.py` describe the larger historical macro. Independent regeneration is available through `experiments/compact-phy/generate.py` and `compare_regenerated.py`; the comparison verifies geometry, labels, hierarchy and LEF while tolerating GDS timestamps.
+Selected macro GDS SHA-256 is `8d7696a723315a539f7b4901cae311f87cca9b35516c7dda7cf917dba3faca2b`; LEF SHA-256 is `334a0c0fe722d1ff21fc40b0cbc3aa7c6436c3a4579e08634cf80b372ebfd3fb`. Stage these immutable views. The integrated macro location is (7.36, 4.0) µm; moving the hard macro does not regenerate or resize its devices. `analog/layout/` and the original `scripts/route_phy.py` describe the larger historical macro. Independent regeneration uses `experiments/compact-phy/generate.py` and `compare_regenerated.py`; comparison verifies geometry, labels, hierarchy and LEF while tolerating GDS timestamps.
 
-Signals route on Metal1–Metal4 and clocks on Metal2–Metal4. A connected Metal3/Metal4 PDN bridges the islands. Keep `DECAP_CELLS=[]`: post-route decap insertion would add internal Metal1 after routing. Native spacer fillers and taps remain. Keep `SYNTH_ARITH_TREE=false`, the balanced ICG driver, the unchanged SDC and all acceptance checks. The 0.5 ns GRT hold-repair margin is a repair target; signoff timing requirements are unchanged.
+Signals route on Metal1–Metal4 and clocks on Metal2–Metal4. A connected Metal3/Metal4 PDN uses 4 µm macro halos and a 78.4 µm horizontal bridge pitch. One-site side margins recover 1,778.112 µm² versus the original six-site margins; the official template supplies unchanged pins/die bounds, while native floorplanning creates the requested core rows. Map 116 uses 1.68 µm vertical channels, a 23-row central counter band, 28-row upper SPI/snapshot regions and 150 initial row segments across all 81 row levels. Its counter band meets neighboring horizontal boundaries; do not assume an empty row gap between every region. Keep `DECAP_CELLS=[]`, ordinary spacer fillers/taps, `SYNTH_ARITH_TREE=false`, balanced ICG synthesis, the unchanged SDC and all acceptance checks.
+
+`REGIONS_DISABLE_PIN_DENSITY_ADJUST=true` disables only optional initial GPL pin-density inflation through a guarded native flag. Routability-driven placement, legalization and signoff remain enabled. `GRT_DESIGN_REPAIR_MAX_CAP_PCT=50` triggers native capacitance repair at 50% of the unchanged library limit. The zero GRT hold-repair target removes only optional extra repair slack; post-CTS and post-global-route repair remain enabled. The 0.25 ns setup/hold uncertainty and 0.95/1.05 derates remain unchanged, and all nine corners must still meet setup/hold/slew/cap limits. M2/M3 global-route capacity adjustments are 0.1; Metal1/Metal4 remain unadjusted.
 
 ## Digital and loaded-macro regressions
 
@@ -76,52 +78,76 @@ Macro PEX SHA-256: `ee74a90df3bf9bd87540dffaa534551a89b7cf249a9c2220b68f6590dcb2
 
 ## Export, fill and check a routed candidate
 
-Inspect the complete raw run. Routing, antenna, placement, power, full LVS and all nine extracted timing corners must pass; only DCF.1a density findings may remain for additive COMP fill. Use fresh output paths:
+The selected raw `regions_118` run passed routing, antenna, power, LVS and all nine extracted setup/hold/capacitance/slew corners. It retained one `DCF.1a` finding. Preserve that raw outcome and export to a fresh directory:
 
 ```sh
 GF_OFFICIAL=build/${GF_RUN}-candidate
+GF_CLOSURE=build/${GF_RUN}-comp-closure
 GF_TOP=tt_um_dvirdc_gf180_diff8
 python3 tools/run_librelane.py --precheck-python /work/scripts/export_candidate.py "/work/physical/runs/$GF_RUN" "/work/$GF_OFFICIAL"
 mkdir "$GF_OFFICIAL/unfilled"
 mv "$GF_OFFICIAL/gds/$GF_TOP.gds" "$GF_OFFICIAL/unfilled/$GF_TOP.gds"
 python3 tools/run_eda.py python3 scripts/fill_wrapper_comp.py "$GF_OFFICIAL/unfilled/$GF_TOP.gds" "$GF_OFFICIAL/gds/$GF_TOP.gds"
+python3 scripts/verify_integrated.py "physical/runs/$GF_RUN" "$GF_OFFICIAL"
 python3 tools/run_precheck.py "$GF_OFFICIAL/gds/$GF_TOP.gds"
 ```
 
-For the selected geometry, this intermediate precheck returns nonzero: 11 tests pass and the DRC test reports the single documented DCF.1a marker. Preserve that result. The official algorithm added 6,525 µm² of dummy COMP but applies a 26 µm exclusion at the project extent; the remaining window lies inside the project tile. The reusable closure helper accepts only this exact bounded marker and matching source/report hashes. Stop if the intermediate failure differs.
+For the selected exact 118 export, official COMP-only fill added 825 µm² in 33 squares; full LVS passed, but the first precheck returned one `DCF.1a` error. That failure is preserved in `build/regions_118-candidate` and its archived evidence. The narrowly bounded custom closure below adds one 5 × 5 µm square at (24.0, 43.2)–(29.0, 48.2) µm on layer 22/4. It uses the actual residual marker and all material/well keepouts; the official algorithm, decks and actual die-scribe rules remain unchanged. The official 26 µm chip-scribe exclusion is retained in the official stage, and whole-shuttle integration remains separate.
+
+These helpers accept only the exact recorded 118 raw/official GDS bytes, frame and marker. A fresh place-and-route run can differ in timestamps or geometry and requires its own reviewed closure and fresh qualification. Do not rewrite expected hashes to bypass the guard. The accepted byte-bound chain and raw/intermediate sources are retained under `verification/regions-1x2/fill-chain/`; restore them to their recorded repository-relative paths when replaying that chain in a fresh checkout.
+
+After confirming the exact source bindings, use a fresh closure root:
 
 ```sh
-GF_CLOSURE=build/${GF_RUN}-tile-closure
-python3 tools/run_eda.py python3 scripts/close_regions_comp.py "$GF_OFFICIAL" "$GF_CLOSURE"
+python3 tools/run_eda.py python3 scripts/close_compact_regions_comp.py "$GF_OFFICIAL" "$GF_CLOSURE" --check-only --guard-tests
+python3 tools/run_eda.py python3 scripts/verify_compact_regions_fill_chain.py --guard-tests "$GF_OFFICIAL"
+python3 tools/run_eda.py python3 scripts/close_compact_regions_comp.py "$GF_OFFICIAL" "$GF_CLOSURE"
+python3 tools/run_eda.py python3 scripts/verify_compact_regions_fill_chain.py "$GF_CLOSURE"
 GF_CANDIDATE=$GF_CLOSURE/candidate
-python3 tools/run_eda.py python3 scripts/verify_regions_fill_chain.py "$GF_CLOSURE"
 python3 scripts/verify_integrated.py "physical/runs/$GF_RUN" "$GF_CANDIDATE"
 python3 tools/run_precheck.py "$GF_CANDIDATE/gds/$GF_TOP.gds"
 ```
 
-The closure output root must not exist. The custom second stage adds one 5 × 5 µm square at (156.8, 16)–(161.8, 21) µm on the unchanged official staggered lattice, for a total of 6,550 µm² in 284 regions. It does not edit the official algorithm or DRC rules. Its before/after input manifests and summary live in `$GF_CLOSURE`; the candidate preserves the original official-filled GDS and fill receipts. The independent proof helper writes `$GF_CLOSURE/chain-proof.json` and refuses to overwrite existing proof evidence.
+The independent chain proof checks official additions of 825 µm², custom additions of 25 µm² and the combined 850 µm². No dummy-COMP is removed; every other layer region, transformed label and tile boundary remains unchanged. The selected final GDS passes fresh full transistor/resistor LVS with the PHY included and all 12 unchanged official prechecks. The older `close_regions_comp.py` / `verify_regions_fill_chain.py` pair belongs to the historical 2×2 layout and is not used here.
 
-The exporter binds the actual GDS/LEF and preserves geometry while converting paths to polygons and selecting official pin rectangles. Both fill stages permit only layer 22/4 additions. Independent combined comparisons prove every other mask region, label and boundary unchanged. Final extraction/LVS receipts bind all circuit, library, Tcl and technology inputs before and after execution. All 12 unchanged official prechecks must pass on the exact final GDS, LEF, netlist and metadata. A reproduced GDS can differ in timestamp bytes; its own hash and fresh checks must be recorded.
+The exporter binds actual GDS/LEF/source paths and the exact pinned frame. Final extraction/LVS receipts bind circuit, library, Tcl and technology inputs before and after execution. A replayed GDS can differ in timestamp bytes and must retain its own hash and fresh checks; it does not silently replace the qualified artifact.
 
 ## Clock, region and release audits
 
-Use the unique completed `*-openroad-stapostpnr` step and a fresh clock-audit directory. In this pinned flow the STA and final region-audit stages are numbered 58 and 60; verify those exact named directories exist:
+Use the unique completed `*-openroad-stapostpnr` and `*-odb-auditfunctionalregions` steps, not an earlier trial's reports. Identify their directories before running the commands; step numbering can change:
 
 ```sh
+GF_STA_STEP=$(find "physical/runs/$GF_RUN" -maxdepth 1 -type d -name '*-openroad-stapostpnr')
+GF_REGION_STEP=$(find "physical/runs/$GF_RUN" -maxdepth 1 -type d -name '*-odb-auditfunctionalregions')
+test -d "$GF_STA_STEP" && test -d "$GF_REGION_STEP"
 GF_CLOCK=build/${GF_RUN}-clock-audit
-python3 tools/run_librelane.py python3 experiments/compact-logic/balanced-clockgate/run_audit_step.py "/work/physical/runs/$GF_RUN/58-openroad-stapostpnr" "/work/$GF_CLOCK"
+python3 tools/run_librelane.py python3 experiments/compact-logic/balanced-clockgate/run_audit_step.py "/work/$GF_STA_STEP" "/work/$GF_CLOCK"
 python3 tools/run_librelane.py python3 experiments/compact-logic/balanced-clockgate/summarize_balanced_audit.py "/work/$GF_CLOCK"
-python3 scripts/audit_regions_candidate.py "physical/runs/$GF_RUN" "$GF_CANDIDATE" --prelaunch "build/regions-evidence/${GF_RUN}-inputs.json" --clock-audit "$GF_CLOCK" --region-audit "physical/runs/$GF_RUN/60-odb-auditfunctionalregions/region_audit.json" --official-fill "$GF_OFFICIAL/gds/$GF_TOP-comp-fill/summary.json" --supplemental-fill "$GF_CLOSURE/summary.json" --fill-chain-proof "$GF_CLOSURE/chain-proof.json"
+python3 scripts/audit_regions_candidate.py "physical/runs/$GF_RUN" "$GF_CANDIDATE" --prelaunch "build/regions-evidence/${GF_RUN}-inputs.json" --clock-audit "$GF_CLOCK" --region-audit "$GF_REGION_STEP/region_audit.json" --official-fill "$GF_OFFICIAL/gds/$GF_TOP-comp-fill/summary.json" --supplemental-fill "$GF_CLOSURE/summary.json" --fill-chain-proof "$GF_CLOSURE/chain-proof.json"
 python3 scripts/package_regions_candidate.py "physical/runs/$GF_RUN" "$GF_CANDIDATE" "build/${GF_RUN}-release" --actual-mapped-summary "build/regions-evidence/${GF_RUN}-mapped/summary.json"
 ```
 
-If steps change, identify the unique STA/region stages by their IDs rather than reusing an unrelated numbered directory. Acceptance binds all reports to the selected run and refuses mismatches. Continuations require their recorded receipts; do not relabel prior evidence.
+Acceptance supports only the two pinned official 1×2/2×2 frames and requires their exact hashes, dimensions, metadata and realized bounds. It binds all reports to the selected run and refuses mismatches. If the run used recorded continuations, pass each required `--resume-receipt` to the auditor; do not relabel old evidence.
 
-The region audit reconstructs original ownership and checks every final cell and row against the exact GDS-source database. During native post-route antenna repair, existing cells are fixed; the flow temporarily detaches fence links, restores them, proves existing identities/placements/connections unchanged, assigns only new native diodes by actual containment and runs normal placement checks.
+The region audit reconstructs original ownership and checks every final cell/row against the exact GDS-source database. General group reconciliation runs before supported outer Tcl legalization calls. It does not intercept every internal C++ legalization and is not a fresh logical ownership classification of repair cells.
 
-Packaging writes an isolated bundle; it does not promote root artifacts automatically. Metadata changes after precheck require a fresh check. The selected archive is `verification/regions-2x2/`; its `fill-chain/` subtree retains both fill stages and the intermediate failed precheck, while `fill-reproduction/` separately retains the reusable-helper equivalence evidence. Older compact/original archives and acceptance scripts remain historical.
+The new antenna guard runs on global routes before detailed routing, despite its internal `PRE_GRT` name. It verifies the pinned upstream script hash, makes original PLACED instances FIRM, temporarily detaches only group-to-fence links and runs the unchanged native `repair_antennas` command and arguments. Instance group membership and cut-row islands remain intact. In `finally`, it restores links and original statuses, then verifies original object identities, geometry, connections, groups, fences and rows even when native repair fails. Native errors are propagated. On success it accepts only newly inserted native antenna diodes wholly contained in exactly one region, assigns them and runs `check_placement`.
 
-GitHub Actions validates and packages committed GDS/OAS/PNG/PDF artifacts and runs official prechecks. It does not perform the full local place-and-route flow.
+The guard's replay and failure/movement/scope validation are archived in `verification/regions-1x2/flow-validation/`; acceptance-policy checks and independent release review are in `verification/regions-1x2/acceptance-checks/`. These integration checks accompany the separate passing final-layout checks. The existing post-detailed-route wrapper remains unchanged: native detailed-route repair freezes original cells; that wrapper restores fence links, checks original semantic snapshots after successful repair, assigns contained native diodes and checks placement. Its failure-path and snapshot coverage are narrower than the new guard's.
+
+Packaging writes an isolated bundle and does not promote root artifacts automatically. Metadata changes after precheck require a fresh check. The selected archive is `verification/regions-1x2/`; the 2×2 regional, flat compact and original archives remain historical.
+
+## Render and verify remote artifacts
+
+Use the exact final GDS and its passing realized region audit:
+
+```sh
+python3 tools/render_regions.py "$GF_CANDIDATE/gds/$GF_TOP.gds" --regions physical/regions_floorplan_116.json --regions-audit "$GF_REGION_STEP/region_audit.json" --output-prefix build/previews/gf180-regions-1x2
+```
+
+The renderer detects the actual supported frame, binds the map to the passing audit and checks the actual PHY bounds. It produces raw and separately annotated PNGs with an exact-source hash; a planned map alone cannot create an audited overlay.
+
+The private repository's `compact-1x2` branch uses the existing manual `rtl`, `gds` and `docs` workflows; push-to-main remains for the preserved 2×2 version. Run all three at the delivered branch and verify every result's exact commit. Download GDS/LEF/netlist/metadata, compare their hashes to `PROVENANCE.json`, verify all 12 prechecks and 44 RTL tests, and confirm PNG/OAS/PDF artifacts. Actions package committed custom GDS; they do not rerun the full local place-and-route flow. No Pages job is used.
 
 ## Tool/runtime scope
 

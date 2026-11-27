@@ -1,0 +1,640 @@
+{
+  "passed": true,
+  "scope": "Independent two-stage and combined additive22/4 proof, including transformed label text/orientation/font/alignment/size and all flattened layer regions.",
+  "raw_export": "build/regions_118-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds",
+  "raw_export_sha256": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+  "official": "build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "official_sha256": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+  "final": "build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "final_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+  "script": "scripts/verify_compact_regions_fill_chain.py",
+  "script_sha256": "77576a86838c21f497aac59faa7401a104e1f98ab76718ad6db27844e5a0a3d0",
+  "generator": "scripts/close_compact_regions_comp.py",
+  "generator_sha256": "7e98d2fa4428e1137f78b256171888e5f02744ca181fa582a8f3060f016b6efb",
+  "generator_report_sha256": "4836b7ca6d166754acd2e350aad65a6801093b87057d40b3d4e324f7748bb5b6",
+  "supplemental_geometry_equals_declared_squares": true,
+  "inputs_before": {
+    "/work/build/regions_118-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+    "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+    "/work/build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+    "/work/scripts/close_compact_regions_comp.py": "7e98d2fa4428e1137f78b256171888e5f02744ca181fa582a8f3060f016b6efb",
+    "/work/build/regions_118-comp-closure/summary.json": "4836b7ca6d166754acd2e350aad65a6801093b87057d40b3d4e324f7748bb5b6",
+    "/work/scripts/verify_compact_regions_fill_chain.py": "77576a86838c21f497aac59faa7401a104e1f98ab76718ad6db27844e5a0a3d0"
+  },
+  "inputs_after": {
+    "/work/build/regions_118-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+    "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+    "/work/build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+    "/work/scripts/close_compact_regions_comp.py": "7e98d2fa4428e1137f78b256171888e5f02744ca181fa582a8f3060f016b6efb",
+    "/work/build/regions_118-comp-closure/summary.json": "4836b7ca6d166754acd2e350aad65a6801093b87057d40b3d4e324f7748bb5b6",
+    "/work/scripts/verify_compact_regions_fill_chain.py": "77576a86838c21f497aac59faa7401a104e1f98ab76718ad6db27844e5a0a3d0"
+  },
+  "inputs_unchanged": true,
+  "official_stage": {
+    "source": "build/regions_118-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds",
+    "output": "build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+    "source_gds_sha256": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+    "gds_sha256": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+    "xor_layers": [
+      {
+        "layer": 0,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 21,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 21,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 22,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 22,
+        "datatype": 4,
+        "unchanged": false,
+        "xor_area_um2": 825.0
+      },
+      {
+        "layer": 30,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 30,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 31,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 32,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 33,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 34,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 34,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 35,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 36,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 38,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 40,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 42,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 42,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 46,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 46,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 49,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 55,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 62,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 63,
+        "datatype": 63,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 110,
+        "datatype": 5,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 112,
+        "datatype": 1,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 115,
+        "datatype": 5,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 204,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 204,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      }
+    ],
+    "no_dummy_comp_removals": true,
+    "labels_unchanged": true,
+    "bbox_unchanged": true,
+    "bbox_um": [
+      0,
+      0,
+      346.64,
+      325.36
+    ],
+    "dummy_comp_added_area_um2": 825.0,
+    "dummy_comp_added_regions": 33
+  },
+  "supplemental_stage": {
+    "source": "build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+    "output": "build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+    "source_gds_sha256": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+    "gds_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+    "xor_layers": [
+      {
+        "layer": 0,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 21,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 21,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 22,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 22,
+        "datatype": 4,
+        "unchanged": false,
+        "xor_area_um2": 25.0
+      },
+      {
+        "layer": 30,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 30,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 31,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 32,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 33,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 34,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 34,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 35,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 36,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 38,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 40,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 42,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 42,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 46,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 46,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 49,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 55,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 62,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 63,
+        "datatype": 63,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 110,
+        "datatype": 5,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 112,
+        "datatype": 1,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 115,
+        "datatype": 5,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 204,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 204,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      }
+    ],
+    "no_dummy_comp_removals": true,
+    "labels_unchanged": true,
+    "bbox_unchanged": true,
+    "bbox_um": [
+      0,
+      0,
+      346.64,
+      325.36
+    ],
+    "dummy_comp_added_area_um2": 25.0,
+    "dummy_comp_added_regions": 1
+  },
+  "combined": {
+    "source": "build/regions_118-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds",
+    "output": "build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+    "source_gds_sha256": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+    "gds_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+    "xor_layers": [
+      {
+        "layer": 0,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 21,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 21,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 22,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 22,
+        "datatype": 4,
+        "unchanged": false,
+        "xor_area_um2": 850.0
+      },
+      {
+        "layer": 30,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 30,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 31,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 32,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 33,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 34,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 34,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 35,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 36,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 38,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 40,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 42,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 42,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 46,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 46,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 49,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 55,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 62,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 63,
+        "datatype": 63,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 110,
+        "datatype": 5,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 112,
+        "datatype": 1,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 115,
+        "datatype": 5,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 204,
+        "datatype": 0,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      },
+      {
+        "layer": 204,
+        "datatype": 10,
+        "unchanged": true,
+        "xor_area_um2": 0.0
+      }
+    ],
+    "no_dummy_comp_removals": true,
+    "labels_unchanged": true,
+    "bbox_unchanged": true,
+    "bbox_um": [
+      0,
+      0,
+      346.64,
+      325.36
+    ],
+    "dummy_comp_added_area_um2": 850.0,
+    "dummy_comp_added_regions": 34
+  },
+  "added_boxes_um": [
+    [
+      24.0,
+      43.2,
+      29.0,
+      48.2
+    ]
+  ],
+  "added_lattice_indices": [
+    [
+      2,
+      5
+    ]
+  ],
+  "lattice_origin_um": [
+    0,
+    0
+  ],
+  "row_step_um": [
+    8,
+    1.6
+  ],
+  "column_step_um": [
+    1.6,
+    8
+  ],
+  "lattice_anchor": "box_lower_left",
+  "allowed_changes": "Additions only on22/4 (Dummy COMP), with no removals. All other layer regions, labels and tile extent exactly unchanged."
+}

@@ -1,0 +1,61 @@
+{
+  "description": "Conservative balanced map116 proposal: RX donates6.72um width to BIST; bottom band shortenedone row; 23row fullwidth counter band shiftsdown; freedrowextendsSPI/snapshot. PHYremains7.36,4.0; all81rowlevelsretained;1.68umverticalgaps.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        184.8,
+        211.68,
+        346.08,
+        321.44
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        0.56,
+        211.68,
+        183.12,
+        321.44
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        0.56,
+        121.52,
+        346.08,
+        211.68
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        217.28,
+        3.92,
+        346.08,
+        121.52
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        74.48,
+        137.2,
+        121.52
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        138.88,
+        3.92,
+        215.6,
+        78.4
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        138.88,
+        82.32,
+        215.6,
+        121.52
+      ]
+    }
+  }
+}

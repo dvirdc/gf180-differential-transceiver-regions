@@ -1,0 +1,497 @@
+{
+  "passed": true,
+  "check_only": true,
+  "source_gds_sha256": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+  "raw_gds_sha256": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+  "frame": "1x2",
+  "frame_sha256": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
+  "marker": "polygon: (10,36.095;10,59.2;32,59.2;32,36.095)",
+  "added_squares": [
+    {
+      "lattice_indices": [
+        2,
+        5
+      ],
+      "bbox_um": [
+        24.0,
+        43.2,
+        29.0,
+        48.2
+      ]
+    }
+  ],
+  "official_added_area_um2": 825.0,
+  "observed_official_lattice_anchors": [
+    {
+      "lattice_indices": [
+        16,
+        1
+      ],
+      "bbox_dbu": [
+        129600,
+        33600,
+        134600,
+        38600
+      ]
+    },
+    {
+      "lattice_indices": [
+        5,
+        4
+      ],
+      "bbox_dbu": [
+        46400,
+        40000,
+        51400,
+        45000
+      ]
+    },
+    {
+      "lattice_indices": [
+        3,
+        5
+      ],
+      "bbox_dbu": [
+        32000,
+        44800,
+        37000,
+        49800
+      ]
+    },
+    {
+      "lattice_indices": [
+        4,
+        5
+      ],
+      "bbox_dbu": [
+        40000,
+        46400,
+        45000,
+        51400
+      ]
+    },
+    {
+      "lattice_indices": [
+        5,
+        5
+      ],
+      "bbox_dbu": [
+        48000,
+        48000,
+        53000,
+        53000
+      ]
+    },
+    {
+      "lattice_indices": [
+        6,
+        5
+      ],
+      "bbox_dbu": [
+        56000,
+        49600,
+        61000,
+        54600
+      ]
+    },
+    {
+      "lattice_indices": [
+        7,
+        5
+      ],
+      "bbox_dbu": [
+        64000,
+        51200,
+        69000,
+        56200
+      ]
+    },
+    {
+      "lattice_indices": [
+        12,
+        4
+      ],
+      "bbox_dbu": [
+        102400,
+        51200,
+        107400,
+        56200
+      ]
+    },
+    {
+      "lattice_indices": [
+        3,
+        6
+      ],
+      "bbox_dbu": [
+        33600,
+        52800,
+        38600,
+        57800
+      ]
+    },
+    {
+      "lattice_indices": [
+        8,
+        5
+      ],
+      "bbox_dbu": [
+        72000,
+        52800,
+        77000,
+        57800
+      ]
+    },
+    {
+      "lattice_indices": [
+        13,
+        4
+      ],
+      "bbox_dbu": [
+        110400,
+        52800,
+        115400,
+        57800
+      ]
+    },
+    {
+      "lattice_indices": [
+        4,
+        6
+      ],
+      "bbox_dbu": [
+        41600,
+        54400,
+        46600,
+        59400
+      ]
+    },
+    {
+      "lattice_indices": [
+        9,
+        5
+      ],
+      "bbox_dbu": [
+        80000,
+        54400,
+        85000,
+        59400
+      ]
+    },
+    {
+      "lattice_indices": [
+        14,
+        4
+      ],
+      "bbox_dbu": [
+        118400,
+        54400,
+        123400,
+        59400
+      ]
+    },
+    {
+      "lattice_indices": [
+        5,
+        6
+      ],
+      "bbox_dbu": [
+        49600,
+        56000,
+        54600,
+        61000
+      ]
+    },
+    {
+      "lattice_indices": [
+        10,
+        5
+      ],
+      "bbox_dbu": [
+        88000,
+        56000,
+        93000,
+        61000
+      ]
+    },
+    {
+      "lattice_indices": [
+        15,
+        4
+      ],
+      "bbox_dbu": [
+        126400,
+        56000,
+        131400,
+        61000
+      ]
+    },
+    {
+      "lattice_indices": [
+        6,
+        6
+      ],
+      "bbox_dbu": [
+        57600,
+        57600,
+        62600,
+        62600
+      ]
+    },
+    {
+      "lattice_indices": [
+        11,
+        5
+      ],
+      "bbox_dbu": [
+        96000,
+        57600,
+        101000,
+        62600
+      ]
+    },
+    {
+      "lattice_indices": [
+        2,
+        7
+      ],
+      "bbox_dbu": [
+        27200,
+        59200,
+        32200,
+        64200
+      ]
+    },
+    {
+      "lattice_indices": [
+        7,
+        6
+      ],
+      "bbox_dbu": [
+        65600,
+        59200,
+        70600,
+        64200
+      ]
+    },
+    {
+      "lattice_indices": [
+        12,
+        5
+      ],
+      "bbox_dbu": [
+        104000,
+        59200,
+        109000,
+        64200
+      ]
+    },
+    {
+      "lattice_indices": [
+        3,
+        7
+      ],
+      "bbox_dbu": [
+        35200,
+        60800,
+        40200,
+        65800
+      ]
+    },
+    {
+      "lattice_indices": [
+        8,
+        6
+      ],
+      "bbox_dbu": [
+        73600,
+        60800,
+        78600,
+        65800
+      ]
+    },
+    {
+      "lattice_indices": [
+        13,
+        5
+      ],
+      "bbox_dbu": [
+        112000,
+        60800,
+        117000,
+        65800
+      ]
+    },
+    {
+      "lattice_indices": [
+        4,
+        7
+      ],
+      "bbox_dbu": [
+        43200,
+        62400,
+        48200,
+        67400
+      ]
+    },
+    {
+      "lattice_indices": [
+        9,
+        6
+      ],
+      "bbox_dbu": [
+        81600,
+        62400,
+        86600,
+        67400
+      ]
+    },
+    {
+      "lattice_indices": [
+        14,
+        5
+      ],
+      "bbox_dbu": [
+        120000,
+        62400,
+        125000,
+        67400
+      ]
+    },
+    {
+      "lattice_indices": [
+        5,
+        7
+      ],
+      "bbox_dbu": [
+        51200,
+        64000,
+        56200,
+        69000
+      ]
+    },
+    {
+      "lattice_indices": [
+        10,
+        6
+      ],
+      "bbox_dbu": [
+        89600,
+        64000,
+        94600,
+        69000
+      ]
+    },
+    {
+      "lattice_indices": [
+        15,
+        5
+      ],
+      "bbox_dbu": [
+        128000,
+        64000,
+        133000,
+        69000
+      ]
+    },
+    {
+      "lattice_indices": [
+        6,
+        7
+      ],
+      "bbox_dbu": [
+        59200,
+        65600,
+        64200,
+        70600
+      ]
+    },
+    {
+      "lattice_indices": [
+        11,
+        6
+      ],
+      "bbox_dbu": [
+        97600,
+        65600,
+        102600,
+        70600
+      ]
+    }
+  ],
+  "all_material_well_keepouts_passed": [
+    "COMP_3.5um",
+    "DNWELL_ring_4um",
+    "Dualgate_ring_1.3um",
+    "IND_MK_3um",
+    "LVPWELL_ring_1.3um",
+    "NDMY_3.5um",
+    "Nwell_ring_1.3um",
+    "Pad_7um",
+    "Poly2_1.5um",
+    "RES_MK_3.5um",
+    "dummy_COMP_3um"
+  ],
+  "guard_tests": [
+    {
+      "name": "changed_source_bytes",
+      "rejected": true,
+      "reason": "Unexpected input bytes: /work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds"
+    },
+    {
+      "name": "zero_square_budget",
+      "rejected": true,
+      "reason": "Exactly one square is allowed"
+    },
+    {
+      "name": "two_square_budget",
+      "rejected": true,
+      "reason": "Exactly one square is allowed"
+    },
+    {
+      "name": "partial_square",
+      "rejected": true,
+      "reason": "Not a full 5x5 square"
+    },
+    {
+      "name": "off_lattice_1dbu",
+      "rejected": true,
+      "reason": "Off official lower-left lattice"
+    },
+    {
+      "name": "outside_marker",
+      "rejected": true,
+      "reason": "Square extends outside exact DCF marker"
+    },
+    {
+      "name": "material_keepout",
+      "rejected": true,
+      "reason": "Square violates official material/well keepout: forced_material_keepout"
+    },
+    {
+      "name": "remaining_dcf_gap",
+      "rejected": true,
+      "reason": "One square does not close all DCF.1a gaps"
+    }
+  ],
+  "inputs_unchanged": true,
+  "input_sha256": {
+    "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+    "/work/build/regions_118-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+    "/work/build/regions_118-candidate/precheck/drc_gf180mcuD.xml": "e8aff76f0748b20a1355aa26e83e3003746b2f7ea520a2cf9da50cb7a31b4415",
+    "/work/build/tt-tools/tech/gf180mcuD/def/analog/tt_analog_1x2.def": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
+    "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8-comp-fill/summary.json": "bb2080b74683ade335c3ee91ee1396ff549d3eed41a35f14af98861ca00c1eed",
+    "/work/build/regions_118-candidate/precheck/summary.json": "db79b2a6ac350a9b97d43ae9a3a71ff801517e54e63113c438aef341531f508c",
+    "/work/build/regions_118-candidate/export.json": "9c359935dda057e755a6e9516245f725afd56a3dfca2e7901d79c20ebcdb5101",
+    "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8-comp-fill/fill_comp_only.rb": "b8f9b738a62a033373d0aa87775dd7fd882a3cfa838b9b72e4752fc11db1b88d",
+    "/work/scripts/close_compact_regions_comp.py": "7e98d2fa4428e1137f78b256171888e5f02744ca181fa582a8f3060f016b6efb",
+    "/work/build/regions_118-candidate/info.yaml": "af5a21305e1a913492f778d8230b517ab9cbcf00fcc8c8a7dbcaf3665ce65870",
+    "/work/build/regions_118-candidate/src/project.v": "0d143b96779efd8ee733ece4b660ce6fdabb8bc26b2822385aeb60af5bba76d4",
+    "/work/build/regions_118-candidate/lef/tt_um_dvirdc_gf180_diff8.lef": "1aefc86ebc951ac40e2d0bf05ad3695c697c85509876d73d2cff79d84e2eb843",
+    "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.v": "15773e7c83263a8cd7aab3b23ffaeed0e3f9b854b4bb32eb3da642658d810932",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_comp.rb": "d0c6a7842bd594c8dbdf6cace44eb0a7e7d173684811e853358cad2d64da4024",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_all.rb": "50c408c946eecbbfbbcf80a5256fb7798784f24b3d74e6f6894dcc9e6888544f",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_comp.rb": "f2f46c908e2c97d7d7491ca602d91b4c29a97e3b60130446998e59acc38a8cc8",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/gf180mcu.drc": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8"
+  }
+}

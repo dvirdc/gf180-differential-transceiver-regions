@@ -1,0 +1,61 @@
+{
+  "description": "1x2 trial with unchanged functional ownership and analog macro; one-site side margins, two-site vertical channel and staggered single-row horizontal channels. Every original row level retained.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        0.56,
+        223.44,
+        190.4,
+        321.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        78.4,
+        190.4,
+        109.76
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        0.56,
+        113.68,
+        190.4,
+        145.04
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        148.96,
+        190.4,
+        219.52
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        191.52,
+        3.92,
+        346.08,
+        192.08
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        191.52,
+        196,
+        346.08,
+        321.44
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        136.64,
+        3.92,
+        190.4,
+        74.48
+      ]
+    }
+  }
+}

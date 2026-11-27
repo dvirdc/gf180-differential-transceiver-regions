@@ -1,0 +1,22 @@
+Pin: _3964_/CLK
+Check: sequential_clock_pulse_width
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+ 312.500000  312.500000   clock clk (fall edge)
+   1.547704  314.047699   clock network delay (propagated)
+   0.000000  314.047699   _3964_/CLK
+             314.047699   open edge arrival time
+
+ 625.000000  625.000000   clock clk (rise edge)
+   1.426158  626.426147   clock network delay (propagated)
+   0.000000  626.426147   _3964_/CLK
+   0.147338  626.573486   clock reconvergence pessimism
+             626.573486   close edge arrival time
+-----------------------------------------------------------------
+               0.459000   required pulse width (low)
+             312.525787   actual pulse width
+-----------------------------------------------------------------
+             312.066772   slack (MET)
+
+

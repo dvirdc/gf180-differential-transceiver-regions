@@ -1,0 +1,132 @@
+{
+  "source": "build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "source_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+  "source_bytes": 5307134,
+  "top_cell": "tt_um_dvirdc_gf180_diff8",
+  "frame": "1x2",
+  "dimensions_um": [
+    346.64,
+    325.36
+  ],
+  "bounding_box_um": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      346.64,
+      325.36
+    ]
+  ],
+  "phy_bbox_um": [
+    7.36,
+    4.0,
+    132.36,
+    69.0
+  ],
+  "gdstk_version": "0.9.52",
+  "cell_definitions": 96,
+  "labels_omitted_in_memory": 834,
+  "baseline_test": false,
+  "source_unchanged": true,
+  "scope": "Direct render of source GDS polygon/path geometry. GDS text labels omitted in memory only. Layer colors are the native gdstk palette; separate annotation overlays do not change geometry or raw colors. Rendering is not signoff evidence.",
+  "svg": {
+    "path": "build/previews/gf180-regions-1x2-118.svg",
+    "sha256": "8427698c909ba80046e242ce0bb219f6f3013ba58c28c2746e9321a59402206d"
+  },
+  "rsvg_version": "rsvg-convert version 2.63.2\n\nlibraries used:\n  cairo 1.18.4\n  pango 1.58.2\n  harfbuzz 14.5.0\n  fontconfig 2.18.3",
+  "annotation": {
+    "regions_path": "physical/regions_floorplan_116.json",
+    "regions_sha256": "f1349b682bc631658d335ffa2ab2cbc3b210c86c7b95322d7d45697ea99af04e",
+    "audit_path": "physical/runs/regions_118/60-odb-auditfunctionalregions/region_audit.json",
+    "audit_sha256": "69606aafdeaa6b89e3e679084d041e56639f971587979dc0680cead8b39698a7",
+    "regions": {
+      "spi": [
+        184.8,
+        211.68,
+        346.08,
+        321.44
+      ],
+      "snapshot": [
+        0.56,
+        211.68,
+        183.12,
+        321.44
+      ],
+      "counters": [
+        0.56,
+        121.52,
+        346.08,
+        211.68
+      ],
+      "bist": [
+        217.28,
+        3.92,
+        346.08,
+        121.52
+      ],
+      "tx": [
+        0.56,
+        74.48,
+        137.2,
+        121.52
+      ],
+      "rx": [
+        138.88,
+        3.92,
+        215.6,
+        78.4
+      ],
+      "infrastructure": [
+        138.88,
+        82.32,
+        215.6,
+        121.52
+      ],
+      "phy": [
+        7.36,
+        4.0,
+        132.36,
+        69.0
+      ]
+    },
+    "svg_path": "build/previews/gf180-regions-1x2-118-annotated.svg",
+    "svg_sha256": "394bca522bf3e3e7bc82d637d793ae063fda01b996308cdb50a6242f788650c9",
+    "scope": "Dashed region outlines and labels overlay the direct GDS view; no physical geometry is added or changed. See raw PNG for an unobstructed rendering."
+  },
+  "pngs": {
+    "raw": {
+      "path": "build/previews/gf180-regions-1x2-118.png",
+      "sha256": "c5066c60ec0066c2c18cfc41ffa56c3cfe6acf99ba0dee7b7ee9986a22fa5195",
+      "pixels": [
+        2800,
+        2632
+      ]
+    },
+    "screen": {
+      "path": "build/previews/gf180-regions-1x2-118-screen.png",
+      "sha256": "f8533bc18ee8b67b07699683fb1a5f95ace7f3f387d8c3a1fc3dbc1de7564f77",
+      "pixels": [
+        1600,
+        1504
+      ]
+    },
+    "annotated": {
+      "path": "build/previews/gf180-regions-1x2-118-annotated.png",
+      "sha256": "4dd685178a7096c8ab65ec453347940297e614aa854425e7464da9299756ce28",
+      "pixels": [
+        2800,
+        2866
+      ]
+    },
+    "annotated_screen": {
+      "path": "build/previews/gf180-regions-1x2-118-annotated-screen.png",
+      "sha256": "ab3e15aab445145a1c1eaa1f9d308a3699367140f0e6c35c6378e5d6792b5298",
+      "pixels": [
+        1600,
+        1638
+      ]
+    }
+  },
+  "renderer_sha256": "d1f848b013eee2d7712790e5b6c4da2fdc9fdb52bf04c217d40c8ae6997d2ade"
+}

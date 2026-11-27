@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "index_excludes_itself": true,
+  "files": [
+    {
+      "archived_path": "README.md",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-acceptance-checks/README.md",
+      "original_sha256": "6f524430433278c07529279ea24871467986e32ebb42b3f6faae418d6489dbe8",
+      "original_bytes": 4574,
+      "archive_sha256": "6f524430433278c07529279ea24871467986e32ebb42b3f6faae418d6489dbe8",
+      "archive_bytes": 4574,
+      "origin_kind": "generated_evidence",
+      "derivation": "Generated solely for independent run-118 acceptance archive/release review."
+    },
+    {
+      "archived_path": "acceptance/check_compact_fill_extension.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/check_compact_fill_extension.py",
+      "original_sha256": "2d8208cda7778558c0b97da540b8ac069eee206e9ed06938ea1a51365cc1c4a0",
+      "original_bytes": 2762,
+      "archive_sha256": "2d8208cda7778558c0b97da540b8ac069eee206e9ed06938ea1a51365cc1c4a0",
+      "archive_bytes": 2762,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "acceptance/check_compact_fill_extension_v2.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/check_compact_fill_extension_v2.py",
+      "original_sha256": "9e752805923af275665b3f17def7c793d16f7f343aff2c3910c0fc9a34aa2ef1",
+      "original_bytes": 2765,
+      "archive_sha256": "9e752805923af275665b3f17def7c793d16f7f343aff2c3910c0fc9a34aa2ef1",
+      "archive_bytes": 2765,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "acceptance/check_compact_fill_policy.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/check_compact_fill_policy.py",
+      "original_sha256": "ae2a7a4e12894d845693152cfb8b77816c9877e04d0ca34859fed1fe204385c3",
+      "original_bytes": 3337,
+      "archive_sha256": "ae2a7a4e12894d845693152cfb8b77816c9877e04d0ca34859fed1fe204385c3",
+      "archive_bytes": 3337,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "acceptance/compact-fill-policy-checks.json",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/compact-fill-policy-checks.json",
+      "original_sha256": "8cf5d31d6220dacc748100b07338a59c78d29aa202df1b662c297ea68cc40c13",
+      "original_bytes": 8454,
+      "archive_sha256": "8cf5d31d6220dacc748100b07338a59c78d29aa202df1b662c297ea68cc40c13",
+      "archive_bytes": 8454,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "acceptance/compact-fill-policy-checks.log",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/compact-fill-policy-checks.log",
+      "original_sha256": "3ec0b0532fa2183ab0f1ed4146ef9bdf8c02cf2c1bab11110c6f786801b51169",
+      "original_bytes": 172,
+      "archive_sha256": "3ec0b0532fa2183ab0f1ed4146ef9bdf8c02cf2c1bab11110c6f786801b51169",
+      "archive_bytes": 172,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "acceptance/fill-extension-regression-v2.json",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/fill-extension-regression-v2.json",
+      "original_sha256": "9bdb39c42fd2eaeb6fa17eaeb06e569831d256d3cd52435d0dcc5592faeb9f3d",
+      "original_bytes": 1132,
+      "archive_sha256": "9bdb39c42fd2eaeb6fa17eaeb06e569831d256d3cd52435d0dcc5592faeb9f3d",
+      "archive_bytes": 1132,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "acceptance/fill-extension-regression-v2.log",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/fill-extension-regression-v2.log",
+      "original_sha256": "ded718e555625d3e9f3a79d13ea081dd7ba2142d73fd02a6c8ee551004ef0402",
+      "original_bytes": 1286,
+      "archive_sha256": "ded718e555625d3e9f3a79d13ea081dd7ba2142d73fd02a6c8ee551004ef0402",
+      "archive_bytes": 1286,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "acceptance/fill-extension-regression.log",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/fill-extension-regression.log",
+      "original_sha256": "7f674e38e128923dc5483573df250e2a76a3ec396607b0ef17113361a68b6365",
+      "original_bytes": 2401,
+      "archive_sha256": "7f674e38e128923dc5483573df250e2a76a3ec396607b0ef17113361a68b6365",
+      "archive_bytes": 2401,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "preflight/generator-check.stderr",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-planning/regions118-comp-closure-preflight/generator-check.stderr",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_bytes": 0,
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_bytes": 0,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "preflight/generator-check.stdout",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-planning/regions118-comp-closure-preflight/generator-check.stdout",
+      "original_sha256": "9ed0f457556955f5f8a48b994bcd8bc95fdd98797dddeb0221b8a691b5658ba5",
+      "original_bytes": 9611,
+      "archive_sha256": "9ed0f457556955f5f8a48b994bcd8bc95fdd98797dddeb0221b8a691b5658ba5",
+      "archive_bytes": 9611,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "preflight/independent-check.stderr",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-planning/regions118-comp-closure-preflight/independent-check.stderr",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_bytes": 0,
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_bytes": 0,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "preflight/independent-check.stdout",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-planning/regions118-comp-closure-preflight/independent-check.stdout",
+      "original_sha256": "d241b61087d1405ad9054f334396c47c49305a628ecb216adcf77324fe07722f",
+      "original_bytes": 1073,
+      "archive_sha256": "d241b61087d1405ad9054f334396c47c49305a628ecb216adcf77324fe07722f",
+      "archive_bytes": 1073,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "preflight/summary.json",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-planning/regions118-comp-closure-preflight/summary.json",
+      "original_sha256": "fa362946831c9d95476d0abf17fa767f518c8e4c9f5be1342c48d036ae56ce5c",
+      "original_bytes": 1369,
+      "archive_sha256": "fa362946831c9d95476d0abf17fa767f518c8e4c9f5be1342c48d036ae56ce5c",
+      "archive_bytes": 1369,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "release-review.json",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-acceptance-checks/release-review.json",
+      "original_sha256": "0c71a4952444b0a73439c8af288c75c5c9fd8f15f7e4824bf779f64d2c9c04ff",
+      "original_bytes": 3450,
+      "archive_sha256": "0c71a4952444b0a73439c8af288c75c5c9fd8f15f7e4824bf779f64d2c9c04ff",
+      "archive_bytes": 3450,
+      "origin_kind": "generated_evidence",
+      "derivation": "Generated solely for independent run-118 acceptance archive/release review."
+    },
+    {
+      "archived_path": "release-review.log",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-acceptance-checks/release-review.log",
+      "original_sha256": "e18f15b22aa0857aaf165fca1556815c3406a3fb39c12fa5a52d02895840db1a",
+      "original_bytes": 3605,
+      "archive_sha256": "e18f15b22aa0857aaf165fca1556815c3406a3fb39c12fa5a52d02895840db1a",
+      "archive_bytes": 3605,
+      "origin_kind": "generated_evidence",
+      "derivation": "Generated solely for independent run-118 acceptance archive/release review."
+    },
+    {
+      "archived_path": "review_release.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-acceptance-checks/review_release.py",
+      "original_sha256": "265d6491e1a233977a3bdefc98f0d0c84f04a96c6473a0d699c68444cb2c423a",
+      "original_bytes": 4575,
+      "archive_sha256": "265d6491e1a233977a3bdefc98f0d0c84f04a96c6473a0d699c68444cb2c423a",
+      "archive_bytes": 4575,
+      "origin_kind": "generated_evidence",
+      "derivation": "Generated solely for independent run-118 acceptance archive/release review."
+    },
+    {
+      "archived_path": "source/audit_regions_candidate.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/audit_regions_candidate.py",
+      "original_sha256": "af22e713d35444a62319d5f627067a28240c538ac562c15e3044ee4bcb9c1c54",
+      "original_bytes": 58919,
+      "archive_sha256": "af22e713d35444a62319d5f627067a28240c538ac562c15e3044ee4bcb9c1c54",
+      "archive_bytes": 58919,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "source/close_compact_regions_comp.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/close_compact_regions_comp.py",
+      "original_sha256": "7e98d2fa4428e1137f78b256171888e5f02744ca181fa582a8f3060f016b6efb",
+      "original_bytes": 16007,
+      "archive_sha256": "7e98d2fa4428e1137f78b256171888e5f02744ca181fa582a8f3060f016b6efb",
+      "archive_bytes": 16007,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "source/package_candidate.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/package_candidate.py",
+      "original_sha256": "448309cf58ea062e2f6e2316b44fadf41e613425b506044b87f42af62626312c",
+      "original_bytes": 26033,
+      "archive_sha256": "448309cf58ea062e2f6e2316b44fadf41e613425b506044b87f42af62626312c",
+      "archive_bytes": 26033,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "source/package_regions_candidate.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/package_regions_candidate.py",
+      "original_sha256": "7f98af3c2808037368fe3f65728687490c535d8a3422f45048f8b1ab26c77773",
+      "original_bytes": 14360,
+      "archive_sha256": "7f98af3c2808037368fe3f65728687490c535d8a3422f45048f8b1ab26c77773",
+      "archive_bytes": 14360,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "source/physical/tt_analog_1x2.def",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/physical/tt_analog_1x2.def",
+      "original_sha256": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
+      "original_bytes": 17152,
+      "archive_sha256": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
+      "archive_bytes": 17152,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "source/physical/tt_analog_2x2.def",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/physical/tt_analog_2x2.def",
+      "original_sha256": "fd309cb25df7de3a4cef0b57f9858274663291ce6d449fd48ef1b57d129ed3ba",
+      "original_bytes": 17238,
+      "archive_sha256": "fd309cb25df7de3a4cef0b57f9858274663291ce6d449fd48ef1b57d129ed3ba",
+      "archive_bytes": 17238,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "source/verify_compact_regions_fill_chain.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/verify_compact_regions_fill_chain.py",
+      "original_sha256": "77576a86838c21f497aac59faa7401a104e1f98ab76718ad6db27844e5a0a3d0",
+      "original_bytes": 10457,
+      "archive_sha256": "77576a86838c21f497aac59faa7401a104e1f98ab76718ad6db27844e5a0a3d0",
+      "archive_bytes": 10457,
+      "origin_kind": "copied"
+    },
+    {
+      "archived_path": "verify_archive.py",
+      "original_path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/regions_118-acceptance-checks/verify_archive.py",
+      "original_sha256": "a04daea4561a6dbc82854142ab0ee382c0d9b526c308dacd880529f54d66b015",
+      "original_bytes": 3644,
+      "archive_sha256": "a04daea4561a6dbc82854142ab0ee382c0d9b526c308dacd880529f54d66b015",
+      "archive_bytes": 3644,
+      "origin_kind": "generated_evidence",
+      "derivation": "Generated solely for independent run-118 acceptance archive/release review."
+    }
+  ],
+  "scope": "Supplemental regression, negative-policy/preflight tests, and independent release-package review; no standalone EDA qualification.",
+  "selected_final_gds_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a"
+}

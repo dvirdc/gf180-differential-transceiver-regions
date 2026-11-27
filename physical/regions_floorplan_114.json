@@ -1,0 +1,61 @@
+{
+  "description": "23row fullwidth central counter band; TX/RX and clock support beside unchangedPHY; upper snapshot/BIST/SPI adjacentcolumns; touchinghorizontalbandboundaries;1.68um verticalgaps; all81rowlevelsretained.",
+  "regions": {
+    "tx": {
+      "bbox_um": [
+        138.88,
+        3.92,
+        244.16,
+        66.64
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        245.84,
+        3.92,
+        346.08,
+        66.64
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        138.88,
+        66.64,
+        346.08,
+        82.32
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        0.56,
+        82.32,
+        346.08,
+        172.48
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        0.56,
+        172.48,
+        128.24,
+        321.44
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        129.92,
+        172.48,
+        228.48,
+        321.44
+      ]
+    },
+    "spi": {
+      "bbox_um": [
+        230.16,
+        172.48,
+        346.08,
+        321.44
+      ]
+    }
+  }
+}

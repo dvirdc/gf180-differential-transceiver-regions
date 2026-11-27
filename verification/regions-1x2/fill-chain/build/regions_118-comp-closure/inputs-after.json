@@ -1,0 +1,19 @@
+{
+  "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945",
+  "/work/build/regions_118-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds": "d86cb1d0adee258f6c0c698087f04dee88435ba8644ca8fea6b05db141e3d54f",
+  "/work/build/regions_118-candidate/precheck/drc_gf180mcuD.xml": "e8aff76f0748b20a1355aa26e83e3003746b2f7ea520a2cf9da50cb7a31b4415",
+  "/work/build/tt-tools/tech/gf180mcuD/def/analog/tt_analog_1x2.def": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
+  "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8-comp-fill/summary.json": "bb2080b74683ade335c3ee91ee1396ff549d3eed41a35f14af98861ca00c1eed",
+  "/work/build/regions_118-candidate/precheck/summary.json": "db79b2a6ac350a9b97d43ae9a3a71ff801517e54e63113c438aef341531f508c",
+  "/work/build/regions_118-candidate/export.json": "9c359935dda057e755a6e9516245f725afd56a3dfca2e7901d79c20ebcdb5101",
+  "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8-comp-fill/fill_comp_only.rb": "b8f9b738a62a033373d0aa87775dd7fd882a3cfa838b9b72e4752fc11db1b88d",
+  "/work/scripts/close_compact_regions_comp.py": "7e98d2fa4428e1137f78b256171888e5f02744ca181fa582a8f3060f016b6efb",
+  "/work/build/regions_118-candidate/info.yaml": "af5a21305e1a913492f778d8230b517ab9cbcf00fcc8c8a7dbcaf3665ce65870",
+  "/work/build/regions_118-candidate/src/project.v": "0d143b96779efd8ee733ece4b660ce6fdabb8bc26b2822385aeb60af5bba76d4",
+  "/work/build/regions_118-candidate/lef/tt_um_dvirdc_gf180_diff8.lef": "1aefc86ebc951ac40e2d0bf05ad3695c697c85509876d73d2cff79d84e2eb843",
+  "/work/build/regions_118-candidate/gds/tt_um_dvirdc_gf180_diff8.v": "15773e7c83263a8cd7aab3b23ffaeed0e3f9b854b4bb32eb3da642658d810932",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_comp.rb": "d0c6a7842bd594c8dbdf6cace44eb0a7e7d173684811e853358cad2d64da4024",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_all.rb": "50c408c946eecbbfbbcf80a5256fb7798784f24b3d74e6f6894dcc9e6888544f",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_comp.rb": "f2f46c908e2c97d7d7491ca602d91b4c29a97e3b60130446998e59acc38a8cc8",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/gf180mcu.drc": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8"
+}

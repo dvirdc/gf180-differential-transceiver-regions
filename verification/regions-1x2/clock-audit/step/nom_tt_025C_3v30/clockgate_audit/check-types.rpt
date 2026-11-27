@@ -1,0 +1,30 @@
+No paths found.
+Pin: _4253_/CLK
+Check: sequential_clock_pulse_width
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   4.953315    4.953315   clock network delay (propagated)
+   0.000000    4.953315   _4253_/CLK
+               4.953315   open edge arrival time
+
+ 312.500000  312.500000   clock clk (fall edge)
+   4.280423  316.780426   clock network delay (propagated)
+   0.000000  316.780426   _4253_/CLK
+   0.450683  317.231110   clock reconvergence pessimism
+             317.231110   close edge arrival time
+-----------------------------------------------------------------
+               0.812000   required pulse width (high)
+             312.277802   actual pulse width
+-----------------------------------------------------------------
+             311.465790   slack (MET)
+
+
+Pin: _4146_/CLK
+             625.000000   period
+              -1.768000   min period
+-----------------------------------------------------------------
+             623.231995   slack (MET)
+
+

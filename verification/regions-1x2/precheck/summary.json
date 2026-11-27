@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "gds_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+  "gds_path": "build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "input_sha256": {
+    "gds/tt_um_dvirdc_gf180_diff8.gds": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
+    "gds/tt_um_dvirdc_gf180_diff8.v": "15773e7c83263a8cd7aab3b23ffaeed0e3f9b854b4bb32eb3da642658d810932",
+    "lef/tt_um_dvirdc_gf180_diff8.lef": "1aefc86ebc951ac40e2d0bf05ad3695c697c85509876d73d2cff79d84e2eb843",
+    "info.yaml": "af5a21305e1a913492f778d8230b517ab9cbcf00fcc8c8a7dbcaf3665ce65870",
+    "src/project.v": "0d143b96779efd8ee733ece4b660ce6fdabb8bc26b2822385aeb60af5bba76d4"
+  },
+  "tt_tools_commit": "0922544e6c7f6126047c3fba720b0437fa32a1b8",
+  "pdk_revision": "1689ac3f2dc763876eaf967227c7dfe831b031ae",
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "returncode": 0,
+  "report_sha256": {
+    "results.xml": "1a23ef19d050a2119bce7e02815e94eee9f6cadc2bf50b181f8fdfb4a93aa862",
+    "drc_zero_area.xml": "dbd41444d5fe984736fa10c47e6db749fbc0aa078bc6be6089b8b7a40561d2c2",
+    "drc_gf180mcuD.xml": "b2c7335128e9a4a1fba4fb789e73d544f73418dc9d5a7e2a1536007b32d23c6c",
+    "results.md": "3e2d5f7aec5f0274d2a6b0b5eaf236b2c737dd1b224d829d2c9ceafd210e9aeb",
+    "drc_antenna.xml": "92dcb5ce158a6035709c2b2f01a494a732f02ac921697c3fd71f25465a231d7f",
+    "drc_pin_label_purposes_overlapping_drawing.xml": "13d7f2b8a132f949fdce726e4addc1f5e4c68728c1aac65b96f7da91868f9fbd"
+  }
+}

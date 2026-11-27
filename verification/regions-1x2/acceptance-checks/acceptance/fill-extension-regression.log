@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/build/compact-regions-acceptance/check_compact_fill_extension.py", line 36, in <module>
+    physical,digital=package.validate(run,candidate,old/'build/rtl/summary.json',old/'build/regions-evidence/regions_06-mapped/summary.json')
+                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/package_regions_candidate.py", line 22, in validate
+    replay = audit(run,candidate,ROOT/physical['original_prelaunch_receipt'],
+        [ROOT/x['receipt'] for x in physical['continuation_receipts']],
+    ...<2 lines>...
+        supplemental_fill=ROOT/physical['fill_chain']['supplemental_report'] if physical['fill_chain']['supplemental_report'] else None,
+        fill_chain_proof=ROOT/physical['fill_chain']['chain_proof'] if physical['fill_chain']['chain_proof'] else None)
+  File "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/audit_regions_candidate.py", line 695, in audit
+    fill_chain = validate_regions_fill(fill_path,export,gds,supplemental_fill,fill_chain_proof,frame)
+  File "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/audit_regions_candidate.py", line 551, in validate_regions_fill
+    proof_files = validate_comp_chain_proof(proof,chain_proof,official_source,intermediate,final_gds,official,supplement,xor_check,frame)
+  File "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/audit_regions_candidate.py", line 578, in validate_comp_chain_proof
+    require(proof.get('supplemental_geometry_equals_declared_squares') is True,
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            'Independent proof did not compare the actual added geometry with declared squares')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-compact-regions/scripts/package_candidate.py", line 34, in require
+    raise ValueError(message)
+ValueError: Independent proof did not compare the actual added geometry with declared squares

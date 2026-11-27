@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate a completed physically partitioned GF26e 2x2 candidate.
+"""Validate a completed physically partitioned GF26e 1x2 or 2x2 candidate.
 
 All EDA checks must already exist. This script writes only CANDIDATE/physical-audit
 and never claims physical qualification from placement or routing alone.
@@ -15,7 +15,14 @@ from package_candidate import (ROOT, TOP, REVISION, PRECHECK_NAMES, require,
 MACRO_GDS = '8d7696a723315a539f7b4901cae311f87cca9b35516c7dda7cf917dba3faca2b'
 MACRO_LEF = '334a0c0fe722d1ff21fc40b0cbc3aa7c6436c3a4579e08634cf80b372ebfd3fb'
 MACRO_PEX = 'ee74a90df3bf9bd87540dffaa534551a89b7cf249a9c2220b68f6590dcb29d05'
-FRAME = 'fd309cb25df7de3a4cef0b57f9858274663291ce6d449fd48ef1b57d129ed3ba'
+FRAMES = {
+    '1x2': {'path':'physical/tt_analog_1x2.def',
+            'sha256':'482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e',
+            'die_um':[0,0,346.64,325.36]},
+    '2x2': {'path':'physical/tt_analog_2x2.def',
+            'sha256':'fd309cb25df7de3a4cef0b57f9858274663291ce6d449fd48ef1b57d129ed3ba',
+            'die_um':[0,0,711.2,325.36]},
+}
 BASE_RTL_SHA256 = {
     'rtl/diff8_digital.v': '5c7a4656036b7c30ca5badb615a74ebcb889459cdab76033536a1aa6e16ebe0b',
     'rtl/diff8_uart_rx.v': '2519e9f6a533ec89008bae1749444dfa8936602187b313cba5368de7389c88ce',
@@ -60,7 +67,20 @@ def bound_hashes(entries):
         result[str(p.resolve())] = expected
     return result
 
-def input_receipts(run, receipt, resumes):
+def selected_frame(config):
+    """Accept only pinned official frames with exact dimensions and bytes."""
+    frame_path = actual_path(config['FP_DEF_TEMPLATE']).resolve()
+    matches = [name for name,spec in FRAMES.items()
+               if frame_path == (ROOT/spec['path']).resolve()]
+    require(len(matches) == 1, 'Unsupported or misplaced official frame')
+    frame = matches[0]; spec = FRAMES[frame]
+    require(sha(frame_path) == spec['sha256'], 'Wrong official '+frame+' frame bytes')
+    require([float(x) for x in config['DIE_AREA']] == spec['die_um'],
+            'Official frame and die dimensions disagree')
+    return frame
+
+
+def input_receipts(run, receipt, resumes, frame):
     snap = load(receipt)
     require(snap.get('run') == run.name and snap.get('pdk_revision') == REVISION
             and snap.get('recorded_before_flow') is True, 'Invalid prelaunch receipt')
@@ -73,14 +93,14 @@ def input_receipts(run, receipt, resumes):
             'Original command must name one repository physical config')
     hashes = snap.get('inputs_sha256', {})
     required = [configs[0], 'physical/signoff.sdc', 'physical/magicrc',
-        'physical/tt_analog_2x2.def', 'physical/phy_reference.spice',
+        FRAMES[frame]['path'], 'physical/phy_reference.spice',
         *BASE_RTL_SHA256, 'build/physical/phy/gf180_diff_phy.gds',
         'build/physical/phy/gf180_diff_phy.lef', 'tools/gf180_regions_flow.py',
         'tools/gf180_balanced_clockgate_flow.py', 'tools/synthesize_balanced_clockgate.py',
         'tools/classify_regions.py', 'tools/place_regions.py',
         'tools/run_librelane.py', 'tools/run_regions_trial.py']
     require(set(required).issubset(hashes), 'Prelaunch receipt omits implementation inputs')
-    require(hashes['physical/tt_analog_2x2.def'] == FRAME, 'Wrong official 2x2 frame bytes')
+    require(hashes[FRAMES[frame]['path']] == FRAMES[frame]['sha256'], 'Wrong official '+frame+' frame bytes')
     require(hashes['build/physical/phy/gf180_diff_phy.gds'] == MACRO_GDS
             and hashes['build/physical/phy/gf180_diff_phy.lef'] == MACRO_LEF,
             'Wrong compact analog macro bytes')
@@ -111,7 +131,7 @@ def input_receipts(run, receipt, resumes):
     return snap, checked, [], resume_records
 
 
-def check_regions(run, report_path, current_inputs):
+def check_regions(run, report_path, current_inputs, frame):
     """Recompute placement claims from a complete, final-ODB-bound readout.
 
     The classifier is replayed against the actual mapped netlist/JSON. Region
@@ -183,7 +203,7 @@ def check_regions(run, report_path, current_inputs):
     def overlaps(a,b):
         return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
     boxes = {name:box(item['bbox_um']) for name,item in regions.items()}
-    die = [0,0,711.2,325.36]
+    die = FRAMES[frame]['die_um']
     for name,bounds in boxes.items():
         require(inside(bounds,die), 'Region outside the tile: '+name)
         row = report['regions'][name]
@@ -415,7 +435,7 @@ def check_analog():
         'loaded_cases_passed':60,'checked_bit_decisions':7200,'matrices':matrices,'files_sha256':files,
         'limitations':['Standalone Magic DRC0 and full29-device LVS; archived standalone KLayout DCF.1a remains disclosed. Final integrated fill/precheck independently required.', 'Macro-only extracted RC; no integrated digital coupling/noise, mismatch, switch RC, independent switch LVS or post-fill RC claim.']}
 
-def validate_regions_fill(official_report, export, final_gds, supplemental_report=None, chain_proof=None):
+def validate_regions_fill(official_report, export, final_gds, supplemental_report=None, chain_proof=None, frame='2x2'):
     """Preserve the official fill validator and separately prove bounded closure.
 
     Supplemental fill is an explicitly custom second stage. It cannot waive any
@@ -432,6 +452,8 @@ def validate_regions_fill(official_report, export, final_gds, supplemental_repor
               'official_report_sha256':sha(official_report),'official_output_sha256':sha(intermediate),
               'supplemental_report':None,'chain_proof':None}
     if supplemental_report:
+        require(frame in FRAMES, 'Unsupported supplemental-fill frame')
+        expected_bbox = FRAMES[frame]['die_um']
         require(chain_proof is not None, 'Supplemental COMP needs an independent full-chain geometry proof')
         supplement = load(supplemental_report)
         require(supplement.get('passed') is True and supplement.get('inputs_unchanged') is True,
@@ -447,6 +469,17 @@ def validate_regions_fill(official_report, export, final_gds, supplemental_repor
                       if Path(name).suffix == '.py' and digest == supplement['generator_sha256']]
         require(len(generators) == 1, 'Supplemental generator missing or ambiguous')
         generator = generators[0]
+        if frame == '1x2':
+            require(generator.resolve() == (ROOT/'scripts/close_compact_regions_comp.py').resolve(),
+                    'Compact closure must use its separately reviewed generator')
+            require(supplement.get('frame') == '1x2'
+                    and supplement.get('frame_sha256') == FRAMES[frame]['sha256'],
+                    'Compact closure frame provenance differs')
+            require(any(Path(name).name == 'tt_analog_1x2.def' and digest == FRAMES[frame]['sha256']
+                        for name,digest in checked.items()), 'Compact closure omits the pinned official frame')
+            require(official['dummy_comp_added_area_um2'] == 825
+                    and official['dummy_comp_added_regions'] == 33,
+                    'Compact closure is restricted to the reviewed official-fill geometry')
         before = load(supplemental_report.parent/'inputs-before.json'); after = load(supplemental_report.parent/'inputs-after.json')
         require(before == after == supplement['input_sha256'], 'Supplemental inputs changed during execution')
         require(checked.get(str(intermediate)) == sha(intermediate), 'Supplemental receipt omits official output')
@@ -460,10 +493,14 @@ def validate_regions_fill(official_report, export, final_gds, supplemental_repor
         require(lattice['basis_um'] == [[8,1.6],[1.6,8]] and lattice['origin_um'] == [0,0]
                 and lattice['square_um'] == [5,5] and 'bbox lower-left' in lattice['origin_semantics'],
                 'Supplemental squares do not use the verified official lattice')
-        marker = 'polygon: (149,10;149,30.4;157,30.4;157,32;178.89,32;178.89,10)'
+        marker = ('polygon: (10,36.095;10,59.2;32,59.2;32,36.095)' if frame == '1x2'
+                  else 'polygon: (149,10;149,30.4;157,30.4;157,32;178.89,32;178.89,10)')
         require(supplement['marker'] == marker, 'Supplement targets an unreviewed density marker')
         squares = supplement['added_squares']
-        require(isinstance(squares,list) and 0 < len(squares) <= 8, 'Unbounded supplemental fill')
+        require(isinstance(squares,list) and 0 < len(squares) <= (1 if frame == '1x2' else 8), 'Unbounded supplemental fill')
+        if frame == '1x2':
+            require(squares == [{'lattice_indices':[2,5], 'bbox_um':[24.0,43.2,29.0,48.2]}],
+                    'Compact supplemental geometry differs from the independently reviewed square')
         indices = set()
         for item in squares:
             ij = item['lattice_indices']; bounds = item['bbox_um']
@@ -472,13 +509,17 @@ def validate_regions_fill(official_report, export, final_gds, supplemental_repor
             i,j = ij; x=8*i+1.6*j; y=1.6*i+8*j
             require(len(bounds) == 4 and all(math.isfinite(float(a)) and abs(a-b) < 1e-7
                     for a,b in zip(bounds,[x,y,x+5,y+5])), 'Supplemental box is not a full lattice-aligned5x5 square')
-            require(x >= 149-1e-7 and y >= 10-1e-7 and x+5 <= 178.89+1e-7 and y+5 <= 32+1e-7
-                    and (y+5 <= 30.4+1e-7 or x >= 157-1e-7), 'Supplemental square escapes the sole residual marker')
+            if frame == '1x2':
+                require(x >= 10-1e-7 and y >= 36.095-1e-7 and x+5 <= 32+1e-7 and y+5 <= 59.2+1e-7,
+                        'Compact supplemental square escapes the sole residual marker')
+            else:
+                require(x >= 149-1e-7 and y >= 10-1e-7 and x+5 <= 178.89+1e-7 and y+5 <= 32+1e-7
+                        and (y+5 <= 30.4+1e-7 or x >= 157-1e-7), 'Supplemental square escapes the sole residual marker')
         require(supplement['added_area_um2'] == 25*len(squares) and supplement['added_regions'] == len(squares),
                 'Supplemental geometry amount differs from recorded squares')
         for key in ['all_other_layers_unchanged','labels_unchanged','bbox_unchanged']:
             require(supplement.get(key) is True, 'Supplemental geometry preservation missing: '+key)
-        require(supplement.get('dummy_comp_removals') is False and supplement['bbox_um'] == [0,0,711.2,325.36]
+        require(supplement.get('dummy_comp_removals') is False and supplement['bbox_um'] == expected_bbox
                 and supplement['local_dcf_derivation_remaining'] == 0, 'Incomplete supplemental geometry proof')
         def xor_check(rows,area):
             require(isinstance(rows,list) and rows, 'Missing all-layer XOR inventory')
@@ -507,7 +548,7 @@ def validate_regions_fill(official_report, export, final_gds, supplemental_repor
         require(len(items) == 1 and items[0].findtext('category').strip("'") == 'DCF.1a'
                 and items[0].findtext('values/value') == marker, 'Original failure was not the bounded DCF.1a marker')
         proof = load(chain_proof)
-        proof_files = validate_comp_chain_proof(proof,chain_proof,official_source,intermediate,final_gds,official,supplement,xor_check)
+        proof_files = validate_comp_chain_proof(proof,chain_proof,official_source,intermediate,final_gds,official,supplement,xor_check,frame)
         files.update(proof_files)
         files.update([supplemental_report,chain_proof,generator,supplemental_report.parent/'inputs-before.json',supplemental_report.parent/'inputs-after.json'])
         files.update(Path(name) for name in checked if Path(name).is_relative_to(ROOT))
@@ -524,7 +565,7 @@ def validate_regions_fill(official_report, export, final_gds, supplemental_repor
     return result
 
 
-def validate_comp_chain_proof(proof,path,source,intermediate,output,official,supplement,xor_check):
+def validate_comp_chain_proof(proof,path,source,intermediate,output,official,supplement,xor_check,frame='2x2'):
     require(proof.get('passed') is True and proof.get('inputs_unchanged') is True,
             'Independent COMP-chain proof incomplete')
     require(proof.get('allowed_changes') == 'Additions only on22/4 (Dummy COMP), with no removals. All other layer regions, labels and tile extent exactly unchanged.',
@@ -534,6 +575,11 @@ def validate_comp_chain_proof(proof,path,source,intermediate,output,official,sup
         require(local_path(proof[key]).resolve() == actual and proof[digest_key] == sha(actual),
                 'Combined COMP proof source/output mismatch: '+key)
     script = local_path(proof['script']).resolve(); generator = local_path(proof['generator']).resolve()
+    if frame == '1x2':
+        require(proof.get('supplemental_geometry_equals_declared_squares') is True,
+                'Independent proof did not compare the actual added geometry with declared squares')
+        require(script == (ROOT/'scripts/verify_compact_regions_fill_chain.py').resolve(),
+                'Compact closure must use its independent reviewed chain verifier')
     require(script != generator and proof['script_sha256'] == sha(script)
             and proof['generator_sha256'] == sha(generator) == supplement['generator_sha256'],
             'Independent proof/generator source changed')
@@ -560,7 +606,7 @@ def validate_comp_chain_proof(proof,path,source,intermediate,output,official,sup
                 and row['source_gds_sha256'] == sha(a) and row['gds_sha256'] == sha(b),
                 'Independent chain stage is detached: '+key)
         require(row['no_dummy_comp_removals'] is True and row['labels_unchanged'] is True
-                and row['bbox_unchanged'] is True and row['bbox_um'] == [0,0,711.2,325.36],
+                and row['bbox_unchanged'] is True and row['bbox_um'] == FRAMES[frame]['die_um'],
                 'Independent stage changes existing geometry/labels/bbox: '+key)
         require(row['dummy_comp_added_area_um2'] == area and row['dummy_comp_added_regions'] == count,
                 'Independent stage added geometry count/area differs: '+key)
@@ -573,8 +619,9 @@ def audit(run, candidate, receipt, resumes, clock_audit, region_audit, check_onl
     require(candidate.is_dir(), 'Candidate does not exist; complete routing/export first')
     out = candidate/'physical-audit'
     require(check_only or not out.exists(), 'Refusing to overwrite candidate physical audit')
-    snap, current_inputs, input_exceptions, resume_records = input_receipts(run, receipt, resumes)
     config = load(run / 'resolved.json')
+    frame = selected_frame(config)
+    snap, current_inputs, input_exceptions, resume_records = input_receipts(run, receipt, resumes, frame)
     require(config['PDK'] == 'gf180mcuD' and config['SYNTH_ARITH_TREE'] is False,
             'Wrong PDK or missing verified synthesis workaround')
     for key in ['PNR_SDC_FILE','SIGNOFF_SDC_FILE']:
@@ -586,9 +633,8 @@ def audit(run, candidate, receipt, resumes, clock_audit, region_audit, check_onl
     require(float(config['CLOCK_PERIOD']) == 625 and config['STD_CELL_LIBRARY'] == 'gf180mcu_fd_sc_mcu7t5v0', 'Wrong compact clock/library')
     macro = config['MACROS']['gf180_diff_phy']
     require(len(macro['gds']) == len(macro['lef']) == 1 and sha(actual_path(macro['gds'][0])) == MACRO_GDS and sha(actual_path(macro['lef'][0])) == MACRO_LEF, 'Resolved flow macro is not selected compact macro')
-    require(config['FP_DEF_TEMPLATE'].endswith('/physical/tt_analog_2x2.def') and [float(x) for x in config['DIE_AREA']] == [0, 0, 711.2, 325.36], 'Wrong compact frame')
     info = load(candidate / 'info.yaml')['project']
-    require(info['tiles'] == '2x2' and info['top_module'] == TOP and info['analog_pins'] == 4 and info['uses_vapwr'] is False, 'Wrong compact candidate metadata')
+    require(info['tiles'] == frame and info['top_module'] == TOP and info['analog_pins'] == 4 and info['uses_vapwr'] is False, 'Wrong compact candidate metadata')
     require(len(expected) == 9 and sorted(config['STA_CORNERS']) == expected, 'Wrong timing corners')
     require(config['SCL_POWER_PINS'] == ['VDD', 'VNW']
             and config['SCL_GROUND_PINS'] == ['VSS', 'VPW'], 'Wrong native supply/well pin mapping')
@@ -637,7 +683,7 @@ def audit(run, candidate, receipt, resumes, clock_audit, region_audit, check_onl
     require(not nonzero_rules or nonzero_rules == {'DCF.1a': raw_drc}, 'Unexpected raw DRC rule failure')
     gds = candidate / 'gds' / (TOP + '.gds'); final_hash = sha(gds)
     export = load(candidate / 'export.json')
-    require(local_path(export['run']).resolve() == run and export['frame'] == '2x2' and export['frame_sha256'] == FRAME, 'Export run/frame mismatch')
+    require(local_path(export['run']).resolve() == run and export['frame'] == frame and export['frame_sha256'] == FRAMES[frame]['sha256'], 'Export run/frame mismatch')
     require((candidate/'gds'/(TOP+'.v')).read_text() == source_pnl.read_text()+'\n'+(ROOT/'rtl/gf180_diff_phy_blackbox.v').read_text(), 'Candidate netlist differs from actual routed powered netlist')
     require(export['source_gds_sha256'] == sha(source_gds)
             and export['conductive_geometry_unchanged'] is True and export['changed_layers'] == [],
@@ -646,7 +692,7 @@ def audit(run, candidate, receipt, resumes, clock_audit, region_audit, check_onl
             and export.get('lef_sha256') == sha(candidate/'lef'/(TOP+'.lef')),
             'Exported LEF is stale or detached from the selected Magic view')
     fill_path = official_fill or candidate / 'gds' / (TOP + '-comp-fill') / 'summary.json'
-    fill_chain = validate_regions_fill(fill_path,export,gds,supplemental_fill,fill_chain_proof)
+    fill_chain = validate_regions_fill(fill_path,export,gds,supplemental_fill,fill_chain_proof,frame)
     lvs_path = candidate / 'verification/summary.json'; lvs = load(lvs_path)
     require(lvs['passed'] is True and lvs['gds_sha256'] == final_hash, 'Final filled-GDS LVS missing/stale')
     require(lvs['reference_spice_sha256'] == sha(ROOT / 'physical/phy_reference.spice'), 'Stale LVS reference')
@@ -707,8 +753,8 @@ def audit(run, candidate, receipt, resumes, clock_audit, region_audit, check_onl
                  'Shuttle/package/board, full post-fill integration and silicon qualification remain.']}
     clock = check_clock_audit(run, clock_audit, expected)
     analog = check_analog()
-    regions = check_regions(run, region_audit, current_inputs)
-    result.update(frame='2x2', die_um=[711.2,325.36], region_audit=regions, original_prelaunch_receipt=relative(receipt),
+    regions = check_regions(run, region_audit, current_inputs, frame)
+    result.update(frame=frame, die_um=FRAMES[frame]['die_um'][2:], region_audit=regions, original_prelaunch_receipt=relative(receipt),
         original_prelaunch_receipt_sha256=sha(receipt), historical_input_exceptions=input_exceptions,
         clock_audit=clock, compact_analog=analog, continuation_receipts=resume_records,
         source_input_sha256=current_inputs, candidate_sha256={str(p.relative_to(candidate)):sha(p) for p in [gds,candidate/'lef'/(TOP+'.lef'),candidate/'gds'/(TOP+'.v'),candidate/'info.yaml',candidate/'src/project.v']})

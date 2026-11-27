@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "nested_diode_only_wrapped": true,
+  "native_checker_class_unchanged": true,
+  "all_native_arguments_and_postcall_path_preserved": true,
+  "changed_upstream_rejected": true,
+  "pinned_tcl_sha256": "ac89a9dafd46e5f8803d2ca9937a85f2ec8d19e6aa3617261413ae52f46663b1",
+  "flow_sha256": "b6b68bf87aa29b0771de1029a4ed39e905d1d0b32eb2479b801b796c9bcf8560"
+}

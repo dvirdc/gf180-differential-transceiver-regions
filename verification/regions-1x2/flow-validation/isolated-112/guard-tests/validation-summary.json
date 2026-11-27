@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "flow_sha256": "b6b68bf87aa29b0771de1029a4ed39e905d1d0b32eb2479b801b796c9bcf8560",
+  "post_drt_wrapper_unchanged_vs_head": true,
+  "post_drt_wrapper_sha256": "34def6a55e7d87514eb2e4638b0d290245c3c7064ce9ae4328851de6b9ea1a80",
+  "python_syntax_valid": true,
+  "real_replay": "build/pregrt-antenna-replay-112-v2/summary.json",
+  "semantic_cross_odb_comparison": "build/pregrt-antenna-replay-112-v2/independent-semantic-check.json",
+  "same_live_object_identity": "Runtime snapshot compares cget -this of original instances, masters, ITerms, nets, groups, regions, rows and sites; no unsupported numeric ID accessors used.",
+  "forced_native_error": "forced-error.log",
+  "native_unfreeze_and_move_guard": "mutation-after-native-unfreeze.log",
+  "upstream_and_scope_guards": "injection-guards.json",
+  "native_command": "repair_antennas gf180mcu_fd_sc_mcu7t5v0__antenna -iterations 3 -ratio_margin 10",
+  "native_source": {
+    "openroad_commit": "dcf36133a369abc8f3c5e5738cd4d82e4903c0e0",
+    "url": "https://github.com/The-OpenROAD-Project/OpenROAD/blob/dcf36133a369abc8f3c5e5738cd4d82e4903c0e0/src/grt/src/RepairAntennas.cpp#L134-L226",
+    "finding": "The GlobalRouting path does not freeze every original; native blanket freeze/restore is conditional on DetailedRouting. Wrapper explicitly freezes originals and rejects any later movement, including possible native violating-gate unfreeze between iterations.",
+    "librelane_antenna_repair_tcl_sha256": "ac89a9dafd46e5f8803d2ca9937a85f2ec8d19e6aa3617261413ae52f46663b1"
+  },
+  "preserved_failure_evidence": [
+    "physical/runs/regions_112",
+    "build/pregrt-antenna-replay-112",
+    "build/pregrt-antenna-replay-112-v2/identity-check.log",
+    "mutation.log"
+  ],
+  "notes": "First identity-check attempt failed on unsupported getId and was superseded by semantic comparison plus runtime identity proof. First mutation stub was stopped earlier by native OpenDB ODB-0359 because cell was FIRM; refined guard explicitly unfreezes in test stub and verifies wrapper rejection."
+}

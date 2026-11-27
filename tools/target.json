@@ -50,17 +50,17 @@
     "clock_transition": 0.15
   },
   "frame": {
-    "tiles": "2x2",
-    "width_um": 711.2,
+    "tiles": "1x2",
+    "width_um": 346.64,
     "height_um": 325.36,
     "def_units_per_um": 2000,
     "signal_pins_in_template": 51,
     "analog_pins_requested": 4,
     "analog_pins_max_user": 6,
-    "path": "physical/tt_analog_2x2.def",
-    "sha256": "fd309cb25df7de3a4cef0b57f9858274663291ce6d449fd48ef1b57d129ed3ba",
-    "git_blob": "eecf8cf7c4a3ebf1ff512df3b122f4d2ef7f6413",
-    "source_path": "tech/gf180mcuD/def/analog/tt_analog_2x2.def"
+    "path": "physical/tt_analog_1x2.def",
+    "sha256": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
+    "git_blob": "d087d89636d20c5e096155217cfd463710cdbbf2",
+    "source_path": "tech/gf180mcuD/def/analog/tt_analog_1x2.def"
   },
   "project_top_metal_layer": "Metal4",
   "power_grid_guidance": {
@@ -89,7 +89,7 @@
     "shuttle_build": "https://github.com/TinyTapeout/tinytapeout-gf-26e/blob/1c5f849a3b6b6c9b71a867ad6ebda867863dd97a/.github/workflows/gds.yaml",
     "shuttle_submodules": "https://github.com/TinyTapeout/tinytapeout-gf-26e/tree/1c5f849a3b6b6c9b71a867ad6ebda867863dd97a",
     "tt_technology": "https://github.com/TinyTapeout/tt-support-tools/blob/0922544e6c7f6126047c3fba720b0437fa32a1b8/tech.py",
-    "analog_frame": "https://github.com/TinyTapeout/tt-support-tools/blob/0922544e6c7f6126047c3fba720b0437fa32a1b8/tech/gf180mcuD/def/analog/tt_analog_2x2.def",
+    "analog_frame": "https://github.com/TinyTapeout/tt-support-tools/blob/0922544e6c7f6126047c3fba720b0437fa32a1b8/tech/gf180mcuD/def/analog/tt_analog_1x2.def",
     "power_stripe_example": "https://github.com/TinyTapeout/tt-support-tools/blob/0922544e6c7f6126047c3fba720b0437fa32a1b8/tech/gf180mcuD/def/analog/magic_init_project.tcl",
     "mux_supply_config": "https://github.com/TinyTapeout/tt-multiplexer/blob/aab1e278ef8e10eaa78b30369438c86107d02a8b/cfg/gf180mcuD.yaml",
     "mux_toolchain_lock": "https://github.com/TinyTapeout/tt-multiplexer/blob/aab1e278ef8e10eaa78b30369438c86107d02a8b/flake.lock",
@@ -118,7 +118,7 @@
   "ciel_common_component_implicit": true,
   "design": {
     "top_module": "tt_um_dvirdc_gf180_diff8",
-    "tiles": "2x2",
+    "tiles": "1x2",
     "clock_hz": 1600000,
     "default_line_rate_bps": 100000,
     "serial_format": "8N1",
@@ -137,24 +137,24 @@
     "normal_receive_buffer_bytes": 1,
     "flow_control": false,
     "loopback": "External TX+ to RX+ and TX- to RX- on the same project through shuttle analog access switches",
-    "physical_signoff_status": "LOCAL_REGIONS_06_FILLED_GDS_CHECKS_PASS",
-    "implementation_run": "regions_06",
+    "physical_signoff_status": "LOCAL_REGIONS_118_FILLED_GDS_CHECKS_PASS",
+    "implementation_run": "regions_118",
     "flip_flops": 598,
     "native_clock_gates": 16,
     "always_enabled_clock_balance_gates": 1,
     "synthesis_cell_area_um2": 78851.584,
-    "digital_placement_utilization": 0.457296227554,
+    "digital_placement_utilization": 0.8924978310472814,
     "compact_phy_um": [
       125,
       65
     ],
-    "die_area_um2": 231396.032,
-    "core_area_um2": 223686.4896,
-    "final_non_filler_cell_area_um2": 98575.456,
-    "combined_core_utilization": 0.477008943145,
-    "non_filler_standard_cells": 4576,
-    "ordinary_filler_cells": 4580,
-    "placed_instances": 9157,
+    "die_area_um2": 112782.7904,
+    "core_area_um2": 109709.5104,
+    "final_non_filler_cell_area_um2": 90663.9552,
+    "combined_core_utilization": 0.9004593570768501,
+    "non_filler_standard_cells": 3875,
+    "ordinary_filler_cells": 1343,
+    "placed_instances": 5219,
     "functional_regions": 7
   },
   "reproduction": {
@@ -167,13 +167,15 @@
     "github_pages": false,
     "implementation_flow": "GF180RegionsClassic",
     "implementation_driver": "tools/gf180_regions_flow.py",
-    "implementation_config": "physical/regions_06.json",
+    "implementation_config": "physical/regions_118.json",
     "compact_macro_package": "experiments/compact-phy",
     "historical_2x2_commit": "dc81136485ec0d8a0e100307a48a231a246e4c7f",
-    "region_floorplan": "physical/regions_floorplan_03.json",
+    "region_floorplan": "physical/regions_floorplan_116.json",
     "preserved_1x2_commit": "76001b199c746e8c4f0f24ee2d5f42cadb3d7ae6",
     "official_fill_driver": "scripts/fill_wrapper_comp.py",
-    "supplemental_fill_driver": "scripts/close_regions_comp.py",
-    "fill_chain_verifier": "scripts/verify_regions_fill_chain.py"
+    "supplemental_fill_driver": "scripts/close_compact_regions_comp.py",
+    "fill_chain_verifier": "scripts/verify_compact_regions_fill_chain.py",
+    "preserved_regional_2x2_commit": "b4f509e01dfdaf51cde4035a5c5deff18dfeacff",
+    "supplemental_fill_scope": "Custom tile-local closure of the exact residual DCF.1a marker after unchanged official COMP-only fill; official decks and actual die-scribe rules unchanged."
   }
 }

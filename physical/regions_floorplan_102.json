@@ -1,0 +1,61 @@
+{
+  "description": "1x2 iteration: transfer four row levels from SPI to BIST(3) and TX(1), based on actual GPL pin-density inflation; all row levels retained.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        0.56,
+        239.12,
+        190.4,
+        321.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        78.4,
+        190.4,
+        113.68
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        0.56,
+        117.6,
+        190.4,
+        148.96
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        152.88,
+        190.4,
+        235.2
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        191.52,
+        3.92,
+        346.08,
+        192.08
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        191.52,
+        196,
+        346.08,
+        321.44
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        136.64,
+        3.92,
+        190.4,
+        74.48
+      ]
+    }
+  }
+}

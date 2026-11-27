@@ -1,0 +1,184 @@
+Startpoint: _4436_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3975_ (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+   0.342798    0.342798 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.405210    0.748008 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.394125    1.142133 ^ balanced_always_icg/Q (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+   0.899562    2.041695 ^ clkbuf_0_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.707028    2.748723 ^ clkbuf_3_7__f_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.449285    3.198008 ^ clkbuf_leaf_29_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.001311    3.199319 ^ _4436_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   0.770514    3.969833 v _4436_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   1.123238    5.093071 ^ _2103_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_1)
+   0.554978    5.648050 ^ wire119/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   1.729103    7.377152 v _2106_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+   0.877587    8.254740 ^ _2285_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+   0.555521    8.810261 ^ _2287_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)
+   0.322852    9.133112 v _2288_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.733884    9.866997 ^ _2290_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.004638    9.871634 ^ _3975_/E (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+               9.871634   data arrival time
+
+ 625.000000  625.000000   clock clk (rise edge)
+   0.000000  625.000000   clock source latency
+   0.000000  625.000000 ^ clk (in)
+   0.310138  625.310120 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.366640  625.676758 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.463672  626.140442 ^ delaybuf_2_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.000853  626.141296 ^ _3975_/CLK (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+  -0.250000  625.891296   clock uncertainty
+   0.071239  625.962524   clock reconvergence pessimism
+  -0.449565  625.512939   library setup time
+             625.512939   data required time
+-----------------------------------------------------------------
+             625.512939   data required time
+              -9.871634   data arrival time
+-----------------------------------------------------------------
+             615.641296   slack (MET)
+
+
+Startpoint: _4435_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3975_ (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+   0.342798    0.342798 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.405210    0.748008 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.394125    1.142133 ^ balanced_always_icg/Q (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+   0.899562    2.041695 ^ clkbuf_0_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.707028    2.748723 ^ clkbuf_3_7__f_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.450400    3.199122 ^ clkbuf_leaf_27_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.002518    3.201641 ^ _4435_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   0.712353    3.913994 v _4435_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   1.094727    5.008721 ^ _2103_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_1)
+   0.554978    5.563699 ^ wire119/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   1.729103    7.292802 v _2106_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+   0.877587    8.170389 ^ _2285_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+   0.555521    8.725910 ^ _2287_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)
+   0.322852    9.048762 v _2288_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.733884    9.782646 ^ _2290_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.004638    9.787284 ^ _3975_/E (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+               9.787284   data arrival time
+
+ 625.000000  625.000000   clock clk (rise edge)
+   0.000000  625.000000   clock source latency
+   0.000000  625.000000 ^ clk (in)
+   0.310138  625.310120 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.366640  625.676758 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.463672  626.140442 ^ delaybuf_2_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.000853  626.141296 ^ _3975_/CLK (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+  -0.250000  625.891296   clock uncertainty
+   0.071239  625.962524   clock reconvergence pessimism
+  -0.449565  625.512939   library setup time
+             625.512939   data required time
+-----------------------------------------------------------------
+             625.512939   data required time
+              -9.787284   data arrival time
+-----------------------------------------------------------------
+             615.725647   slack (MET)
+
+
+Startpoint: _4434_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3975_ (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+   0.342798    0.342798 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.405210    0.748008 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.394125    1.142133 ^ balanced_always_icg/Q (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+   0.899562    2.041695 ^ clkbuf_0_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.707028    2.748723 ^ clkbuf_3_7__f_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.460393    3.209115 ^ clkbuf_leaf_25_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.001351    3.210466 ^ _4434_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   0.717024    3.927490 v _4434_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   1.045834    4.973324 ^ _2103_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_1)
+   0.554978    5.528302 ^ wire119/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   1.729103    7.257405 v _2106_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+   0.877587    8.134992 ^ _2285_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+   0.555521    8.690513 ^ _2287_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)
+   0.322852    9.013365 v _2288_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.733884    9.747249 ^ _2290_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.004638    9.751886 ^ _3975_/E (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+               9.751886   data arrival time
+
+ 625.000000  625.000000   clock clk (rise edge)
+   0.000000  625.000000   clock source latency
+   0.000000  625.000000 ^ clk (in)
+   0.310138  625.310120 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.366640  625.676758 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.463672  626.140442 ^ delaybuf_2_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.000853  626.141296 ^ _3975_/CLK (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+  -0.250000  625.891296   clock uncertainty
+   0.071239  625.962524   clock reconvergence pessimism
+  -0.449565  625.512939   library setup time
+             625.512939   data required time
+-----------------------------------------------------------------
+             625.512939   data required time
+              -9.751886   data arrival time
+-----------------------------------------------------------------
+             615.761047   slack (MET)
+
+
+Startpoint: _4433_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3975_ (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+   0.342798    0.342798 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.405210    0.748008 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.394125    1.142133 ^ balanced_always_icg/Q (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+   0.899562    2.041695 ^ clkbuf_0_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.707028    2.748723 ^ clkbuf_3_7__f_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.460393    3.209115 ^ clkbuf_leaf_25_balanced_always_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.001402    3.210517 ^ _4433_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   0.759911    3.970428 v _4433_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   0.987047    4.957475 ^ _2103_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_1)
+   0.554978    5.512453 ^ wire119/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   1.729103    7.241556 v _2106_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
+   0.877587    8.119143 ^ _2285_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+   0.555521    8.674664 ^ _2287_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)
+   0.322852    8.997516 v _2288_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.733884    9.731400 ^ _2290_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+   0.004638    9.736038 ^ _3975_/E (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+               9.736038   data arrival time
+
+ 625.000000  625.000000   clock clk (rise edge)
+   0.000000  625.000000   clock source latency
+   0.000000  625.000000 ^ clk (in)
+   0.310138  625.310120 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.366640  625.676758 ^ clkbuf_1_0__f_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.463672  626.140442 ^ delaybuf_2_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+   0.000853  626.141296 ^ _3975_/CLK (gf180mcu_fd_sc_mcu7t5v0__icgtp_1)
+  -0.250000  625.891296   clock uncertainty
+   0.071239  625.962524   clock reconvergence pessimism
+  -0.449565  625.512939   library setup time
+             625.512939   data required time
+-----------------------------------------------------------------
+             625.512939   data required time
+              -9.736038   data arrival time
+-----------------------------------------------------------------
+             615.776917   slack (MET)
+
+

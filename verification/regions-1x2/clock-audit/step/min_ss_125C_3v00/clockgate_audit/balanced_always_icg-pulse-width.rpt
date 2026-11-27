@@ -1,0 +1,22 @@
+Pin: balanced_always_icg/CLK
+Check: sequential_clock_pulse_width
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+ 312.500000  312.500000   clock clk (fall edge)
+   2.239148  314.739136   clock network delay (propagated)
+   0.000000  314.739136   balanced_always_icg/CLK
+             314.739136   open edge arrival time
+
+ 625.000000  625.000000   clock clk (rise edge)
+   2.040571  627.040588   clock network delay (propagated)
+   0.000000  627.040588   balanced_always_icg/CLK
+   0.213248  627.253845   clock reconvergence pessimism
+             627.253845   close edge arrival time
+-----------------------------------------------------------------
+               1.587000   required pulse width (low)
+             312.514679   actual pulse width
+-----------------------------------------------------------------
+             310.927643   slack (MET)
+
+

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "scope": "In-memory negative fixtures; no GDS writes",
+  "guard_tests": [
+    {
+      "name": "conductive_layer_addition",
+      "rejected": true,
+      "reason": "Changed non-dummy-COMP geometry: 34/0"
+    },
+    {
+      "name": "dummy_comp_removal",
+      "rejected": true,
+      "reason": "Dummy COMP removal"
+    },
+    {
+      "name": "label_change",
+      "rejected": true,
+      "reason": "Transformed labels changed"
+    },
+    {
+      "name": "extent_change",
+      "rejected": true,
+      "reason": "Pinned 1x2 extent changed"
+    },
+    {
+      "name": "same_area_wrong_position",
+      "rejected": true,
+      "reason": "Observed geometry differs from exact declared square"
+    },
+    {
+      "name": "empty_addition",
+      "rejected": true,
+      "reason": "Observed geometry differs from exact declared square"
+    },
+    {
+      "name": "forged_declaration",
+      "rejected": true,
+      "reason": "Unreviewed square declaration"
+    }
+  ],
+  "source_gds_sha256": "81e6c1a2fd4c2aa654d7b5fb3e0c4fa32f6340c1a134b725da5d92f89e08b945"
+}

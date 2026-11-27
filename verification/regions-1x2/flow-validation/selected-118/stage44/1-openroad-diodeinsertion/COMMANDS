@@ -1,0 +1,1 @@
+openroad -exit -threads 4 -no_splash -metrics /work/physical/runs/regions_118/44-openroad-repairantennas/1-openroad-diodeinsertion/or_metrics_out.json /work/physical/runs/regions_118/44-openroad-repairantennas/1-openroad-diodeinsertion/functional_/antenna_repair.tcl

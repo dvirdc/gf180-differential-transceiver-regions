@@ -1,0 +1,61 @@
+{
+  "description": "horizontal_gap_recovery; unverified contingency; preserves seven distinct enforcedregions and1.12um mainverticalgap; exactPHYmacro unchanged",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        0.56,
+        227.36,
+        183.68,
+        321.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        74.48,
+        95.2,
+        145.04
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        96.32,
+        74.48,
+        183.68,
+        145.04
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        145.04,
+        183.68,
+        227.36
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        184.8,
+        3.92,
+        346.08,
+        196
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        184.8,
+        196,
+        346.08,
+        321.44
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        136.64,
+        3.92,
+        183.68,
+        74.48
+      ]
+    }
+  }
+}

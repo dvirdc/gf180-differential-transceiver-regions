@@ -1,0 +1,50 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ORD-0039] .openroad ignored with -python
+{
+  "passed": true,
+  "input_sha256": "85698d77465c0f9f3c7af84ac7f230843b2a85b2a0a25a6ec228d0c059b9ca8d",
+  "output_sha256": "d4cd6df2889e12be4a8a890adde08f36cc7f2e2b6b6e7d5c5d023feec3948119",
+  "original_instances_exact": 3866,
+  "masters_locations_orientations_statuses_groups_pin_net_names_unchanged": true,
+  "row_geometry_and_region_links_unchanged": true,
+  "original_rows": 151,
+  "regions": 7,
+  "new_diodes": [
+    {
+      "name": "ANTENNA_1",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__antenna",
+      "bbox_dbu": [
+        160160,
+        470400,
+        162400,
+        478240
+      ],
+      "region": "functional_snapshot"
+    },
+    {
+      "name": "ANTENNA_2",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__antenna",
+      "bbox_dbu": [
+        379680,
+        572320,
+        381920,
+        580160
+      ],
+      "region": "functional_spi"
+    },
+    {
+      "name": "ANTENNA_3",
+      "master": "gf180mcu_fd_sc_mcu7t5v0__antenna",
+      "bbox_dbu": [
+        81760,
+        595840,
+        84000,
+        603680
+      ],
+      "region": "functional_snapshot"
+    }
+  ]
+}

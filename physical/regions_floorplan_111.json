@@ -1,0 +1,61 @@
+{
+  "description": "Contingency preserving one-row/one-site outer margins; horizontal gaps recovered; main and TX/RX gaps widened to1.68um to leave.82um between opposingNwell overhangs.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        0.56,
+        227.36,
+        183.68,
+        321.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        0.56,
+        74.48,
+        95.2,
+        145.04
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        96.88,
+        74.48,
+        183.68,
+        145.04
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        145.04,
+        183.68,
+        227.36
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        185.36,
+        3.92,
+        346.08,
+        196
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        185.36,
+        196,
+        346.08,
+        321.44
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        136.64,
+        3.92,
+        183.68,
+        74.48
+      ]
+    }
+  }
+}
