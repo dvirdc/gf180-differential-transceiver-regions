@@ -1,0 +1,19 @@
+{
+  "/work/build/regions_06-candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "08d8c1c8f45a2bb4c1f4d5de6b37e62a8c8a7be5949acb5c14ed0fa01d63f27e",
+  "/work/build/regions_06-candidate/precheck/drc_gf180mcuD.xml": "544541b0d1bc5f2fd2063132bd3616f58e87beac5190120c5f4d142c6e4579c2",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_comp.rb": "d0c6a7842bd594c8dbdf6cace44eb0a7e7d173684811e853358cad2d64da4024",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_all.rb": "50c408c946eecbbfbbcf80a5256fb7798784f24b3d74e6f6894dcc9e6888544f",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_comp.rb": "f2f46c908e2c97d7d7491ca602d91b4c29a97e3b60130446998e59acc38a8cc8",
+  "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/gf180mcu.drc": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
+  "/work/scripts/close_regions_comp.py": "dee09b67a5d92b242e9c9d1b0ae8fef5db4acbcb1b822f392ce9bb6b446716c1",
+  "/work/build/tt-tools/tech/gf180mcuD/def/analog/tt_analog_2x2.def": "fd309cb25df7de3a4cef0b57f9858274663291ce6d449fd48ef1b57d129ed3ba",
+  "/work/build/regions_06-candidate/info.yaml": "e7b5b2b01d00abee0d7955eb92b183e72b92736dfe68b9ace1a95841198f0982",
+  "/work/build/regions_06-candidate/src/project.v": "0d143b96779efd8ee733ece4b660ce6fdabb8bc26b2822385aeb60af5bba76d4",
+  "/work/build/regions_06-candidate/lef/tt_um_dvirdc_gf180_diff8.lef": "583f44cebb363139ba2b702ef7a690b16e93d754ae5f99f1fab8e9e80e67e4a2",
+  "/work/build/regions_06-candidate/gds/tt_um_dvirdc_gf180_diff8.v": "76006d877f26ef177a5d141b14bcbfed85cabfd39ee3ba240d2715558f21ba6b",
+  "/work/build/regions_06-candidate/export.json": "6f19a335ee3d7cc2d97726ba6a62367687a30503059d2db19991daf76236ce86",
+  "/work/build/regions_06-candidate/precheck/summary.json": "ef06ab1a76fc16609764aac2bff9c05292579aea8e81caf459cf0578b644fe8e",
+  "/work/build/regions_06-candidate/unfilled/tt_um_dvirdc_gf180_diff8.gds": "42d844fc43b01209fda0bc5cfae2fe8a6a61b7fec75dfda7b2df3a4879aeb140",
+  "/work/build/regions_06-candidate/gds/tt_um_dvirdc_gf180_diff8-comp-fill/summary.json": "7476149d67c052d285a5585279b0700c2cf597ec5dd063888d209bfb3d6531d5",
+  "/work/build/regions_06-candidate/gds/tt_um_dvirdc_gf180_diff8-comp-fill/fill_comp_only.rb": "b8f9b738a62a033373d0aa87775dd7fd882a3cfa838b9b72e4752fc11db1b88d"
+}

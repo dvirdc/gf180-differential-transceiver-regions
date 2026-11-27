@@ -1,0 +1,257 @@
+{
+  "passed": true,
+  "scope": "Custom additive tile-internal DCF.1a closure after immutable official COMP-only fill; not an official algorithm modification and not standalone signoff.",
+  "source": "build/regions_06-candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "output": "build/regions06-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "source_gds_sha256": "08d8c1c8f45a2bb4c1f4d5de6b37e62a8c8a7be5949acb5c14ed0fa01d63f27e",
+  "gds_sha256": "b7424df0f43129673d7b9ebcc0f8c98a385a4f5eae81935188ef7f78f128d64c",
+  "generator_sha256": "ff4fe552210fb5c9bd1546a7f6afa13b982e3ff88aafa418e72e4e3ccb07922b",
+  "official_comp_algorithm_sha256": "d0c6a7842bd594c8dbdf6cace44eb0a7e7d173684811e853358cad2d64da4024",
+  "official_drc_dummy_comp_sha256": "f2f46c908e2c97d7d7491ca602d91b4c29a97e3b60130446998e59acc38a8cc8",
+  "official_drc_deck_sha256": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
+  "input_sha256": {
+    "/work/build/regions_06-candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "08d8c1c8f45a2bb4c1f4d5de6b37e62a8c8a7be5949acb5c14ed0fa01d63f27e",
+    "/work/build/regions_06-candidate/precheck/drc_gf180mcuD.xml": "544541b0d1bc5f2fd2063132bd3616f58e87beac5190120c5f4d142c6e4579c2",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_comp.rb": "d0c6a7842bd594c8dbdf6cace44eb0a7e7d173684811e853358cad2d64da4024",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/scripts/fill_all.rb": "50c408c946eecbbfbbcf80a5256fb7798784f24b3d74e6f6894dcc9e6888544f",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_comp.rb": "f2f46c908e2c97d7d7491ca602d91b4c29a97e3b60130446998e59acc38a8cc8",
+    "/pdk/gf180mcuD/libs.tech/klayout/tech/drc/gf180mcu.drc": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
+    "/work/build/regions06-comp-closure/close_comp.py": "ff4fe552210fb5c9bd1546a7f6afa13b982e3ff88aafa418e72e4e3ccb07922b",
+    "/work/build/tt-tools/tech/gf180mcuD/def/analog/tt_analog_2x2.def": "fd309cb25df7de3a4cef0b57f9858274663291ce6d449fd48ef1b57d129ed3ba"
+  },
+  "inputs_unchanged": true,
+  "marker": "polygon: (149,10;149,30.4;157,30.4;157,32;178.89,32;178.89,10)",
+  "lattice": {
+    "basis_um": [
+      [
+        8,
+        1.6
+      ],
+      [
+        1.6,
+        8
+      ]
+    ],
+    "origin_um": [
+      0,
+      0
+    ],
+    "origin_semantics": "square bbox lower-left, verified against official output boxes (152,30.4)-(157,35.4) at (19,0) and (160,32)-(165,37) at (20,0)",
+    "square_um": [
+      5,
+      5
+    ]
+  },
+  "added_squares": [
+    {
+      "lattice_indices": [
+        20,
+        -2
+      ],
+      "bbox_um": [
+        156.8,
+        16.0,
+        161.8,
+        21.0
+      ]
+    }
+  ],
+  "added_area_um2": 25.0,
+  "added_regions": 1,
+  "dummy_comp_removals": false,
+  "all_other_layers_unchanged": true,
+  "labels_unchanged": true,
+  "bbox_unchanged": true,
+  "bbox_um": [
+    0,
+    0,
+    711.2,
+    325.36
+  ],
+  "xor_layers": [
+    {
+      "layer": 0,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 21,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 21,
+      "datatype": 10,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 22,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 22,
+      "datatype": 4,
+      "unchanged": false,
+      "xor_area_um2": 25.0
+    },
+    {
+      "layer": 30,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 30,
+      "datatype": 10,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 31,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 32,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 33,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 34,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 34,
+      "datatype": 10,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 35,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 36,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 38,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 40,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 42,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 42,
+      "datatype": 10,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 46,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 46,
+      "datatype": 10,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 49,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 55,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 62,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 63,
+      "datatype": 63,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 110,
+      "datatype": 5,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 112,
+      "datatype": 1,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 115,
+      "datatype": 5,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 204,
+      "datatype": 0,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    },
+    {
+      "layer": 204,
+      "datatype": 10,
+      "unchanged": true,
+      "xor_area_um2": 0.0
+    }
+  ],
+  "local_dcf_derivation_remaining": 0,
+  "rule_interpretation": "DCF.1a tests spaces >=20um inside a10um extent inset. DCF.7a refers to actual die scribe, while this extent is the pinned TT2x2 project macro. Supplemental squares stay inside the reported local violation and all official material/well keepouts. No scribe rule is removed or altered; eventual whole-shuttle scribe spacing remains integration scope.",
+  "references": [
+    "https://gf180mcu-pdk.readthedocs.io/en/latest/physical_verification/design_manual/drm_13_1.html",
+    "https://github.com/TinyTapeout/tt-support-tools/blob/0922544e6c7f6126047c3fba720b0437fa32a1b8/tech/gf180mcuD/def/analog/tt_analog_2x2.def"
+  ],
+  "limitations": [
+    "Fresh unchanged official12prechecks and full native finalLVS required separately.",
+    "No change to prior whole-shuttle integration scope or post-fill parasitic/noise qualification."
+  ]
+}

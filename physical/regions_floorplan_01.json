@@ -1,0 +1,61 @@
+{
+  "description": "Six functional digital regions plus shared clock/reset support; actual box coordinates are snapped by the row/site-aware placement step. Compact PHY remains at7.36,7.92um.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        180,
+        162,
+        396,
+        313
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        8,
+        90,
+        164,
+        166
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        8,
+        182,
+        164,
+        258
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        180,
+        8,
+        396,
+        145
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        412,
+        8,
+        700,
+        168
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        412,
+        184,
+        700,
+        313
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        8,
+        274,
+        164,
+        313
+      ]
+    }
+  }
+}

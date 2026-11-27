@@ -1,0 +1,659 @@
+{
+  "passed": true,
+  "scope": "Reusable tracked CLI reproduces qualified all-layer geometry and complete labels; onlyGDS timestamp records differ. No signoff rerun or exact-byte qualification claimed for replay.",
+  "qualified_gds": "build/regions06-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "qualified_gds_sha256": "b7424df0f43129673d7b9ebcc0f8c98a385a4f5eae81935188ef7f78f128d64c",
+  "replayed_gds": "build/regions06-comp-closure-replay/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "replayed_gds_sha256": "300911a2ea8be8492eb9717d46e41ec1d09e1d32bcf49d7f8dae51341cfd5297",
+  "generator": "scripts/close_regions_comp.py",
+  "generator_sha256": "dee09b67a5d92b242e9c9d1b0ae8fef5db4acbcb1b822f392ce9bb6b446716c1",
+  "original_generator_sha256": "ff4fe552210fb5c9bd1546a7f6afa13b982e3ff88aafa418e72e4e3ccb07922b",
+  "geometry_algorithm_identical": true,
+  "geometry_algorithm_sha256": "714e918250138f42ff2efdf9ac06271542ce4e9cc5c0f429c37404e433286def",
+  "script": "build/regions06-comp-closure-replay/verify_equivalence.py",
+  "script_sha256": "9bbefd76a57aa8287febe1e3493ba7c57a94f9a3e413d9ff8229a13d2cb4eed9",
+  "xor_layers": [
+    {
+      "layer": 0,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 21,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 21,
+      "datatype": 10,
+      "unchanged": true
+    },
+    {
+      "layer": 22,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 22,
+      "datatype": 4,
+      "unchanged": true
+    },
+    {
+      "layer": 30,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 30,
+      "datatype": 10,
+      "unchanged": true
+    },
+    {
+      "layer": 31,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 32,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 33,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 34,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 34,
+      "datatype": 10,
+      "unchanged": true
+    },
+    {
+      "layer": 35,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 36,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 38,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 40,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 42,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 42,
+      "datatype": 10,
+      "unchanged": true
+    },
+    {
+      "layer": 46,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 46,
+      "datatype": 10,
+      "unchanged": true
+    },
+    {
+      "layer": 49,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 55,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 62,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 63,
+      "datatype": 63,
+      "unchanged": true
+    },
+    {
+      "layer": 110,
+      "datatype": 5,
+      "unchanged": true
+    },
+    {
+      "layer": 112,
+      "datatype": 1,
+      "unchanged": true
+    },
+    {
+      "layer": 115,
+      "datatype": 5,
+      "unchanged": true
+    },
+    {
+      "layer": 204,
+      "datatype": 0,
+      "unchanged": true
+    },
+    {
+      "layer": 204,
+      "datatype": 10,
+      "unchanged": true
+    }
+  ],
+  "labels_unchanged": true,
+  "bbox_unchanged": true,
+  "changed_gds_records": [
+    {
+      "record": 1,
+      "type": "BGNLIB",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 4,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 658,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 912,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 1826,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 2512,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 3738,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 4954,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 5680,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6296,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6682,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6690,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6698,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6716,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6734,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6752,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6770,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6803,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6836,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6909,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 6942,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 7210,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 7658,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 10588,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 11191,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 11509,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 11827,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 12070,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 12523,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 12896,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 13259,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 13627,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 13895,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 14113,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 14331,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 14574,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 14817,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 15006,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 15224,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 15795,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 16272,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 16858,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 17047,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 17543,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 17916,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 18217,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 18549,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 18940,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 19371,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 19661,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 19956,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 20275,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 20721,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 20973,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 21317,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 21617,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 21946,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 22221,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 22507,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 22817,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 23102,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 23417,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 23673,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 24019,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 24275,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 24512,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 24812,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 25099,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 25351,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 25638,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 25891,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 26128,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 26399,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 26660,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 26941,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 27193,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 27478,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 27676,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 27818,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 27960,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28080,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28200,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28320,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28440,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28560,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28680,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28800,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 28959,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 29370,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 29373,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 29376,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 29379,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 29382,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 29385,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    },
+    {
+      "record": 29388,
+      "type": "BGNSTR",
+      "difference": "creation/modification timestamps only"
+    }
+  ],
+  "non_timestamp_gds_records_identical": true,
+  "inputs_before": {
+    "/work/build/regions06-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "b7424df0f43129673d7b9ebcc0f8c98a385a4f5eae81935188ef7f78f128d64c",
+    "/work/build/regions06-comp-closure-replay/candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "300911a2ea8be8492eb9717d46e41ec1d09e1d32bcf49d7f8dae51341cfd5297",
+    "/work/build/regions06-comp-closure/close_comp.py": "ff4fe552210fb5c9bd1546a7f6afa13b982e3ff88aafa418e72e4e3ccb07922b",
+    "/work/scripts/close_regions_comp.py": "dee09b67a5d92b242e9c9d1b0ae8fef5db4acbcb1b822f392ce9bb6b446716c1",
+    "/work/build/regions06-comp-closure-replay/summary.json": "bc6e54a5ce971483af3f71c98195a5668322da7e5fadb5cde52dc7d99ebcdebc",
+    "/work/build/regions06-comp-closure-replay/verify_equivalence.py": "9bbefd76a57aa8287febe1e3493ba7c57a94f9a3e413d9ff8229a13d2cb4eed9"
+  },
+  "inputs_after": {
+    "/work/build/regions06-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "b7424df0f43129673d7b9ebcc0f8c98a385a4f5eae81935188ef7f78f128d64c",
+    "/work/build/regions06-comp-closure-replay/candidate/gds/tt_um_dvirdc_gf180_diff8.gds": "300911a2ea8be8492eb9717d46e41ec1d09e1d32bcf49d7f8dae51341cfd5297",
+    "/work/build/regions06-comp-closure/close_comp.py": "ff4fe552210fb5c9bd1546a7f6afa13b982e3ff88aafa418e72e4e3ccb07922b",
+    "/work/scripts/close_regions_comp.py": "dee09b67a5d92b242e9c9d1b0ae8fef5db4acbcb1b822f392ce9bb6b446716c1",
+    "/work/build/regions06-comp-closure-replay/summary.json": "bc6e54a5ce971483af3f71c98195a5668322da7e5fadb5cde52dc7d99ebcdebc",
+    "/work/build/regions06-comp-closure-replay/verify_equivalence.py": "9bbefd76a57aa8287febe1e3493ba7c57a94f9a3e413d9ff8229a13d2cb4eed9"
+  },
+  "inputs_unchanged": true
+}

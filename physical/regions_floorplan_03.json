@@ -1,0 +1,61 @@
+{
+  "description": "Six functional digital regions plus shared clock/reset support; preserve every original row level to satisfy pinned OpenROAD region checking while keeping disjoint horizontal islands.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        180,
+        162,
+        396,
+        321.44
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        8,
+        90,
+        164,
+        166
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        8,
+        182,
+        164,
+        258
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        180,
+        3.92,
+        396,
+        145
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        412,
+        3.92,
+        700,
+        168
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        412,
+        184,
+        700,
+        321.44
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        8,
+        274,
+        164,
+        321.44
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
-# GF26e compact port status — 2026-11-26
+# GF26e separated-layout status — 2026-11-27
 
-The selected `compact_23b` implementation fits the official **1×2 frame, 346.64 × 325.36 µm**, with four analog pins. It preserves the full byte transceiver, independent receiver checker, five test patterns, all public 32-bit counter/target semantics and coherent snapshots.
+The selected `regions_06` implementation uses the official **2×2 frame, 711.2 × 325.36 µm**. It physically separates six digital functions plus shared clock/reset support alongside the unchanged 125 × 65 µm analog PHY. The verified 1×2 candidate remains intact at commit `76001b199c746e8c4f0f24ee2d5f42cadb3d7ae6`.
 
-Local detailed routing is clean, all nine extracted timing corners pass, and the final filled GDS passes independent full transistor/resistor LVS and all 12 official prechecks. Digital placement utilization is 89.7005%; the 125 × 65 µm PHY uses 8,125 µm². See [verification details](docs/VERIFICATION.md), [target constraints](docs/TARGET.md) and [reproduction](tools/README.md).
+Local final-GDS LVS and all 12 unchanged official prechecks pass. All nine extracted timing/clock corners and the RTL, mapped and routed digital regressions pass. Final GDS SHA-256: `b7424df0f43129673d7b9ebcc0f8c98a385a4f5eae81935188ef7f78f128d64c`. Digital placement utilization is approximately 45.73%; see [verification](docs/VERIFICATION.md), [physical regions](docs/REGIONS.md) and [reproduction](tools/README.md).
 
-Local verification is complete. GitHub Actions records remote results for each tested commit. The original private 2×2 release remains unchanged. Its archived evidence and earlier failed compact trials are historical, not selected-candidate results. No reservation, purchase or submission has been performed. Carrier, full post-fill shuttle integration and silicon qualification remain separate.
+The full 32-bit public interface, byte transceiver, independent checker, five patterns and coherent snapshots are unchanged. GitHub Actions results belong to each tested exact commit. Full post-fill electrical extraction, shuttle integration, carrier/board and silicon qualification remain separate. No slot reservation, purchase or submission is included.

@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "flow": "GF180BalancedClockgateClassic"
+    "flow": "GF180RegionsClassic"
   },
   "DESIGN_NAME": "tt_um_dvirdc_gf180_diff8",
   "VERILOG_FILES": [
@@ -86,13 +86,13 @@
   "DIE_AREA": [
     0,
     0,
-    346.64,
+    711.2,
     325.36
   ],
-  "FP_DEF_TEMPLATE": "dir::tt_analog_1x2.def",
-  "PL_TARGET_DENSITY_PCT": 90,
+  "FP_DEF_TEMPLATE": "dir::tt_analog_2x2.def",
+  "PL_TARGET_DENSITY_PCT": 65,
   "RT_MAX_LAYER": "Metal4",
-  "PDN_MULTILAYER": false,
+  "PDN_MULTILAYER": true,
   "PDN_HORIZONTAL_LAYER": "Metal3",
   "PDN_VERTICAL_LAYER": "Metal4",
   "PDN_VPITCH": 40,
@@ -158,5 +158,17 @@
   "RIGHT_MARGIN_MULT": 6,
   "PL_MAX_DISPLACEMENT_Y": 500,
   "CTS_APPLY_NDR": "none",
-  "DRT_SAVE_DRC_REPORT_ITERS": 5
+  "DRT_SAVE_DRC_REPORT_ITERS": 5,
+  "PL_RESIZER_SETUP_GATE_CLONING": false,
+  "REGIONS_FILE": "dir::regions_floorplan_03.json",
+  "GRT_RESIZER_SETUP_GATE_CLONING": false,
+  "PDN_HOFFSET": 21.56,
+  "PDN_HSPACING": 6.24,
+  "PDN_HPITCH": 156.8,
+  "PDN_HWIDTH": 1.6,
+  "RT_MIN_LAYER": "Metal1",
+  "RT_CLOCK_MIN_LAYER": "Metal2",
+  "RT_CLOCK_MAX_LAYER": "Metal4",
+  "DECAP_CELLS": [],
+  "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.5
 }

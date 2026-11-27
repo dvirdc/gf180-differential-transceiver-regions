@@ -1,0 +1,1097 @@
+{
+  "exact_pinned_STA_step_replay": true,
+  "inputs_unchanged_during_audit": true,
+  "hashed_input_count": 22,
+  "corner_count": 9,
+  "corners": {
+    "max_ff_n40C_3v60": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 311.909058,
+      "worst_ICG_setup_slack_ns": 614.091919,
+      "worst_ICG_hold_slack_ns": 2.253927,
+      "worst_data_slacks_ns": [
+        0.04647,
+        513.403564
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 614.697266,
+          "hold_slack_ns": 3.489689,
+          "pulse_slack_ns": 312.058075
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 614.091919,
+          "hold_slack_ns": 3.724774,
+          "pulse_slack_ns": 312.058044
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 617.58429,
+          "hold_slack_ns": 4.112786,
+          "pulse_slack_ns": 312.058014
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 617.482178,
+          "hold_slack_ns": 3.874672,
+          "pulse_slack_ns": 312.058014
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 618.232849,
+          "hold_slack_ns": 3.442242,
+          "pulse_slack_ns": 312.062378
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 614.388672,
+          "hold_slack_ns": 2.4052,
+          "pulse_slack_ns": 312.062378
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 614.31134,
+          "hold_slack_ns": 2.477603,
+          "pulse_slack_ns": 312.062378
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 614.883545,
+          "hold_slack_ns": 2.253927,
+          "pulse_slack_ns": 312.062378
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 614.855042,
+          "hold_slack_ns": 2.289964,
+          "pulse_slack_ns": 312.062378
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 614.457947,
+          "hold_slack_ns": 6.9199,
+          "pulse_slack_ns": 312.058075
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 615.503357,
+          "hold_slack_ns": 2.493289,
+          "pulse_slack_ns": 312.062378
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 615.295715,
+          "hold_slack_ns": 3.311914,
+          "pulse_slack_ns": 312.058014
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 615.843384,
+          "hold_slack_ns": 2.554421,
+          "pulse_slack_ns": 312.062378
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 615.250183,
+          "hold_slack_ns": 5.251727,
+          "pulse_slack_ns": 312.057831
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 614.56189,
+          "hold_slack_ns": 3.562735,
+          "pulse_slack_ns": 312.058044
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 312.057831
+        }
+      ]
+    },
+    "max_ss_125C_3v00": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 310.237549,
+      "worst_ICG_setup_slack_ns": 589.016235,
+      "worst_ICG_hold_slack_ns": 8.3092,
+      "worst_data_slacks_ns": [
+        1.035049,
+        487.691986
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 591.204407,
+          "hold_slack_ns": 12.001582,
+          "pulse_slack_ns": 310.984009
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 589.016235,
+          "hold_slack_ns": 12.838476,
+          "pulse_slack_ns": 310.983978
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 600.699341,
+          "hold_slack_ns": 13.749861,
+          "pulse_slack_ns": 310.984039
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 600.169617,
+          "hold_slack_ns": 13.242707,
+          "pulse_slack_ns": 310.984009
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 602.443115,
+          "hold_slack_ns": 11.83658,
+          "pulse_slack_ns": 311.009552
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 589.929932,
+          "hold_slack_ns": 8.796114,
+          "pulse_slack_ns": 311.009552
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 589.641602,
+          "hold_slack_ns": 8.967462,
+          "pulse_slack_ns": 311.009521
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 591.902283,
+          "hold_slack_ns": 8.3092,
+          "pulse_slack_ns": 311.009521
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 591.795471,
+          "hold_slack_ns": 8.409517,
+          "pulse_slack_ns": 311.009552
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 592.097839,
+          "hold_slack_ns": 22.108372,
+          "pulse_slack_ns": 310.984009
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 594.46875,
+          "hold_slack_ns": 8.843453,
+          "pulse_slack_ns": 311.009521
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 594.395569,
+          "hold_slack_ns": 11.516058,
+          "pulse_slack_ns": 310.984009
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 596.077087,
+          "hold_slack_ns": 9.165718,
+          "pulse_slack_ns": 311.009552
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 593.396851,
+          "hold_slack_ns": 17.907475,
+          "pulse_slack_ns": 310.988708
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 590.0448,
+          "hold_slack_ns": 12.148683,
+          "pulse_slack_ns": 310.984009
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 310.988708
+        }
+      ]
+    },
+    "max_tt_025C_3v30": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 311.445984,
+      "worst_ICG_setup_slack_ns": 606.544006,
+      "worst_ICG_hold_slack_ns": 4.095224,
+      "worst_data_slacks_ns": [
+        0.364135,
+        505.605682
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 607.610474,
+          "hold_slack_ns": 6.066413,
+          "pulse_slack_ns": 311.727509
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 606.544006,
+          "hold_slack_ns": 6.466782,
+          "pulse_slack_ns": 311.727539
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 612.512573,
+          "hold_slack_ns": 7.040123,
+          "pulse_slack_ns": 311.727539
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 612.273071,
+          "hold_slack_ns": 6.70579,
+          "pulse_slack_ns": 311.727539
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 613.490662,
+          "hold_slack_ns": 5.974951,
+          "pulse_slack_ns": 311.734039
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 607.044312,
+          "hold_slack_ns": 4.320474,
+          "pulse_slack_ns": 311.734039
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 606.902039,
+          "hold_slack_ns": 4.449243,
+          "pulse_slack_ns": 311.734039
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 607.976074,
+          "hold_slack_ns": 4.095224,
+          "pulse_slack_ns": 311.734039
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 607.924194,
+          "hold_slack_ns": 4.150818,
+          "pulse_slack_ns": 311.73407
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 607.61145,
+          "hold_slack_ns": 11.589486,
+          "pulse_slack_ns": 311.727509
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 609.185242,
+          "hold_slack_ns": 4.415463,
+          "pulse_slack_ns": 311.734009
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 608.92926,
+          "hold_slack_ns": 5.793869,
+          "pulse_slack_ns": 311.727509
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 609.826782,
+          "hold_slack_ns": 4.5498,
+          "pulse_slack_ns": 311.73407
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 608.634033,
+          "hold_slack_ns": 9.07865,
+          "pulse_slack_ns": 311.728821
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 607.177673,
+          "hold_slack_ns": 6.162706,
+          "pulse_slack_ns": 311.727509
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 311.728821
+        }
+      ]
+    },
+    "min_ff_n40C_3v60": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 311.929504,
+      "worst_ICG_setup_slack_ns": 615.368774,
+      "worst_ICG_hold_slack_ns": 2.154534,
+      "worst_data_slacks_ns": [
+        0.266423,
+        514.754639
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 615.942322,
+          "hold_slack_ns": 3.072678,
+          "pulse_slack_ns": 312.054443
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 615.368774,
+          "hold_slack_ns": 3.302722,
+          "pulse_slack_ns": 312.054443
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 618.370361,
+          "hold_slack_ns": 3.566811,
+          "pulse_slack_ns": 312.054443
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 618.309143,
+          "hold_slack_ns": 3.34622,
+          "pulse_slack_ns": 312.054474
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 618.921875,
+          "hold_slack_ns": 3.012726,
+          "pulse_slack_ns": 312.055695
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 615.637024,
+          "hold_slack_ns": 2.222278,
+          "pulse_slack_ns": 312.055695
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 615.577698,
+          "hold_slack_ns": 2.332745,
+          "pulse_slack_ns": 312.055725
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 616.034241,
+          "hold_slack_ns": 2.154534,
+          "pulse_slack_ns": 312.055756
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 616.01178,
+          "hold_slack_ns": 2.186991,
+          "pulse_slack_ns": 312.055695
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 615.9552,
+          "hold_slack_ns": 5.895825,
+          "pulse_slack_ns": 312.054474
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 616.695312,
+          "hold_slack_ns": 2.325164,
+          "pulse_slack_ns": 312.055725
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 616.542908,
+          "hold_slack_ns": 3.022901,
+          "pulse_slack_ns": 312.054443
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 616.976868,
+          "hold_slack_ns": 2.409014,
+          "pulse_slack_ns": 312.055725
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 616.483643,
+          "hold_slack_ns": 4.675448,
+          "pulse_slack_ns": 312.052399
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 615.883972,
+          "hold_slack_ns": 3.113394,
+          "pulse_slack_ns": 312.054474
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 312.052399
+        }
+      ]
+    },
+    "min_ss_125C_3v00": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 310.307617,
+      "worst_ICG_setup_slack_ns": 593.153931,
+      "worst_ICG_hold_slack_ns": 7.946969,
+      "worst_data_slacks_ns": [
+        1.592105,
+        491.889435
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 595.230164,
+          "hold_slack_ns": 10.750856,
+          "pulse_slack_ns": 310.968628
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 593.153931,
+          "hold_slack_ns": 11.561828,
+          "pulse_slack_ns": 310.968628
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 603.183899,
+          "hold_slack_ns": 12.118991,
+          "pulse_slack_ns": 310.968628
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 602.842163,
+          "hold_slack_ns": 11.530869,
+          "pulse_slack_ns": 310.968628
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 604.667786,
+          "hold_slack_ns": 10.5383,
+          "pulse_slack_ns": 310.982056
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 593.778931,
+          "hold_slack_ns": 8.24557,
+          "pulse_slack_ns": 310.982056
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 593.565247,
+          "hold_slack_ns": 8.471319,
+          "pulse_slack_ns": 310.982086
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 595.39801,
+          "hold_slack_ns": 7.946969,
+          "pulse_slack_ns": 310.982025
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 595.306946,
+          "hold_slack_ns": 8.036419,
+          "pulse_slack_ns": 310.982025
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 596.677917,
+          "hold_slack_ns": 19.026369,
+          "pulse_slack_ns": 310.968658
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 597.986328,
+          "hold_slack_ns": 8.34831,
+          "pulse_slack_ns": 310.982056
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 598.167053,
+          "hold_slack_ns": 10.648311,
+          "pulse_slack_ns": 310.968628
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 599.504089,
+          "hold_slack_ns": 8.731486,
+          "pulse_slack_ns": 310.982056
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 597.35791,
+          "hold_slack_ns": 16.088017,
+          "pulse_slack_ns": 310.966522
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 594.39502,
+          "hold_slack_ns": 10.799344,
+          "pulse_slack_ns": 310.968658
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 310.966492
+        }
+      ]
+    },
+    "min_tt_025C_3v30": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 311.478333,
+      "worst_ICG_setup_slack_ns": 608.701721,
+      "worst_ICG_hold_slack_ns": 3.914088,
+      "worst_data_slacks_ns": [
+        0.66116,
+        507.838165
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 609.708923,
+          "hold_slack_ns": 5.394666,
+          "pulse_slack_ns": 311.720825
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 608.701721,
+          "hold_slack_ns": 5.782207,
+          "pulse_slack_ns": 311.720825
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 613.814392,
+          "hold_slack_ns": 6.160243,
+          "pulse_slack_ns": 311.720825
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 613.664795,
+          "hold_slack_ns": 5.819155,
+          "pulse_slack_ns": 311.720856
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 614.646057,
+          "hold_slack_ns": 5.280512,
+          "pulse_slack_ns": 311.723022
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 609.0625,
+          "hold_slack_ns": 4.025624,
+          "pulse_slack_ns": 311.723022
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 608.956421,
+          "hold_slack_ns": 4.196327,
+          "pulse_slack_ns": 311.723053
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 609.825317,
+          "hold_slack_ns": 3.914088,
+          "pulse_slack_ns": 311.723022
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 609.781738,
+          "hold_slack_ns": 3.963999,
+          "pulse_slack_ns": 311.723022
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 610.062805,
+          "hold_slack_ns": 9.926482,
+          "pulse_slack_ns": 311.720856
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 611.041809,
+          "hold_slack_ns": 4.146511,
+          "pulse_slack_ns": 311.723022
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 610.959229,
+          "hold_slack_ns": 5.324451,
+          "pulse_slack_ns": 311.720886
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 611.673096,
+          "hold_slack_ns": 4.313179,
+          "pulse_slack_ns": 311.723053
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 610.695068,
+          "hold_slack_ns": 8.121951,
+          "pulse_slack_ns": 311.719116
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 609.43158,
+          "hold_slack_ns": 5.435576,
+          "pulse_slack_ns": 311.720856
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 311.719116
+        }
+      ]
+    },
+    "nom_ff_n40C_3v60": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 311.91983,
+      "worst_ICG_setup_slack_ns": 614.785034,
+      "worst_ICG_hold_slack_ns": 2.198561,
+      "worst_data_slacks_ns": [
+        0.179683,
+        514.139465
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 615.372803,
+          "hold_slack_ns": 3.263285,
+          "pulse_slack_ns": 312.056152
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 614.785034,
+          "hold_slack_ns": 3.495876,
+          "pulse_slack_ns": 312.056122
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 618.011292,
+          "hold_slack_ns": 3.816387,
+          "pulse_slack_ns": 312.056152
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 617.930359,
+          "hold_slack_ns": 3.592319,
+          "pulse_slack_ns": 312.056152
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 618.606018,
+          "hold_slack_ns": 3.208771,
+          "pulse_slack_ns": 312.058777
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 615.06488,
+          "hold_slack_ns": 2.30417,
+          "pulse_slack_ns": 312.058777
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 614.99585,
+          "hold_slack_ns": 2.397691,
+          "pulse_slack_ns": 312.058807
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 615.50824,
+          "hold_slack_ns": 2.198561,
+          "pulse_slack_ns": 312.058746
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 615.482971,
+          "hold_slack_ns": 2.232631,
+          "pulse_slack_ns": 312.058777
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 615.270508,
+          "hold_slack_ns": 6.36218,
+          "pulse_slack_ns": 312.056152
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 616.164856,
+          "hold_slack_ns": 2.39975,
+          "pulse_slack_ns": 312.058807
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 615.97168,
+          "hold_slack_ns": 3.153959,
+          "pulse_slack_ns": 312.056152
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 616.459839,
+          "hold_slack_ns": 2.473402,
+          "pulse_slack_ns": 312.058746
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 615.921997,
+          "hold_slack_ns": 4.938667,
+          "pulse_slack_ns": 312.05484
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 615.278442,
+          "hold_slack_ns": 3.318903,
+          "pulse_slack_ns": 312.056152
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 312.05484
+        }
+      ]
+    },
+    "nom_ss_125C_3v00": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 310.273956,
+      "worst_ICG_setup_slack_ns": 591.266479,
+      "worst_ICG_hold_slack_ns": 8.108503,
+      "worst_data_slacks_ns": [
+        1.33313,
+        489.978516
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 593.3927,
+          "hold_slack_ns": 11.321471,
+          "pulse_slack_ns": 310.976288
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 591.266479,
+          "hold_slack_ns": 12.144728,
+          "pulse_slack_ns": 310.976257
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 602.0495,
+          "hold_slack_ns": 12.863954,
+          "pulse_slack_ns": 310.976257
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 601.619324,
+          "hold_slack_ns": 12.317317,
+          "pulse_slack_ns": 310.976227
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 603.649353,
+          "hold_slack_ns": 11.130705,
+          "pulse_slack_ns": 310.995209
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 592.024536,
+          "hold_slack_ns": 8.496233,
+          "pulse_slack_ns": 310.995178
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 591.780334,
+          "hold_slack_ns": 8.695156,
+          "pulse_slack_ns": 310.995178
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 593.806274,
+          "hold_slack_ns": 8.108503,
+          "pulse_slack_ns": 310.995178
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 593.705566,
+          "hold_slack_ns": 8.202665,
+          "pulse_slack_ns": 310.995178
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 594.586975,
+          "hold_slack_ns": 20.425495,
+          "pulse_slack_ns": 310.976288
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 596.387817,
+          "hold_slack_ns": 8.568959,
+          "pulse_slack_ns": 310.995148
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 596.449341,
+          "hold_slack_ns": 11.037409,
+          "pulse_slack_ns": 310.976288
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 597.954468,
+          "hold_slack_ns": 8.919098,
+          "pulse_slack_ns": 310.995178
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 595.558167,
+          "hold_slack_ns": 16.908855,
+          "pulse_slack_ns": 310.977173
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 592.382385,
+          "hold_slack_ns": 11.416634,
+          "pulse_slack_ns": 310.976257
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 310.977203
+        }
+      ]
+    },
+    "nom_tt_025C_3v30": {
+      "ICGs": 16,
+      "all_TE_explicit_zero": true,
+      "always_ICG_E_native_tied_high": true,
+      "clock_actual_is_propagated": true,
+      "clocked_FFs": 598,
+      "all_ICG_CLK_Q_edges_traced": true,
+      "dynamic_ICG_enable_checks": 15,
+      "constant_enabled_ICG_setup_hold_inapplicable": 1,
+      "all_ICG_pulse_checks_present": true,
+      "FF_pulse_check_count": 1196,
+      "FF_pulse_pin_count": 598,
+      "targeted_ICG_pulse_check_count": 16,
+      "worst_pulse_slack_ns": 311.462585,
+      "worst_ICG_setup_slack_ns": 607.711792,
+      "worst_ICG_hold_slack_ns": 4.001058,
+      "worst_data_slacks_ns": [
+        0.52305,
+        506.823486
+      ],
+      "clockgate_or_pulse_violations": 0,
+      "no_clock_warning": false,
+      "gate_results": [
+        {
+          "gate": "_3961_",
+          "setup_slack_ns": 608.7453,
+          "hold_slack_ns": 5.70294,
+          "pulse_slack_ns": 311.723877
+        },
+        {
+          "gate": "_3962_",
+          "setup_slack_ns": 607.711792,
+          "hold_slack_ns": 6.095447,
+          "pulse_slack_ns": 311.723877
+        },
+        {
+          "gate": "_3963_",
+          "setup_slack_ns": 613.219727,
+          "hold_slack_ns": 6.562622,
+          "pulse_slack_ns": 311.723907
+        },
+        {
+          "gate": "_3964_",
+          "setup_slack_ns": 613.027466,
+          "hold_slack_ns": 6.23621,
+          "pulse_slack_ns": 311.723877
+        },
+        {
+          "gate": "_3965_",
+          "setup_slack_ns": 614.117371,
+          "hold_slack_ns": 5.597106,
+          "pulse_slack_ns": 311.727875
+        },
+        {
+          "gate": "_3966_",
+          "setup_slack_ns": 608.137024,
+          "hold_slack_ns": 4.160309,
+          "pulse_slack_ns": 311.727875
+        },
+        {
+          "gate": "_3967_",
+          "setup_slack_ns": 608.015442,
+          "hold_slack_ns": 4.316288,
+          "pulse_slack_ns": 311.727844
+        },
+        {
+          "gate": "_3968_",
+          "setup_slack_ns": 608.979736,
+          "hold_slack_ns": 4.001058,
+          "pulse_slack_ns": 311.727844
+        },
+        {
+          "gate": "_3969_",
+          "setup_slack_ns": 608.931335,
+          "hold_slack_ns": 4.05346,
+          "pulse_slack_ns": 311.727875
+        },
+        {
+          "gate": "_3970_",
+          "setup_slack_ns": 608.941345,
+          "hold_slack_ns": 10.680834,
+          "pulse_slack_ns": 311.723907
+        },
+        {
+          "gate": "_3971_",
+          "setup_slack_ns": 610.194763,
+          "hold_slack_ns": 4.266318,
+          "pulse_slack_ns": 311.727905
+        },
+        {
+          "gate": "_3972_",
+          "setup_slack_ns": 610.028625,
+          "hold_slack_ns": 5.537005,
+          "pulse_slack_ns": 311.723846
+        },
+        {
+          "gate": "_3973_",
+          "setup_slack_ns": 610.829651,
+          "hold_slack_ns": 4.418442,
+          "pulse_slack_ns": 311.727844
+        },
+        {
+          "gate": "_3974_",
+          "setup_slack_ns": 609.757996,
+          "hold_slack_ns": 8.554116,
+          "pulse_slack_ns": 311.723541
+        },
+        {
+          "gate": "_3975_",
+          "setup_slack_ns": 608.395813,
+          "hold_slack_ns": 5.768424,
+          "pulse_slack_ns": 311.723877
+        },
+        {
+          "gate": "balanced_always_icg",
+          "setup_slack_ns": null,
+          "hold_slack_ns": null,
+          "pulse_slack_ns": 311.723541
+        }
+      ]
+    }
+  }
+}

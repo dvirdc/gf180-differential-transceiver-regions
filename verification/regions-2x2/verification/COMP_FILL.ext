@@ -1,0 +1,347 @@
+timestamp 1624398629
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use COMP_fill_cell COMP_fill_cell_36 1 0 29300 0 1 6260
+use COMP_fill_cell COMP_fill_cell_39 1 0 27700 0 1 5940
+use COMP_fill_cell COMP_fill_cell_17 1 0 29620 0 1 7860
+use COMP_fill_cell COMP_fill_cell_20 1 0 28020 0 1 7540
+use COMP_fill_cell COMP_fill_cell_25[0:1:7680][0:0:0] 1 0 26420 0 1 7220
+use COMP_fill_cell COMP_fill_cell_71[0:1:7680][0:0:0] 1 0 26740 0 1 8820
+use COMP_fill_cell COMP_fill_cell_63 1 0 8500 0 1 9780
+use COMP_fill_cell COMP_fill_cell_64 1 0 29940 0 1 9460
+use COMP_fill_cell COMP_fill_cell_67 1 0 28340 0 1 9140
+use COMP_fill_cell COMP_fill_cell_56[0:2:7680][0:0:0] 1 0 13300 0 1 10740
+use COMP_fill_cell COMP_fill_cell_58[0:1:7680][0:0:0] 1 0 27060 0 1 10420
+use COMP_fill_cell COMP_fill_cell_59 1 0 11700 0 1 10420
+use COMP_fill_cell COMP_fill_cell_61 1 0 10100 0 1 10100
+use COMP_fill_cell COMP_fill_cell_50[0:3:7680][0:0:0] 1 0 10420 0 1 11700
+use COMP_fill_cell COMP_fill_cell_52[0:3:7680][0:0:0] 1 0 8820 0 1 11380
+use COMP_fill_cell COMP_fill_cell_55[0:1:7680][0:0:0] 1 0 7220 0 1 11060
+use COMP_fill_cell COMP_fill_cell_46[0:3:7680][0:0:0] 1 0 5940 0 1 12340
+use COMP_fill_cell COMP_fill_cell_48[0:2:7680][0:0:0] 1 0 12020 0 1 12020
+use COMP_fill_cell COMP_fill_cell_41[0:3:7680][0:0:0] 1 0 10740 0 1 13300
+use COMP_fill_cell COMP_fill_cell_42[0:3:7680][0:0:0] 1 0 9140 0 1 12980
+use COMP_fill_cell COMP_fill_cell_44[0:3:7680][0:0:0] 1 0 7540 0 1 12660
+use COMP_fill_cell COMP_fill_cell_31[0:3:7680][0:0:0] 1 0 9460 0 1 14580
+use COMP_fill_cell COMP_fill_cell_35[0:3:7680][0:0:0] 1 0 7860 0 1 14260
+use COMP_fill_cell COMP_fill_cell_38[0:3:7680][0:0:0] 1 0 6260 0 1 13940
+use COMP_fill_cell COMP_fill_cell_40[0:2:7680][0:0:0] 1 0 12340 0 1 13620
+use COMP_fill_cell COMP_fill_cell_18[0:3:7680][0:0:0] 1 0 6580 0 1 15540
+use COMP_fill_cell COMP_fill_cell_22[0:2:7680][0:0:0] 1 0 12660 0 1 15220
+use COMP_fill_cell COMP_fill_cell_27[0:3:7680][0:0:0] 1 0 11060 0 1 14900
+use COMP_fill_cell COMP_fill_cell_72[0:3:7680][0:0:0] 1 0 11380 0 1 16500
+use COMP_fill_cell COMP_fill_cell_75[0:3:7680][0:0:0] 1 0 9780 0 1 16180
+use COMP_fill_cell COMP_fill_cell_78[0:3:7680][0:0:0] 1 0 8180 0 1 15860
+use COMP_fill_cell COMP_fill_cell_65[0:1:7680][0:0:0] 1 0 14580 0 1 17140
+use COMP_fill_cell COMP_fill_cell_68[0:2:7680][0:0:0] 1 0 12980 0 1 16820
+use COMP_fill_cell COMP_fill_cell_66[0:0:0][0:1:7680] 1 0 6900 0 1 9460
+use COMP_fill_cell COMP_fill_cell_29 1 0 32500 0 1 6900
+use COMP_fill_cell COMP_fill_cell_33 1 0 30900 0 1 6580
+use COMP_fill_cell COMP_fill_cell_53 1 0 30260 0 1 11060
+use COMP_fill_cell COMP_fill_cell_60 1 0 33140 0 1 10100
+use COMP_fill_cell COMP_fill_cell_62 1 0 31540 0 1 9780
+use COMP_fill_cell COMP_fill_cell_74 1 0 32820 0 1 8500
+use COMP_fill_cell COMP_fill_cell_77 1 0 31220 0 1 8180
+use COMP_fill_cell COMP_fill_cell_76[0:4:7680][0:0:0] 1 0 38900 0 1 31220
+use COMP_fill_cell COMP_fill_cell_73[0:3:7680][0:0:0] 1 0 40500 0 1 31540
+use COMP_fill_cell COMP_fill_cell_69 1 0 42100 0 1 31860
+use COMP_fill_cell COMP_fill_cell_32[0:4:7680][0:0:0] 1 0 38580 0 1 29620
+use COMP_fill_cell COMP_fill_cell_28[0:3:7680][0:0:0] 1 0 40180 0 1 29940
+use COMP_fill_cell COMP_fill_cell_23[0:3:7680][0:0:0] 1 0 41780 0 1 30260
+use COMP_fill_cell COMP_fill_cell_19[0:4:7680][0:0:0] 1 0 35700 0 1 30580
+use COMP_fill_cell COMP_fill_cell_16[0:4:7680][0:0:0] 1 0 37300 0 1 30900
+use COMP_fill_cell COMP_fill_cell_24[0:0:0][0:3:7680] 1 0 34100 0 1 22580
+use COMP_fill_cell COMP_fill_cell_54[0:3:7680][0:0:0] 1 0 7220 0 1 34100
+use COMP_fill_cell COMP_fill_cell_51[0:3:7680][0:0:0] 1 0 8820 0 1 34420
+use COMP_fill_cell COMP_fill_cell_49[0:3:7680][0:0:0] 1 0 10420 0 1 34740
+use COMP_fill_cell COMP_fill_cell_47[0:2:7680][0:0:0] 1 0 12020 0 1 35060
+use COMP_fill_cell COMP_fill_cell_45[0:3:7680][0:0:0] 1 0 5940 0 1 35380
+use COMP_fill_cell COMP_fill_cell_43[0:3:7680][0:0:0] 1 0 7540 0 1 35700
+use COMP_fill_cell COMP_fill_cell_37[0:3:7680][0:0:0] 1 0 6260 0 1 52340
+use COMP_fill_cell COMP_fill_cell_34[0:3:7680][0:0:0] 1 0 7860 0 1 52660
+use COMP_fill_cell COMP_fill_cell_30[0:3:7680][0:0:0] 1 0 9460 0 1 52980
+use COMP_fill_cell COMP_fill_cell_26[0:3:7680][0:0:0] 1 0 11060 0 1 53300
+use COMP_fill_cell COMP_fill_cell_21[0:2:7680][0:0:0] 1 0 12660 0 1 53620
+use COMP_fill_cell COMP_fill_cell_57[0:0:0][0:5:7680] 1 0 34740 0 1 18100
+use COMP_fill_cell COMP_fill_cell_70[0:0:0][0:4:7680] 1 0 34420 0 1 24180
+use COMP_fill_cell COMP_fill_cell_0 1 0 75700 0 1 30900
+use COMP_fill_cell COMP_fill_cell_1 1 0 74100 0 1 30580
+use COMP_fill_cell COMP_fill_cell_2[0:1:7680][0:0:0] 1 0 72500 0 1 30260
+use COMP_fill_cell COMP_fill_cell_3 1 0 78580 0 1 29940
+use COMP_fill_cell COMP_fill_cell_4 1 0 76980 0 1 29620
+use COMP_fill_cell COMP_fill_cell_14 1 0 78900 0 1 31540
+use COMP_fill_cell COMP_fill_cell_15 1 0 77300 0 1 31220
+use COMP_fill_cell COMP_fill_cell_5[0:6:7680][0:0:0] 1 0 84340 0 1 35700
+use COMP_fill_cell COMP_fill_cell_6[0:7:7680][0:0:0] 1 0 82740 0 1 35380
+use COMP_fill_cell COMP_fill_cell_7[0:6:7680][0:0:0] 1 0 88820 0 1 35060
+use COMP_fill_cell COMP_fill_cell_9[0:6:7680][0:0:0] 1 0 87220 0 1 34740
+use COMP_fill_cell COMP_fill_cell_10[0:6:7680][0:0:0] 1 0 85620 0 1 34420
+use COMP_fill_cell COMP_fill_cell_11[0:6:7680][0:0:0] 1 0 84020 0 1 34100
+use COMP_fill_cell COMP_fill_cell_8[0:0:0][0:6:7680] 1 0 81140 0 1 12020
+use COMP_fill_cell COMP_fill_cell_12[0:0:0][0:6:7680] 1 0 80820 0 1 10420
+use COMP_fill_cell COMP_fill_cell_13[0:0:0][0:6:7680] 1 0 80500 0 1 8820
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "COMP_fill_cell_21[2]/VSUBS" "COMP_fill_cell_21[1]/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "COMP_fill_cell_21[1]/VSUBS" "COMP_fill_cell_21[0]/VSUBS"
+merge "COMP_fill_cell_21[0]/VSUBS" "COMP_fill_cell_26[3]/VSUBS"
+merge "COMP_fill_cell_26[3]/VSUBS" "COMP_fill_cell_26[2]/VSUBS"
+merge "COMP_fill_cell_26[2]/VSUBS" "COMP_fill_cell_26[1]/VSUBS"
+merge "COMP_fill_cell_26[1]/VSUBS" "COMP_fill_cell_26[0]/VSUBS"
+merge "COMP_fill_cell_26[0]/VSUBS" "COMP_fill_cell_30[3]/VSUBS"
+merge "COMP_fill_cell_30[3]/VSUBS" "COMP_fill_cell_30[2]/VSUBS"
+merge "COMP_fill_cell_30[2]/VSUBS" "COMP_fill_cell_30[1]/VSUBS"
+merge "COMP_fill_cell_30[1]/VSUBS" "COMP_fill_cell_30[0]/VSUBS"
+merge "COMP_fill_cell_30[0]/VSUBS" "COMP_fill_cell_34[3]/VSUBS"
+merge "COMP_fill_cell_34[3]/VSUBS" "COMP_fill_cell_34[2]/VSUBS"
+merge "COMP_fill_cell_34[2]/VSUBS" "COMP_fill_cell_34[1]/VSUBS"
+merge "COMP_fill_cell_34[1]/VSUBS" "COMP_fill_cell_34[0]/VSUBS"
+merge "COMP_fill_cell_34[0]/VSUBS" "COMP_fill_cell_37[3]/VSUBS"
+merge "COMP_fill_cell_37[3]/VSUBS" "COMP_fill_cell_37[2]/VSUBS"
+merge "COMP_fill_cell_37[2]/VSUBS" "COMP_fill_cell_37[1]/VSUBS"
+merge "COMP_fill_cell_37[1]/VSUBS" "COMP_fill_cell_37[0]/VSUBS"
+merge "COMP_fill_cell_37[0]/VSUBS" "COMP_fill_cell_5[6]/VSUBS"
+merge "COMP_fill_cell_5[6]/VSUBS" "COMP_fill_cell_5[5]/VSUBS"
+merge "COMP_fill_cell_5[5]/VSUBS" "COMP_fill_cell_5[4]/VSUBS"
+merge "COMP_fill_cell_5[4]/VSUBS" "COMP_fill_cell_5[3]/VSUBS"
+merge "COMP_fill_cell_5[3]/VSUBS" "COMP_fill_cell_5[2]/VSUBS"
+merge "COMP_fill_cell_5[2]/VSUBS" "COMP_fill_cell_5[1]/VSUBS"
+merge "COMP_fill_cell_5[1]/VSUBS" "COMP_fill_cell_5[0]/VSUBS"
+merge "COMP_fill_cell_5[0]/VSUBS" "COMP_fill_cell_6[7]/VSUBS"
+merge "COMP_fill_cell_6[7]/VSUBS" "COMP_fill_cell_6[6]/VSUBS"
+merge "COMP_fill_cell_6[6]/VSUBS" "COMP_fill_cell_6[5]/VSUBS"
+merge "COMP_fill_cell_6[5]/VSUBS" "COMP_fill_cell_6[4]/VSUBS"
+merge "COMP_fill_cell_6[4]/VSUBS" "COMP_fill_cell_6[3]/VSUBS"
+merge "COMP_fill_cell_6[3]/VSUBS" "COMP_fill_cell_6[2]/VSUBS"
+merge "COMP_fill_cell_6[2]/VSUBS" "COMP_fill_cell_6[1]/VSUBS"
+merge "COMP_fill_cell_6[1]/VSUBS" "COMP_fill_cell_6[0]/VSUBS"
+merge "COMP_fill_cell_6[0]/VSUBS" "COMP_fill_cell_43[3]/VSUBS"
+merge "COMP_fill_cell_43[3]/VSUBS" "COMP_fill_cell_43[2]/VSUBS"
+merge "COMP_fill_cell_43[2]/VSUBS" "COMP_fill_cell_43[1]/VSUBS"
+merge "COMP_fill_cell_43[1]/VSUBS" "COMP_fill_cell_43[0]/VSUBS"
+merge "COMP_fill_cell_43[0]/VSUBS" "COMP_fill_cell_45[3]/VSUBS"
+merge "COMP_fill_cell_45[3]/VSUBS" "COMP_fill_cell_45[2]/VSUBS"
+merge "COMP_fill_cell_45[2]/VSUBS" "COMP_fill_cell_45[1]/VSUBS"
+merge "COMP_fill_cell_45[1]/VSUBS" "COMP_fill_cell_45[0]/VSUBS"
+merge "COMP_fill_cell_45[0]/VSUBS" "COMP_fill_cell_7[6]/VSUBS"
+merge "COMP_fill_cell_7[6]/VSUBS" "COMP_fill_cell_7[5]/VSUBS"
+merge "COMP_fill_cell_7[5]/VSUBS" "COMP_fill_cell_7[4]/VSUBS"
+merge "COMP_fill_cell_7[4]/VSUBS" "COMP_fill_cell_7[3]/VSUBS"
+merge "COMP_fill_cell_7[3]/VSUBS" "COMP_fill_cell_7[2]/VSUBS"
+merge "COMP_fill_cell_7[2]/VSUBS" "COMP_fill_cell_7[1]/VSUBS"
+merge "COMP_fill_cell_7[1]/VSUBS" "COMP_fill_cell_7[0]/VSUBS"
+merge "COMP_fill_cell_7[0]/VSUBS" "COMP_fill_cell_9[6]/VSUBS"
+merge "COMP_fill_cell_9[6]/VSUBS" "COMP_fill_cell_9[5]/VSUBS"
+merge "COMP_fill_cell_9[5]/VSUBS" "COMP_fill_cell_9[4]/VSUBS"
+merge "COMP_fill_cell_9[4]/VSUBS" "COMP_fill_cell_9[3]/VSUBS"
+merge "COMP_fill_cell_9[3]/VSUBS" "COMP_fill_cell_9[2]/VSUBS"
+merge "COMP_fill_cell_9[2]/VSUBS" "COMP_fill_cell_9[1]/VSUBS"
+merge "COMP_fill_cell_9[1]/VSUBS" "COMP_fill_cell_9[0]/VSUBS"
+merge "COMP_fill_cell_9[0]/VSUBS" "COMP_fill_cell_10[6]/VSUBS"
+merge "COMP_fill_cell_10[6]/VSUBS" "COMP_fill_cell_10[5]/VSUBS"
+merge "COMP_fill_cell_10[5]/VSUBS" "COMP_fill_cell_10[4]/VSUBS"
+merge "COMP_fill_cell_10[4]/VSUBS" "COMP_fill_cell_10[3]/VSUBS"
+merge "COMP_fill_cell_10[3]/VSUBS" "COMP_fill_cell_10[2]/VSUBS"
+merge "COMP_fill_cell_10[2]/VSUBS" "COMP_fill_cell_10[1]/VSUBS"
+merge "COMP_fill_cell_10[1]/VSUBS" "COMP_fill_cell_10[0]/VSUBS"
+merge "COMP_fill_cell_10[0]/VSUBS" "COMP_fill_cell_11[6]/VSUBS"
+merge "COMP_fill_cell_11[6]/VSUBS" "COMP_fill_cell_11[5]/VSUBS"
+merge "COMP_fill_cell_11[5]/VSUBS" "COMP_fill_cell_11[4]/VSUBS"
+merge "COMP_fill_cell_11[4]/VSUBS" "COMP_fill_cell_11[3]/VSUBS"
+merge "COMP_fill_cell_11[3]/VSUBS" "COMP_fill_cell_11[2]/VSUBS"
+merge "COMP_fill_cell_11[2]/VSUBS" "COMP_fill_cell_11[1]/VSUBS"
+merge "COMP_fill_cell_11[1]/VSUBS" "COMP_fill_cell_11[0]/VSUBS"
+merge "COMP_fill_cell_11[0]/VSUBS" "COMP_fill_cell_47[2]/VSUBS"
+merge "COMP_fill_cell_47[2]/VSUBS" "COMP_fill_cell_47[1]/VSUBS"
+merge "COMP_fill_cell_47[1]/VSUBS" "COMP_fill_cell_47[0]/VSUBS"
+merge "COMP_fill_cell_47[0]/VSUBS" "COMP_fill_cell_49[3]/VSUBS"
+merge "COMP_fill_cell_49[3]/VSUBS" "COMP_fill_cell_49[2]/VSUBS"
+merge "COMP_fill_cell_49[2]/VSUBS" "COMP_fill_cell_49[1]/VSUBS"
+merge "COMP_fill_cell_49[1]/VSUBS" "COMP_fill_cell_49[0]/VSUBS"
+merge "COMP_fill_cell_49[0]/VSUBS" "COMP_fill_cell_51[3]/VSUBS"
+merge "COMP_fill_cell_51[3]/VSUBS" "COMP_fill_cell_51[2]/VSUBS"
+merge "COMP_fill_cell_51[2]/VSUBS" "COMP_fill_cell_51[1]/VSUBS"
+merge "COMP_fill_cell_51[1]/VSUBS" "COMP_fill_cell_51[0]/VSUBS"
+merge "COMP_fill_cell_51[0]/VSUBS" "COMP_fill_cell_54[3]/VSUBS"
+merge "COMP_fill_cell_54[3]/VSUBS" "COMP_fill_cell_54[2]/VSUBS"
+merge "COMP_fill_cell_54[2]/VSUBS" "COMP_fill_cell_54[1]/VSUBS"
+merge "COMP_fill_cell_54[1]/VSUBS" "COMP_fill_cell_54[0]/VSUBS"
+merge "COMP_fill_cell_54[0]/VSUBS" "COMP_fill_cell_14/VSUBS"
+merge "COMP_fill_cell_14/VSUBS" "COMP_fill_cell_15/VSUBS"
+merge "COMP_fill_cell_15/VSUBS" "COMP_fill_cell_69/VSUBS"
+merge "COMP_fill_cell_69/VSUBS" "COMP_fill_cell_73[3]/VSUBS"
+merge "COMP_fill_cell_73[3]/VSUBS" "COMP_fill_cell_73[2]/VSUBS"
+merge "COMP_fill_cell_73[2]/VSUBS" "COMP_fill_cell_73[1]/VSUBS"
+merge "COMP_fill_cell_73[1]/VSUBS" "COMP_fill_cell_73[0]/VSUBS"
+merge "COMP_fill_cell_73[0]/VSUBS" "COMP_fill_cell_76[4]/VSUBS"
+merge "COMP_fill_cell_76[4]/VSUBS" "COMP_fill_cell_76[3]/VSUBS"
+merge "COMP_fill_cell_76[3]/VSUBS" "COMP_fill_cell_76[2]/VSUBS"
+merge "COMP_fill_cell_76[2]/VSUBS" "COMP_fill_cell_76[1]/VSUBS"
+merge "COMP_fill_cell_76[1]/VSUBS" "COMP_fill_cell_76[0]/VSUBS"
+merge "COMP_fill_cell_76[0]/VSUBS" "COMP_fill_cell_3/VSUBS"
+merge "COMP_fill_cell_3/VSUBS" "COMP_fill_cell_0/VSUBS"
+merge "COMP_fill_cell_0/VSUBS" "COMP_fill_cell_1/VSUBS"
+merge "COMP_fill_cell_1/VSUBS" "COMP_fill_cell_2[1]/VSUBS"
+merge "COMP_fill_cell_2[1]/VSUBS" "COMP_fill_cell_2[0]/VSUBS"
+merge "COMP_fill_cell_2[0]/VSUBS" "COMP_fill_cell_23[3]/VSUBS"
+merge "COMP_fill_cell_23[3]/VSUBS" "COMP_fill_cell_23[2]/VSUBS"
+merge "COMP_fill_cell_23[2]/VSUBS" "COMP_fill_cell_23[1]/VSUBS"
+merge "COMP_fill_cell_23[1]/VSUBS" "COMP_fill_cell_23[0]/VSUBS"
+merge "COMP_fill_cell_23[0]/VSUBS" "COMP_fill_cell_28[3]/VSUBS"
+merge "COMP_fill_cell_28[3]/VSUBS" "COMP_fill_cell_28[2]/VSUBS"
+merge "COMP_fill_cell_28[2]/VSUBS" "COMP_fill_cell_28[1]/VSUBS"
+merge "COMP_fill_cell_28[1]/VSUBS" "COMP_fill_cell_28[0]/VSUBS"
+merge "COMP_fill_cell_28[0]/VSUBS" "COMP_fill_cell_16[4]/VSUBS"
+merge "COMP_fill_cell_16[4]/VSUBS" "COMP_fill_cell_16[3]/VSUBS"
+merge "COMP_fill_cell_16[3]/VSUBS" "COMP_fill_cell_16[2]/VSUBS"
+merge "COMP_fill_cell_16[2]/VSUBS" "COMP_fill_cell_16[1]/VSUBS"
+merge "COMP_fill_cell_16[1]/VSUBS" "COMP_fill_cell_16[0]/VSUBS"
+merge "COMP_fill_cell_16[0]/VSUBS" "COMP_fill_cell_19[4]/VSUBS"
+merge "COMP_fill_cell_19[4]/VSUBS" "COMP_fill_cell_19[3]/VSUBS"
+merge "COMP_fill_cell_19[3]/VSUBS" "COMP_fill_cell_19[2]/VSUBS"
+merge "COMP_fill_cell_19[2]/VSUBS" "COMP_fill_cell_19[1]/VSUBS"
+merge "COMP_fill_cell_19[1]/VSUBS" "COMP_fill_cell_19[0]/VSUBS"
+merge "COMP_fill_cell_19[0]/VSUBS" "COMP_fill_cell_4/VSUBS"
+merge "COMP_fill_cell_4/VSUBS" "COMP_fill_cell_32[4]/VSUBS"
+merge "COMP_fill_cell_32[4]/VSUBS" "COMP_fill_cell_32[3]/VSUBS"
+merge "COMP_fill_cell_32[3]/VSUBS" "COMP_fill_cell_32[2]/VSUBS"
+merge "COMP_fill_cell_32[2]/VSUBS" "COMP_fill_cell_32[1]/VSUBS"
+merge "COMP_fill_cell_32[1]/VSUBS" "COMP_fill_cell_32[0]/VSUBS"
+merge "COMP_fill_cell_32[0]/VSUBS" "COMP_fill_cell_70[4]/VSUBS"
+merge "COMP_fill_cell_70[4]/VSUBS" "COMP_fill_cell_70[3]/VSUBS"
+merge "COMP_fill_cell_70[3]/VSUBS" "COMP_fill_cell_70[2]/VSUBS"
+merge "COMP_fill_cell_70[2]/VSUBS" "COMP_fill_cell_70[1]/VSUBS"
+merge "COMP_fill_cell_70[1]/VSUBS" "COMP_fill_cell_70[0]/VSUBS"
+merge "COMP_fill_cell_70[0]/VSUBS" "COMP_fill_cell_24[3]/VSUBS"
+merge "COMP_fill_cell_24[3]/VSUBS" "COMP_fill_cell_24[2]/VSUBS"
+merge "COMP_fill_cell_24[2]/VSUBS" "COMP_fill_cell_24[1]/VSUBS"
+merge "COMP_fill_cell_24[1]/VSUBS" "COMP_fill_cell_24[0]/VSUBS"
+merge "COMP_fill_cell_24[0]/VSUBS" "COMP_fill_cell_57[5]/VSUBS"
+merge "COMP_fill_cell_57[5]/VSUBS" "COMP_fill_cell_57[4]/VSUBS"
+merge "COMP_fill_cell_57[4]/VSUBS" "COMP_fill_cell_57[3]/VSUBS"
+merge "COMP_fill_cell_57[3]/VSUBS" "COMP_fill_cell_57[2]/VSUBS"
+merge "COMP_fill_cell_57[2]/VSUBS" "COMP_fill_cell_57[1]/VSUBS"
+merge "COMP_fill_cell_57[1]/VSUBS" "COMP_fill_cell_57[0]/VSUBS"
+merge "COMP_fill_cell_57[0]/VSUBS" "COMP_fill_cell_65[1]/VSUBS"
+merge "COMP_fill_cell_65[1]/VSUBS" "COMP_fill_cell_65[0]/VSUBS"
+merge "COMP_fill_cell_65[0]/VSUBS" "COMP_fill_cell_68[2]/VSUBS"
+merge "COMP_fill_cell_68[2]/VSUBS" "COMP_fill_cell_68[1]/VSUBS"
+merge "COMP_fill_cell_68[1]/VSUBS" "COMP_fill_cell_68[0]/VSUBS"
+merge "COMP_fill_cell_68[0]/VSUBS" "COMP_fill_cell_72[3]/VSUBS"
+merge "COMP_fill_cell_72[3]/VSUBS" "COMP_fill_cell_72[2]/VSUBS"
+merge "COMP_fill_cell_72[2]/VSUBS" "COMP_fill_cell_72[1]/VSUBS"
+merge "COMP_fill_cell_72[1]/VSUBS" "COMP_fill_cell_72[0]/VSUBS"
+merge "COMP_fill_cell_72[0]/VSUBS" "COMP_fill_cell_75[3]/VSUBS"
+merge "COMP_fill_cell_75[3]/VSUBS" "COMP_fill_cell_75[2]/VSUBS"
+merge "COMP_fill_cell_75[2]/VSUBS" "COMP_fill_cell_75[1]/VSUBS"
+merge "COMP_fill_cell_75[1]/VSUBS" "COMP_fill_cell_75[0]/VSUBS"
+merge "COMP_fill_cell_75[0]/VSUBS" "COMP_fill_cell_78[3]/VSUBS"
+merge "COMP_fill_cell_78[3]/VSUBS" "COMP_fill_cell_78[2]/VSUBS"
+merge "COMP_fill_cell_78[2]/VSUBS" "COMP_fill_cell_78[1]/VSUBS"
+merge "COMP_fill_cell_78[1]/VSUBS" "COMP_fill_cell_78[0]/VSUBS"
+merge "COMP_fill_cell_78[0]/VSUBS" "COMP_fill_cell_22[2]/VSUBS"
+merge "COMP_fill_cell_22[2]/VSUBS" "COMP_fill_cell_22[1]/VSUBS"
+merge "COMP_fill_cell_22[1]/VSUBS" "COMP_fill_cell_22[0]/VSUBS"
+merge "COMP_fill_cell_22[0]/VSUBS" "COMP_fill_cell_27[3]/VSUBS"
+merge "COMP_fill_cell_27[3]/VSUBS" "COMP_fill_cell_27[2]/VSUBS"
+merge "COMP_fill_cell_27[2]/VSUBS" "COMP_fill_cell_27[1]/VSUBS"
+merge "COMP_fill_cell_27[1]/VSUBS" "COMP_fill_cell_27[0]/VSUBS"
+merge "COMP_fill_cell_27[0]/VSUBS" "COMP_fill_cell_31[3]/VSUBS"
+merge "COMP_fill_cell_31[3]/VSUBS" "COMP_fill_cell_31[2]/VSUBS"
+merge "COMP_fill_cell_31[2]/VSUBS" "COMP_fill_cell_31[1]/VSUBS"
+merge "COMP_fill_cell_31[1]/VSUBS" "COMP_fill_cell_31[0]/VSUBS"
+merge "COMP_fill_cell_31[0]/VSUBS" "COMP_fill_cell_18[3]/VSUBS"
+merge "COMP_fill_cell_18[3]/VSUBS" "COMP_fill_cell_18[2]/VSUBS"
+merge "COMP_fill_cell_18[2]/VSUBS" "COMP_fill_cell_18[1]/VSUBS"
+merge "COMP_fill_cell_18[1]/VSUBS" "COMP_fill_cell_18[0]/VSUBS"
+merge "COMP_fill_cell_18[0]/VSUBS" "COMP_fill_cell_40[2]/VSUBS"
+merge "COMP_fill_cell_40[2]/VSUBS" "COMP_fill_cell_40[1]/VSUBS"
+merge "COMP_fill_cell_40[1]/VSUBS" "COMP_fill_cell_40[0]/VSUBS"
+merge "COMP_fill_cell_40[0]/VSUBS" "COMP_fill_cell_41[3]/VSUBS"
+merge "COMP_fill_cell_41[3]/VSUBS" "COMP_fill_cell_41[2]/VSUBS"
+merge "COMP_fill_cell_41[2]/VSUBS" "COMP_fill_cell_41[1]/VSUBS"
+merge "COMP_fill_cell_41[1]/VSUBS" "COMP_fill_cell_41[0]/VSUBS"
+merge "COMP_fill_cell_41[0]/VSUBS" "COMP_fill_cell_42[3]/VSUBS"
+merge "COMP_fill_cell_42[3]/VSUBS" "COMP_fill_cell_42[2]/VSUBS"
+merge "COMP_fill_cell_42[2]/VSUBS" "COMP_fill_cell_42[1]/VSUBS"
+merge "COMP_fill_cell_42[1]/VSUBS" "COMP_fill_cell_42[0]/VSUBS"
+merge "COMP_fill_cell_42[0]/VSUBS" "COMP_fill_cell_35[3]/VSUBS"
+merge "COMP_fill_cell_35[3]/VSUBS" "COMP_fill_cell_35[2]/VSUBS"
+merge "COMP_fill_cell_35[2]/VSUBS" "COMP_fill_cell_35[1]/VSUBS"
+merge "COMP_fill_cell_35[1]/VSUBS" "COMP_fill_cell_35[0]/VSUBS"
+merge "COMP_fill_cell_35[0]/VSUBS" "COMP_fill_cell_38[3]/VSUBS"
+merge "COMP_fill_cell_38[3]/VSUBS" "COMP_fill_cell_38[2]/VSUBS"
+merge "COMP_fill_cell_38[2]/VSUBS" "COMP_fill_cell_38[1]/VSUBS"
+merge "COMP_fill_cell_38[1]/VSUBS" "COMP_fill_cell_38[0]/VSUBS"
+merge "COMP_fill_cell_38[0]/VSUBS" "COMP_fill_cell_8[6]/VSUBS"
+merge "COMP_fill_cell_8[6]/VSUBS" "COMP_fill_cell_8[5]/VSUBS"
+merge "COMP_fill_cell_8[5]/VSUBS" "COMP_fill_cell_8[4]/VSUBS"
+merge "COMP_fill_cell_8[4]/VSUBS" "COMP_fill_cell_8[3]/VSUBS"
+merge "COMP_fill_cell_8[3]/VSUBS" "COMP_fill_cell_8[2]/VSUBS"
+merge "COMP_fill_cell_8[2]/VSUBS" "COMP_fill_cell_8[1]/VSUBS"
+merge "COMP_fill_cell_8[1]/VSUBS" "COMP_fill_cell_8[0]/VSUBS"
+merge "COMP_fill_cell_8[0]/VSUBS" "COMP_fill_cell_48[2]/VSUBS"
+merge "COMP_fill_cell_48[2]/VSUBS" "COMP_fill_cell_48[1]/VSUBS"
+merge "COMP_fill_cell_48[1]/VSUBS" "COMP_fill_cell_48[0]/VSUBS"
+merge "COMP_fill_cell_48[0]/VSUBS" "COMP_fill_cell_50[3]/VSUBS"
+merge "COMP_fill_cell_50[3]/VSUBS" "COMP_fill_cell_50[2]/VSUBS"
+merge "COMP_fill_cell_50[2]/VSUBS" "COMP_fill_cell_50[1]/VSUBS"
+merge "COMP_fill_cell_50[1]/VSUBS" "COMP_fill_cell_50[0]/VSUBS"
+merge "COMP_fill_cell_50[0]/VSUBS" "COMP_fill_cell_44[3]/VSUBS"
+merge "COMP_fill_cell_44[3]/VSUBS" "COMP_fill_cell_44[2]/VSUBS"
+merge "COMP_fill_cell_44[2]/VSUBS" "COMP_fill_cell_44[1]/VSUBS"
+merge "COMP_fill_cell_44[1]/VSUBS" "COMP_fill_cell_44[0]/VSUBS"
+merge "COMP_fill_cell_44[0]/VSUBS" "COMP_fill_cell_46[3]/VSUBS"
+merge "COMP_fill_cell_46[3]/VSUBS" "COMP_fill_cell_46[2]/VSUBS"
+merge "COMP_fill_cell_46[2]/VSUBS" "COMP_fill_cell_46[1]/VSUBS"
+merge "COMP_fill_cell_46[1]/VSUBS" "COMP_fill_cell_46[0]/VSUBS"
+merge "COMP_fill_cell_46[0]/VSUBS" "COMP_fill_cell_12[6]/VSUBS"
+merge "COMP_fill_cell_12[6]/VSUBS" "COMP_fill_cell_12[5]/VSUBS"
+merge "COMP_fill_cell_12[5]/VSUBS" "COMP_fill_cell_12[4]/VSUBS"
+merge "COMP_fill_cell_12[4]/VSUBS" "COMP_fill_cell_12[3]/VSUBS"
+merge "COMP_fill_cell_12[3]/VSUBS" "COMP_fill_cell_12[2]/VSUBS"
+merge "COMP_fill_cell_12[2]/VSUBS" "COMP_fill_cell_12[1]/VSUBS"
+merge "COMP_fill_cell_12[1]/VSUBS" "COMP_fill_cell_12[0]/VSUBS"
+merge "COMP_fill_cell_12[0]/VSUBS" "COMP_fill_cell_53/VSUBS"
+merge "COMP_fill_cell_53/VSUBS" "COMP_fill_cell_58[1]/VSUBS"
+merge "COMP_fill_cell_58[1]/VSUBS" "COMP_fill_cell_58[0]/VSUBS"
+merge "COMP_fill_cell_58[0]/VSUBS" "COMP_fill_cell_56[2]/VSUBS"
+merge "COMP_fill_cell_56[2]/VSUBS" "COMP_fill_cell_56[1]/VSUBS"
+merge "COMP_fill_cell_56[1]/VSUBS" "COMP_fill_cell_56[0]/VSUBS"
+merge "COMP_fill_cell_56[0]/VSUBS" "COMP_fill_cell_59/VSUBS"
+merge "COMP_fill_cell_59/VSUBS" "COMP_fill_cell_52[3]/VSUBS"
+merge "COMP_fill_cell_52[3]/VSUBS" "COMP_fill_cell_52[2]/VSUBS"
+merge "COMP_fill_cell_52[2]/VSUBS" "COMP_fill_cell_52[1]/VSUBS"
+merge "COMP_fill_cell_52[1]/VSUBS" "COMP_fill_cell_52[0]/VSUBS"
+merge "COMP_fill_cell_52[0]/VSUBS" "COMP_fill_cell_55[1]/VSUBS"
+merge "COMP_fill_cell_55[1]/VSUBS" "COMP_fill_cell_55[0]/VSUBS"
+merge "COMP_fill_cell_55[0]/VSUBS" "COMP_fill_cell_13[6]/VSUBS"
+merge "COMP_fill_cell_13[6]/VSUBS" "COMP_fill_cell_13[5]/VSUBS"
+merge "COMP_fill_cell_13[5]/VSUBS" "COMP_fill_cell_13[4]/VSUBS"
+merge "COMP_fill_cell_13[4]/VSUBS" "COMP_fill_cell_13[3]/VSUBS"
+merge "COMP_fill_cell_13[3]/VSUBS" "COMP_fill_cell_13[2]/VSUBS"
+merge "COMP_fill_cell_13[2]/VSUBS" "COMP_fill_cell_13[1]/VSUBS"
+merge "COMP_fill_cell_13[1]/VSUBS" "COMP_fill_cell_13[0]/VSUBS"
+merge "COMP_fill_cell_13[0]/VSUBS" "COMP_fill_cell_60/VSUBS"
+merge "COMP_fill_cell_60/VSUBS" "COMP_fill_cell_62/VSUBS"
+merge "COMP_fill_cell_62/VSUBS" "COMP_fill_cell_64/VSUBS"
+merge "COMP_fill_cell_64/VSUBS" "COMP_fill_cell_67/VSUBS"
+merge "COMP_fill_cell_67/VSUBS" "COMP_fill_cell_71[1]/VSUBS"
+merge "COMP_fill_cell_71[1]/VSUBS" "COMP_fill_cell_71[0]/VSUBS"
+merge "COMP_fill_cell_71[0]/VSUBS" "COMP_fill_cell_61/VSUBS"
+merge "COMP_fill_cell_61/VSUBS" "COMP_fill_cell_63/VSUBS"
+merge "COMP_fill_cell_63/VSUBS" "COMP_fill_cell_66[1]/VSUBS"
+merge "COMP_fill_cell_66[1]/VSUBS" "COMP_fill_cell_66[0]/VSUBS"
+merge "COMP_fill_cell_66[0]/VSUBS" "COMP_fill_cell_74/VSUBS"
+merge "COMP_fill_cell_74/VSUBS" "COMP_fill_cell_77/VSUBS"
+merge "COMP_fill_cell_77/VSUBS" "COMP_fill_cell_17/VSUBS"
+merge "COMP_fill_cell_17/VSUBS" "COMP_fill_cell_20/VSUBS"
+merge "COMP_fill_cell_20/VSUBS" "COMP_fill_cell_29/VSUBS"
+merge "COMP_fill_cell_29/VSUBS" "COMP_fill_cell_33/VSUBS"
+merge "COMP_fill_cell_33/VSUBS" "COMP_fill_cell_36/VSUBS"
+merge "COMP_fill_cell_36/VSUBS" "COMP_fill_cell_39/VSUBS"
+merge "COMP_fill_cell_39/VSUBS" "COMP_fill_cell_25[1]/VSUBS"
+merge "COMP_fill_cell_25[1]/VSUBS" "COMP_fill_cell_25[0]/VSUBS"
+merge "COMP_fill_cell_25[0]/VSUBS" "VSUBS"
