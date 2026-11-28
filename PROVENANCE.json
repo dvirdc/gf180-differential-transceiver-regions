@@ -20,14 +20,14 @@
     "src/project.v": "0d143b96779efd8ee733ece4b660ce6fdabb8bc26b2822385aeb60af5bba76d4"
   },
   "source_sha256": {
-    ".github/workflows/docs.yaml": "124981cd1fbd78192b88ad131728f056a84104d0c2c5cea9a64e88d1ff3b677d",
+    ".github/workflows/docs.yaml": "e6e006e0019b55a4f2a98dfc5eb26bf670860c6da7cca9a7b246b3be79555c59",
     ".github/workflows/gds.yaml": "6c2b2c8628d690e20b12787c4b2a0dcb8282b4fee69d908272e70aa7a8b04379",
     ".github/workflows/rtl.yaml": "15926159cb59737556ab0203a5de6b23508e758489f10bf2e8bbe16f5e799eb9",
     ".gitignore": "5ccccf5c9d0c123ed2ca344b6cd4f0f2b016ba9183b36baca0fa1c1a69a6b2c5",
-    "COMPACT_EXPERIMENT.md": "ce4b0e31dcd986f5f6a5cd0d7e81562efd88af56ee354c1067ab66c4c8bf4318",
+    "COMPACT_EXPERIMENT.md": "a6aba6d6fb428acea4155bc1b5b367b5d227e256d1c2c1e2982adad6942a24bd",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "PORT_STATUS.md": "94ac509ea77d709eb16aa8d22f96f0f0de825570405abd2acf13e1ce23127f4c",
-    "README.md": "64516a7c01f7f4b667b923189a1c2ff24435633957e2fce6b44d93aca9a8ab60",
+    "PORT_STATUS.md": "838e7b3868d85bba8ae89a4ab0158fe90c2a5d29e31d7223790a1a2fb98d5bcb",
+    "README.md": "82d0c829e764d56780863cd1c9da99fd76f29e4d7df3184fc5f45328b3e84d72",
     "REGISTERS.md": "b870be1a8668a2406dcdca0918002e77064180851cb9fad78bdcf07979985dc5",
     "analog/FILL.md": "5be8cb5f5ba5a89c655ab34013066e8fd9eba115e2ce41f65521f76bdfb15c43",
     "analog/README.md": "56831992415aa5fa9f4afc359d93dd640009729e8ec7935acf28c0ff4211580a",
@@ -51,8 +51,8 @@
     "analog/phy.spice": "3f5c55faf5f96fdf4d1d55147c8c2fb2a11c9065dde02600e3bcb42a693cfbcb",
     "analog/provenance.json": "3f5af0cc5f8d2a5766f09019ac8c1faf3caefd75b98734391dfc0eed8c0f1581",
     "docs/REGIONS.md": "ffe959a0ad74c94f42a663ac93d46fc71e9307cdc6148935985853fd72304569",
-    "docs/TARGET.md": "e44e6679fd5e2162812ef3ccb46b9a577769dd72861ec465abc6fc8a6dfe846b",
-    "docs/VERIFICATION.md": "1d3f7eb96951b5223dfc1f35b2e3ca4c730aaaffdae46546572ef66f1be59b11",
+    "docs/TARGET.md": "e9a9fd2ff7614897554e9a68965a8235912777f7979bfc05eeee6c2fee6dd194",
+    "docs/VERIFICATION.md": "f8a275408576830b8dbca014d8b8423e9a2fd9fbcb2c1766ce27be788bf31831",
     "docs/gds-1x2.png": "fbabe645b9b92d14c7308cf27efd9fb0fcdf108ced061e290c63e00a67c11509",
     "docs/gds-regions-1x2-annotated-screen.png": "ab3e15aab445145a1c1eaa1f9d308a3699367140f0e6c35c6378e5d6792b5298",
     "docs/gds-regions-1x2-annotated.png": "4dd685178a7096c8ab65ec453347940297e614aa854425e7464da9299756ce28",
@@ -60,7 +60,7 @@
     "docs/gds-regions-1x2.png": "c5066c60ec0066c2c18cfc41ffa56c3cfe6acf99ba0dee7b7ee9986a22fa5195",
     "docs/gds-regions-2x2-annotated.png": "014633c10850fb0d64343ee4f039a825ccd17e5892bd72b4397ea73dbb84cc3c",
     "docs/gds-regions-2x2.png": "ab6e71664d3d8ec693a4478ff70f15841eb732e4b475fd6772efa15438fefe52",
-    "docs/info.md": "9c24945e9f22f5bda2f72aab7cfc175e6daea5127a3ba4d775cdb21fc5654181",
+    "docs/info.md": "084c5d3e83d43b7e5612253007822b809712f10519185bf6b11470c54af93775",
     "experiments/compact-logic/README.md": "bcc7de2494531c710b48baecbe047e85a998baac7b173aa87b105b2c89ef2ab6",
     "experiments/compact-logic/SHA256.json": "8dc031380bb3fa04356b91d4617a58896fb21f49f37bff16f37061a99c523ea6",
     "experiments/compact-logic/balanced-clockgate/README.md": "7a753d6d283cbb3a181a23c88358dd685ee3421a201ea5de9fcc837cd29a33fd",
@@ -2339,7 +2339,7 @@
     "tools/Dockerfile": "e26e6770b4bf45560f0bd4404272707e7780360ffacb600197858e51d522b4a3",
     "tools/GF26E_PDK.json": "6fcd2ebe9a3a90e80d563cad9f64bb1ca817c966f3642286fd47160cf41afc54",
     "tools/LIBRELANE_PROVENANCE.json": "13b141e674f19aafcdc8fe2acfa0451668467c282a8beaa6fc92e3279555f1c0",
-    "tools/README.md": "88cebe12f223f4921326a46b7a672a5dff37d630855765adfea10db74c0ddabc",
+    "tools/README.md": "5ffd719b1cd92a712e628b0a51140424851dbbbb0412bd8a831355eb8f5fe907",
     "tools/audit_compact_density.py": "ebab566376cb852b574aefe7830860b0ecd237a91b4657c6074050f39d47bad0",
     "tools/audit_regions.py": "44384f810d4aba03502c8f1d589058978a9e7fa053f4d54f456687328036b1ea",
     "tools/classify_regions.py": "a6792e2455e102feb43408c1f204d0f74a37182e12f497e3ffa5458afb46665c",
@@ -8697,19 +8697,19 @@
   "limitations": [
     "Digital extracted timing precedes additive Dummy COMP fill; no post-fill coupling/RC or noise qualification.",
     "Analog macro electrical evidence is bounded loaded extracted-RC simulation; full shuttle integration, package/board and silicon qualification remain.",
-    "No public publication, slot reservation, purchase or submission."
+    "No slot reservation, purchase or submission."
   ],
   "preserved_regional_baseline": {
     "commit": "b4f509e01dfdaf51cde4035a5c5deff18dfeacff",
     "frame": "2x2",
-    "private_repository": "dvirdc/gf180-differential-transceiver-regions",
-    "branch": "main",
-    "preserved_checkout": "../gf180-differential-transceiver-regions"
+    "branch": "regions-2x2",
+    "preserved_checkout": "../gf180-differential-transceiver-regions",
+    "repository": "dvirdc/gf180-differential-transceiver-regions"
   },
   "delivery": {
-    "private_repository": "dvirdc/gf180-differential-transceiver-regions",
-    "branch": "compact-1x2",
-    "workflow_scope": "Existing manual RTL, committed custom-GDS artifacts/official prechecks, and PDF Docs; no remote full place-and-route."
+    "branch": "main",
+    "workflow_scope": "Existing push-to-main/manual RTL, committed custom-GDS artifacts/official prechecks, and PDF Docs; no remote full place-and-route.",
+    "repository": "dvirdc/gf180-differential-transceiver-regions"
   },
   "fill": {
     "layer": [
@@ -8726,5 +8726,16 @@
     ],
     "total_added_regions": 34,
     "scope": "Two-stage additive Dummy COMP only; custom tile-local residual density closure. Other mask geometry, labels and tile extent unchanged. Official decks and actual die-scribe rules unchanged."
+  },
+  "promotion": {
+    "prepared_utc": "2026-11-28T18:31:11.382194+00:00",
+    "from_candidate_commit": "d3aa282d9278e6c56692ee1fb2c0e2a95e5bc1a7",
+    "candidate_branch": "compact-1x2",
+    "default_branch": "main",
+    "preserved_2x2_branch": "regions-2x2",
+    "design_artifacts_byte_identical": true,
+    "change_scope": "Submission branch references, documentation, one workflow comment and source manifest only.",
+    "repository_visibility_observed": "public",
+    "repository_visibility_changed": false
   }
 }

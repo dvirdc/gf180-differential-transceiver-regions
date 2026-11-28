@@ -1,4 +1,4 @@
-# Official Docs action; private PDF artifact only, no Pages deployment.
+# Official Docs action; PDF artifact only, no Pages deployment.
 name: docs
 
 on:

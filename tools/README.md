@@ -147,7 +147,7 @@ python3 tools/render_regions.py "$GF_CANDIDATE/gds/$GF_TOP.gds" --regions physic
 
 The renderer detects the actual supported frame, binds the map to the passing audit and checks the actual PHY bounds. It produces raw and separately annotated PNGs with an exact-source hash; a planned map alone cannot create an audited overlay.
 
-The private repository's `compact-1x2` branch uses the existing manual `rtl`, `gds` and `docs` workflows; push-to-main remains for the preserved 2×2 version. Run all three at the delivered branch and verify every result's exact commit. Download GDS/LEF/netlist/metadata, compare their hashes to `PROVENANCE.json`, verify all 12 prechecks and 44 RTL tests, and confirm PNG/OAS/PDF artifacts. Actions package committed custom GDS; they do not rerun the full local place-and-route flow. No Pages job is used.
+The default `main` branch is the 1×2 submission version. Its existing `rtl`, `gds` and `docs` workflows run on pushes to `main` and support manual dispatch; `regions-2x2` preserves the verified 2×2 regional release. Verify all three results at the exact submission commit. Download GDS/LEF/netlist/metadata, compare their hashes to `PROVENANCE.json`, verify all 12 prechecks and 44 RTL tests, and confirm PNG/OAS/PDF artifacts. Actions package committed custom GDS; they do not rerun the full local place-and-route flow. No Pages job is used.
 
 ## Tool/runtime scope
 

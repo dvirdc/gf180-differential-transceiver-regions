@@ -1,6 +1,6 @@
 # Selected 1×2 region-layout verification — regions_118
 
-The locally qualified GF26e implementation is `regions_118`, using `physical/regions_floorplan_116.json`. It is **346.64 × 325.36 µm**, with seven digital placement regions, a **125 × 65 µm** native PHY and four analog pins. Final filled GDS SHA-256: `bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a`. The strict local audit binds the final source, metadata and artifact hashes. Release provenance must preserve those bindings. Remote workflow verification remains pending and must match the delivered exact commit.
+The locally qualified GF26e implementation is `regions_118`, using `physical/regions_floorplan_116.json`. It is **346.64 × 325.36 µm**, with seven digital placement regions, a **125 × 65 µm** native PHY and four analog pins. Final filled GDS SHA-256: `bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a`. The strict local audit binds the final source, metadata and artifact hashes. `PROVENANCE.json` records the release source, artifact and evidence hashes. Remote workflow results apply only to their recorded commit; see the results below.
 
 ## Verified local results
 
@@ -67,10 +67,14 @@ The release archive is `verification/regions-1x2/`:
 - `flow-validation/`, `acceptance-checks/`: guarded antenna-integration replay, source/preservation evidence, acceptance-policy regressions and independent release review.
 - `verification/`, `precheck/`, `comp-fill/`, `fill-chain/`, `export.json`: final-GDS LVS, official checks, fill receipts and exact raw/final geometry binding.
 
-`experiments/compact-phy/` contains the immutable selected macro and its generator/primitive/electrical evidence. `experiments/compact-logic/balanced-clockgate/` contains the driver, synthesis results and clock-audit scripts. The verified 2×2 regional release at `b4f509e01dfdaf51cde4035a5c5deff18dfeacff` remains on `main`. The original flat 1×2 at `76001b199c746e8c4f0f24ee2d5f42cadb3d7ae6` also remains intact. Their archives are historical and do not qualify this physical layout.
+`experiments/compact-phy/` contains the immutable selected macro and its generator/primitive/electrical evidence. `experiments/compact-logic/balanced-clockgate/` contains the driver, synthesis results and clock-audit scripts. The verified 2×2 regional release at `b4f509e01dfdaf51cde4035a5c5deff18dfeacff` is preserved on `regions-2x2`. The original flat 1×2 at `76001b199c746e8c4f0f24ee2d5f42cadb3d7ae6` also remains intact. Their archives are historical and do not qualify this physical layout.
 
-## Remaining scope
+## Remote workflow results and remaining scope
 
-The intended private delivery branch `compact-1x2` uses the existing manual RTL, GDS/precheck and Docs workflows. Remote verification remains pending; results must match its delivered exact commit. There is no GitHub Pages deployment, public publication, slot reservation, purchase or shuttle submission.
+The default `main` branch is the 1×2 submission version. The existing RTL, GDS/precheck and Docs workflows run on pushes to `main` and support manual dispatch. Check each run's exact commit before using its artifacts.
+
+The previous candidate remains on `compact-1x2` at `d3aa282d9278e6c56692ee1fb2c0e2a95e5bc1a7`. Its [RTL run](https://github.com/dvirdc/gf180-differential-transceiver-regions/actions/runs/46054811897) passed all 44 tests, its [GDS/precheck run](https://github.com/dvirdc/gf180-differential-transceiver-regions/actions/runs/46054815074) passed all 12 official prechecks with artifact hashes matching the release, and its [Docs run](https://github.com/dvirdc/gf180-differential-transceiver-regions/actions/runs/46054818432) produced a verified five-page PDF. These results qualify that candidate commit; later `main` commits require their own workflow results.
+
+There is no GitHub Pages deployment, slot reservation, purchase or shuttle submission.
 
 The analog matrix is a bounded loaded macro-RC simulation, not a full Cartesian PVT sweep, full-chip transient, mismatch/noise study or package model. Digital extraction precedes additive dummy-COMP fill; post-fill coupling/RC and final shuttle integration are not qualified here. Carrier switch-supply voltage, connector mapping, controller firmware, package/board loading and fabricated silicon require separate validation. Digital loopback readout does not measure analog swing, common-mode tolerance, noise immunity or an eye diagram.
