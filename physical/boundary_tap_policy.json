@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "required": true,
+  "selector": "REGIONS_BOUNDARY_FILLTIES",
+  "mode_id": "gf26e-native-boundary-fillties-v1",
+  "coverage_scope": "DIGITAL_MV_ALL_STANDARD_CELL_ACTIVE",
+  "mv_radius_nm": 15000,
+  "unproven_is_failure": true,
+  "coverage_required_for_zero_seams": true
+}

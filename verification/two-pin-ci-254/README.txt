@@ -1,0 +1,1 @@
+Original local reports copied without rewriting their historical paths or hashes. Final root artifacts match the selected filled candidate byte for byte. Full local raw evidence is retained in the separate immutable local bundle. This branch requests CI checks; it is not a release or post-fill electrical qualification.

@@ -1,0 +1,166 @@
+{
+  "status": "TESTED_PINNED_PATHS_DO_NOT_MODEL_DUMMY_COMP",
+  "magic": [
+    {
+      "style": "ngspice",
+      "imported_dummy_area_um2": 25.000000000000004,
+      "base_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2242.18
+      ],
+      "dummy_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2242.18
+      ],
+      "positive_plate_caps": [
+        "C0 PLATE WIRE 0.6226f",
+        "C1 WIRE w_2000_1600# 1.87866f",
+        "C2 PLATE w_2000_1600# 3.78115f"
+      ],
+      "positive_long_wire_R_ohm_and_C_aF": [
+        4.0,
+        4405.5
+      ],
+      "native_fill_electrical_coverage": false
+    },
+    {
+      "style": "ngspice(hrhc)",
+      "imported_dummy_area_um2": 25.000000000000004,
+      "base_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2399.72
+      ],
+      "dummy_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2399.72
+      ],
+      "positive_plate_caps": [
+        "C0 PLATE WIRE 0.71083f",
+        "C1 WIRE w_2000_1600# 1.99072f",
+        "C2 PLATE w_2000_1600# 4.32627f"
+      ],
+      "positive_long_wire_R_ohm_and_C_aF": [
+        4.0,
+        4716.72
+      ],
+      "native_fill_electrical_coverage": false
+    },
+    {
+      "style": "ngspice(hrlc)",
+      "imported_dummy_area_um2": 25.000000000000004,
+      "base_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2124.19
+      ],
+      "dummy_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2124.19
+      ],
+      "positive_plate_caps": [
+        "C0 PLATE WIRE 0.55196f",
+        "C1 WIRE w_2000_1600# 1.79649f",
+        "C2 PLATE w_2000_1600# 3.38004f"
+      ],
+      "positive_long_wire_R_ohm_and_C_aF": [
+        4.0,
+        4172.25
+      ],
+      "native_fill_electrical_coverage": false
+    },
+    {
+      "style": "ngspice(lrhc)",
+      "imported_dummy_area_um2": 25.000000000000004,
+      "base_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2399.72
+      ],
+      "dummy_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2399.72
+      ],
+      "positive_plate_caps": [
+        "C0 PLATE WIRE 0.71083f",
+        "C1 WIRE w_2000_1600# 1.99072f",
+        "C2 PLATE w_2000_1600# 4.32627f"
+      ],
+      "positive_long_wire_R_ohm_and_C_aF": [
+        3.0,
+        4716.72
+      ],
+      "native_fill_electrical_coverage": false
+    },
+    {
+      "style": "ngspice(lrlc)",
+      "imported_dummy_area_um2": 25.000000000000004,
+      "base_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2124.19
+      ],
+      "dummy_wire_lumped_R_ohm_and_C_aF": [
+        2.0,
+        2124.19
+      ],
+      "positive_plate_caps": [
+        "C0 PLATE WIRE 0.55196f",
+        "C1 WIRE w_2000_1600# 1.79649f",
+        "C2 PLATE w_2000_1600# 3.38004f"
+      ],
+      "positive_long_wire_R_ohm_and_C_aF": [
+        3.0,
+        4172.25
+      ],
+      "native_fill_electrical_coverage": false
+    }
+  ],
+  "openrcx": [
+    {
+      "corner": "min",
+      "base_C_fF": 1.80465,
+      "dummy_C_fF": 1.80465,
+      "long_wire_positive_C_fF": 3.5887800000000003,
+      "native_layer_missing": true,
+      "synthetic_masterslice_preserved_25um2_fill": true,
+      "synthetic_masterslice_exact_spef_network_unchanged": true,
+      "existing_metal_fill_import_control_preserved": true,
+      "existing_metal_fill_exact_spef_network_unchanged": true,
+      "native_fill_electrical_coverage": false
+    },
+    {
+      "corner": "nom",
+      "base_C_fF": 1.9300000000000002,
+      "dummy_C_fF": 1.9300000000000002,
+      "long_wire_positive_C_fF": 3.83806,
+      "native_layer_missing": true,
+      "synthetic_masterslice_preserved_25um2_fill": true,
+      "synthetic_masterslice_exact_spef_network_unchanged": true,
+      "existing_metal_fill_import_control_preserved": true,
+      "existing_metal_fill_exact_spef_network_unchanged": true,
+      "native_fill_electrical_coverage": false
+    },
+    {
+      "corner": "max",
+      "base_C_fF": 2.0747500000000003,
+      "dummy_C_fF": 2.0747500000000003,
+      "long_wire_positive_C_fF": 4.12591,
+      "native_layer_missing": true,
+      "synthetic_masterslice_preserved_25um2_fill": true,
+      "synthetic_masterslice_exact_spef_network_unchanged": true,
+      "existing_metal_fill_import_control_preserved": true,
+      "existing_metal_fill_exact_spef_network_unchanged": true,
+      "native_fill_electrical_coverage": false
+    }
+  ],
+  "scope": "Actual layer22/4 in GDS retained as filldiff. OpenRCX native tech LEF lacks DummyCOMP; synthetic MASTERSLICE used solely to test geometry retention, not to invent a model. No successful fill-aware extraction path established.",
+  "initial_rcx_attempt": "The native unmapped layer and an initially separate supplemental LEF both led to undefined-layer warning and signal11/exit139 in dbFill::create. A combined diagnostic tech LEF fixed layer import; capacitance remained exactly unchanged. All raw attempts retained.",
+  "magic_version": "8.3.706",
+  "openroad_commit": "dcf36133a369abc8f3c5e5738cd4d82e4903c0e0",
+  "docker_image": "sha256:0dc868008fbb4b5b4f7f8a9bf263a3b214fddcdaf970bf8510dd6f1411f4d345",
+  "pdk_revision": "1689ac3f2dc763876eaf967227c7dfe831b031ae",
+  "release_gate_passed": false,
+  "sources": [
+    "https://opencircuitdesign.com/magic/techref/maint2.html",
+    "https://opencircuitdesign.com/~tim/programs/magic/commandref/ext2spice.html",
+    "https://openroad.readthedocs.io/en/latest/main/openroad/rcx/README.html",
+    "https://gf180mcu-pdk.readthedocs.io/en/latest/physical_verification/design_manual/drm_13_1.html"
+  ]
+}

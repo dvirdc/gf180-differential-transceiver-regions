@@ -1,0 +1,52 @@
+Half-duplex proposed schematic DC fs_T-40_V3.6_b0_vh5.0
+.include "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice"
+.lib "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" fs
+.lib "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" res_typical
+.param sw_stat_global=0 sw_stat_mismatch=0
+.temp -40
+.include "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/experiments/halfduplex-phy/inputs/phy_bias33.spice"
+.include "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/analog/access-switch/tt_asw_5v0.spice"
+vdd vdd 0 3.6
+vh vh 0 5.0
+va da 0 0
+vb db 0 3.6
+vea ea 0 3.6
+veb eb 0 0
+vboost boost 0 0.0
+xpa da boost ea ap an qa vdd 0 gf180_diff_phy
+xpb db boost eb bp bn qb vdd 0 gf180_diff_phy
+xsap 0 vdd vh vdd ap lp tt_asw_5v0
+xsan 0 vdd vh vdd an ln tt_asw_5v0
+xsbp 0 vdd vh vdd bp lp tt_asw_5v0
+xsbn 0 vdd vh vdd bn ln tt_asw_5v0
+cap ap 0 20p
+can an 0 20p
+cbp bp 0 20p
+cbn bn 0 20p
+rleak lp ln 1meg
+cqa qa 0 5p
+cqb qb 0 5p
+.control
+set wr_vecnames
+set wr_singlescale
+op
+wrdata a_low.dat v(ap) v(an) v(bp) v(bn) v(qa) v(qb) i(vdd)
+alter va 3.6
+op
+wrdata a_high.dat v(ap) v(an) v(bp) v(bn) v(qa) v(qb) i(vdd)
+alter vea 0
+op
+wrdata idle.dat v(ap) v(an) v(bp) v(bn) v(qa) v(qb) i(vdd)
+alter va 0
+alter vb 0
+op
+wrdata idle_toggle.dat v(ap) v(an) v(bp) v(bn) v(qa) v(qb) i(vdd)
+alter veb 3.6
+op
+wrdata b_low.dat v(ap) v(an) v(bp) v(bn) v(qa) v(qb) i(vdd)
+alter vb 3.6
+op
+wrdata b_high.dat v(ap) v(an) v(bp) v(bn) v(qa) v(qb) i(vdd)
+quit
+.endc
+.end

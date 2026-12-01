@@ -1,0 +1,159 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: half-duplex transient verification ff_t-40_v3.6_b0_vh5.0_offset+10mv
+
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdda                                       3.6
+vddb                                       3.6
+vh                                           5
+da                                         3.6
+ea                                           0
+ba                                           0
+db                                         3.6
+eb                                           0
+bb                                           0
+xpa.tx_enb                                 3.6
+xpa.dinb                             0.0177332
+xpa.dp                                 3.58075
+xpa.boostb                                 3.6
+xpa.xrp.11                             3.57181
+xpa.xrp.21                             1.87939
+xpa.txp                                1.87046
+xpa.xrn.11                           0.0266698
+xpa.xrn.21                             1.71999
+xpa.txn                                1.72893
+xpa.xrbp.11                            1.86153
+xpa.xrbp.21                            1.80865
+xpa.cm                                 1.79971
+xpa.xrbn.11                            1.73786
+xpa.xrbn.21                            1.79078
+xpa.xrc1.11                            3.58505
+xpa.xrc1.21                            1.81466
+xpa.xrc2.11                            1.78477
+xpa.xrc2.21                          0.0149445
+xpa.ap                                 1.87046
+xpa.an                                 1.72893
+xpa.xrp2.11                            1.87046
+xpa.xrp2.21                            1.87046
+xpa.xrn2.11                            1.72893
+xpa.xrn2.21                            1.72893
+ap                                     1.82702
+an                                     1.77299
+xpa.xid_pu.11                          3.59074
+xpa.xid_pu.21                          1.83628
+xpa.xid_pd.11                          1.81776
+xpa.xid_pd.21                       0.00925522
+xpa.xid_nu.11                          3.59074
+xpa.xid_nu.21                          1.78224
+xpa.xid_nd.11                          1.76373
+xpa.xid_nd.21                       0.00925925
+xpa.n1                                 2.58957
+xpa.sensitivity_busn                   1.76799
+xpa.tail                              0.818341
+xpa.pre                               0.855725
+xpa.sensitivity_busp                   1.83202
+xpa.xrt.11                            0.811546
+xpa.xrt.21                          0.00679536
+xpa.q                                  3.52714
+xpa.qb                             1.73936e-09
+qa                                         3.6
+xpb.tx_enb                                 3.6
+xpb.dinb                             0.0177332
+xpb.dp                                 3.58075
+xpb.boostb                                 3.6
+xpb.xrp.11                             3.57181
+xpb.xrp.21                             1.87939
+xpb.txp                                1.87046
+xpb.xrn.11                           0.0266698
+xpb.xrn.21                             1.71999
+xpb.txn                                1.72893
+xpb.xrbp.11                            1.86153
+xpb.xrbp.21                            1.80865
+xpb.cm                                 1.79971
+xpb.xrbn.11                            1.73786
+xpb.xrbn.21                            1.79078
+xpb.xrc1.11                            3.58505
+xpb.xrc1.21                            1.81466
+xpb.xrc2.11                            1.78477
+xpb.xrc2.21                          0.0149445
+xpb.ap                                 1.87046
+xpb.an                                 1.72893
+xpb.xrp2.11                            1.87046
+xpb.xrp2.21                            1.87046
+xpb.xrn2.11                            1.72893
+xpb.xrn2.21                            1.72893
+bp                                     1.82702
+bn                                     1.77299
+xpb.xid_pu.11                          3.59074
+xpb.xid_pu.21                          1.83628
+xpb.xid_pd.11                          1.81776
+xpb.xid_pd.21                       0.00925522
+xpb.xid_nu.11                          3.59074
+xpb.xid_nu.21                          1.78224
+xpb.xid_nd.11                          1.76373
+xpb.xid_nd.21                       0.00925925
+xpb.n1                                 2.58957
+xpb.sensitivity_busn                   1.76799
+xpb.tail                              0.818341
+xpb.pre                               0.855725
+xpb.sensitivity_busp                   1.83202
+xpb.xrt.11                            0.811546
+xpb.xrt.21                          0.00679536
+xpb.q                                  3.52714
+xpb.qb                             1.73936e-09
+qb                                         3.6
+lp                                     1.82702
+ln                                     1.77299
+v.xpb.v_sensitivity_n#branch      -4.64656e-18
+v.xpb.v_sensitivity_p#branch      -4.38829e-18
+v.xpa.v_sensitivity_n#branch      -8.59642e-18
+v.xpa.v_sensitivity_p#branch       -2.9175e-17
+vbb#branch                                   0
+veb#branch                                   0
+vdb#branch                                   0
+vba#branch                                   0
+vea#branch                                   0
+vda#branch                                   0
+vh#branch                         -5.12659e-10
+vddb#branch                       -0.000519878
+vdda#branch                       -0.000519878
+
+ Reference value :  2.48791e-05
+ Reference value :  5.51381e-05
+ Reference value :  8.00069e-05
+ Reference value :  1.09240e-04
+ Reference value :  1.36299e-04
+ Reference value :  1.71199e-04
+ Reference value :  2.15249e-04
+ Reference value :  2.45027e-04
+ Reference value :  2.79749e-04
+ Reference value :  3.23199e-04
+ Reference value :  3.67209e-04
+ Reference value :  4.11429e-04
+ Reference value :  4.42440e-04
+ Reference value :  4.68138e-04
+ Reference value :  4.96288e-04
+ Reference value :  5.20015e-04
+ Reference value :  5.50001e-04
+ Reference value :  5.93649e-04
+ Reference value :  6.29178e-04
+ Reference value :  6.72149e-04
+ Reference value :  7.12040e-04
+ Reference value :  7.44759e-04
+ Reference value :  7.83399e-04
+ Reference value :  8.20019e-04
+ Reference value :  8.60003e-04
+No. of Data Rows : 19318
+ngspice-46 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

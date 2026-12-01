@@ -1,0 +1,444 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: half-duplex transient verification ff_t125_v3.0_b1_vh5.0_offset+0mv
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdda                                         3
+vddb                                         3
+vh                                           5
+da                                           3
+ea                                           0
+ba                                           3
+db                                           3
+eb                                           0
+bb                                           3
+xpa.vgnd.t11                         0.0153372
+xpa.xout_xn.g.t2                     0.0153397
+xpa.dout.t1                            2.99176
+xpa.vgnd.t12                         0.0153451
+xpa.xrn2.p                            0.080003
+xpa.x1.11                            0.0829962
+xpa.vgnd.t27                        0.00127115
+xpa.x1.21                              1.40215
+xpa.xrn2.n                             1.40514
+xpa.xrp2.n                             1.59458
+xpa.x2.11                              1.58857
+xpa.vgnd.t23                        0.00285131
+xpa.x2.21                              1.50584
+xpa.xrc2.p                             1.49984
+xpa.vdpwr.t20                          2.98946
+xpa.xrn.p.t6                         0.0699903
+xpa.xrp.p.t2                           2.93352
+xpa.vdpwr.t19                          2.99131
+xpa.vdpwr.t16                          2.98534
+xpa.xp2.g.t3                           2.06039
+xpa.xp2.d.t1                          0.776274
+xpa.vdpwr.t15                          2.99627
+xpa.boost.t3                                 3
+xpa.xrn.p.t1                         0.0712289
+xpa.vgnd.t16                        0.00666313
+xpa.busn.t2                            1.47729
+xpa.tx_en.t3                                 0
+xpa.vgnd.t18                         0.0052958
+xpa.xtn_xp.g.t3                      0.0154722
+xpa.xrn.p.t4                         0.0705697
+xpa.vdpwr.t22                          2.99358
+xpa.busn.t3                            1.47729
+xpa.xoe_n_xp.g.t3                      2.99238
+xpa.vdpwr.t24                          2.99477
+xpa.vdpwr.t4                           2.99143
+xpa.boost.t1                                 3
+xpa.xtn_xp.g.t1                      0.0154722
+xpa.vdpwr.t3                           2.99143
+xpa.vdpwr.t18                          2.98562
+xpa.xp2.g.t1                           2.06039
+xpa.xp2.g.t2                           2.06039
+xpa.vdpwr.t17                          2.99567
+xpa.xrn.p.t0                         0.0721237
+xpa.x11.11                           0.0751347
+xpa.vgnd.t22                        0.00295364
+xpa.x11.21                             1.40213
+xpa.vgnd.t6                          0.0154718
+xpa.xrn.p.t5                         0.0699903
+xpa.xrp.p.t1                           2.93262
+xpa.vgnd.t14                         0.0154765
+xpa.xrp2.p.t1                          2.91871
+xpa.boost.t2                                 3
+xpa.xrp.p.t0                           2.93163
+xpa.vgnd.t15                         0.0119237
+xpa.x14.11                             1.41115
+xpa.vgnd.t24                        0.00243278
+xpa.x14.21                             1.49383
+xpa.busp.t1                            1.52076
+xpa.x15.11                             1.51746
+xpa.vgnd.t3                        0.000525006
+xpa.x15.21                           0.0189486
+xpa.vgnd.t1                          0.0156515
+xpa.xrp2.p.t2                          2.91944
+xpa.xtn_xp.g.t2                      0.0154722
+xpa.xrp.p.t3                           2.93101
+xpa.vdpwr.t21                          2.99299
+xpa.vdpwr.t10                          2.99176
+xpa.xbuf_xn.g.t3                       2.90358
+xpa.xout_xn.g.t1                     0.0153397
+xpa.vdpwr.t9                           2.99176
+xpa.busp.t3                            1.52218
+xpa.xoe_n_xp.g.t2                      2.99238
+xpa.vdpwr.t23                          2.99418
+xpa.xrt.p                             0.694079
+xpa.busn.t4                            1.47729
+xpa.xp2.g.t0                           2.06014
+xpa.vgnd.t19                        0.00453489
+xpa.x20.11                             2.92861
+xpa.vgnd.t21                        0.00371666
+xpa.x20.21                              1.5976
+xpa.vdpwr.t0                           2.98328
+xpa.x21.11                             2.97793
+xpa.vgnd.t25                        0.00228333
+xpa.x21.21                             1.50518
+xpa.busn.t1                            1.47587
+xpa.x22.11                             1.47257
+xpa.vgnd.t4                        2.11351e-05
+xpa.x22.21                           0.0189498
+xpa.vdpwr.t6                           2.99131
+xpa.din.t1                                   3
+xpa.xrn.p.t3                         0.0693401
+xpa.vdpwr.t5                           2.99131
+xpa.vdpwr.t14                           2.9892
+xpa.xp2.d.t3                          0.776274
+xpa.xbuf_xn.g.t0                       2.90462
+xpa.vdpwr.t13                          2.99143
+xpa.boost.t0                                 3
+xpa.xtn_xp.g.t0                      0.0154722
+xpa.vgnd.t5                          0.0154657
+xpa.busp.t4                            1.52218
+xpa.xp2.d.t0                          0.776028
+xpa.vgnd.t20                         0.0042792
+xpa.vdpwr.t8                           2.99239
+xpa.tx_en.t1                                 0
+xpa.xoe_n_xp.g.t1                      2.99238
+xpa.vdpwr.t7                           2.99239
+xpa.x28.11                            0.691634
+xpa.vgnd.t2                         0.00110923
+xpa.x28.21                           0.0180967
+xpa.vdpwr.t12                          2.99176
+xpa.xout_xn.g.t3                     0.0153397
+xpa.dout.t0                            2.99176
+xpa.vdpwr.t11                          2.99176
+xpa.vdpwr.t1                           2.98353
+xpa.x30.11                             2.98023
+xpa.vgnd.t28                       0.000684064
+xpa.x30.21                             1.52645
+xpa.busp.t0                            1.52315
+xpa.xbuf_xn.g.t2                       2.90358
+xpa.xout_xn.g.t0                     0.0153397
+xpa.vgnd.t10                         0.0153369
+xpa.xp2.d.t2                          0.776274
+xpa.xbuf_xn.g.t1                       2.90358
+xpa.vgnd.t13                         0.0154084
+xpa.busp.t2                            1.52218
+xpa.tx_en.t2                                 0
+xpa.vgnd.t17                        0.00592232
+xpa.vgnd.t8                          0.0156066
+xpa.din.t0                                   3
+xpa.xrn.p.t2                         0.0687026
+xpa.vgnd.t7                          0.0155977
+xpa.x35.11                             1.49449
+xpa.vgnd.t0                         0.00185595
+xpa.x35.21                           0.0210009
+xpa.vdpwr.t2                           2.98345
+xpa.x36.11                             2.98016
+xpa.vgnd.t29                       0.000110281
+xpa.x36.21                             1.48156
+xpa.busn.t0                            1.47826
+xpa.xrp2.p.t0                          2.91687
+xpa.x37.11                             2.91388
+xpa.vgnd.t26                        0.00169891
+xpa.x37.21                             1.59756
+xpa.tx_en.t0                                 0
+xpa.xoe_n_xp.g.t0                      2.99238
+xpa.vgnd.t9                          0.0155518
+xpa.xrn.p.n0                         0.0705697
+xpa.xrn.p.n1                         0.0699903
+xpa.tx_en.n0                                 0
+qa                                     2.99176
+xpa.busp.n0                            1.52218
+ap                                     1.52218
+xpa.busn.n0                            1.47729
+an                                     1.47729
+xpa.boost.n0                                 3
+xpa.vgnd.n11                        0.00295364
+xpa.vgnd.n2                          0.0154765
+xpa.vgnd.n1                          0.0153483
+xpa.vgnd.n0                          0.0153451
+xpa.vgnd.n3                          0.0155518
+xpa.vgnd.n18                        0.00531248
+xpa.vgnd.n17                        0.00650136
+xpa.vgnd.n19                        0.00284477
+xpa.vgnd.n8                         0.00228333
+xpa.vgnd.n7                         0.00185595
+xpa.vgnd.n10                        0.00127115
+xpa.vgnd.n9                        0.000684064
+xpa.vgnd.n12                       0.000110281
+xpa.vgnd.n16                          0.011953
+xpa.vgnd.n5                          0.0023529
+xpa.vgnd.n4                         0.00294116
+xpa.vgnd.n14                        0.00896605
+xpa.vgnd.n6                         0.00117664
+xpa.vgnd.n13                        0.00456578
+xpa.vgnd.n15                        0.00806202
+xpa.vdpwr.n8                           2.99627
+xpa.vdpwr.n3                           2.99239
+xpa.vdpwr.n1                           2.99176
+xpa.vdpwr.n0                           2.99143
+xpa.vdpwr.n2                           2.99131
+xpa.vdpwr.n7                           2.99477
+xpa.vdpwr.n6                           2.99358
+xpa.vdpwr.n5                           2.98583
+xpa.vdpwr.n4                           2.98507
+xpb.vgnd.t11                         0.0153372
+xpb.xout_xn.g.t2                     0.0153397
+xpb.dout.t1                            2.99176
+xpb.vgnd.t12                         0.0153451
+xpb.xrn2.p                            0.080003
+xpb.x1.11                            0.0829962
+xpb.vgnd.t27                        0.00127115
+xpb.x1.21                              1.40215
+xpb.xrn2.n                             1.40514
+xpb.xrp2.n                             1.59458
+xpb.x2.11                              1.58857
+xpb.vgnd.t23                        0.00285131
+xpb.x2.21                              1.50584
+xpb.xrc2.p                             1.49984
+xpb.vdpwr.t20                          2.98946
+xpb.xrn.p.t6                         0.0699903
+xpb.xrp.p.t2                           2.93352
+xpb.vdpwr.t19                          2.99131
+xpb.vdpwr.t16                          2.98534
+xpb.xp2.g.t3                           2.06039
+xpb.xp2.d.t1                          0.776274
+xpb.vdpwr.t15                          2.99627
+xpb.boost.t3                                 3
+xpb.xrn.p.t1                         0.0712289
+xpb.vgnd.t16                        0.00666313
+xpb.busn.t2                            1.47729
+xpb.tx_en.t3                                 0
+xpb.vgnd.t18                         0.0052958
+xpb.xtn_xp.g.t3                      0.0154722
+xpb.xrn.p.t4                         0.0705697
+xpb.vdpwr.t22                          2.99358
+xpb.busn.t3                            1.47729
+xpb.xoe_n_xp.g.t3                      2.99238
+xpb.vdpwr.t24                          2.99477
+xpb.vdpwr.t4                           2.99143
+xpb.boost.t1                                 3
+xpb.xtn_xp.g.t1                      0.0154722
+xpb.vdpwr.t3                           2.99143
+xpb.vdpwr.t18                          2.98562
+xpb.xp2.g.t1                           2.06039
+xpb.xp2.g.t2                           2.06039
+xpb.vdpwr.t17                          2.99567
+xpb.xrn.p.t0                         0.0721237
+xpb.x11.11                           0.0751347
+xpb.vgnd.t22                        0.00295364
+xpb.x11.21                             1.40213
+xpb.vgnd.t6                          0.0154718
+xpb.xrn.p.t5                         0.0699903
+xpb.xrp.p.t1                           2.93262
+xpb.vgnd.t14                         0.0154765
+xpb.xrp2.p.t1                          2.91871
+xpb.boost.t2                                 3
+xpb.xrp.p.t0                           2.93163
+xpb.vgnd.t15                         0.0119237
+xpb.x14.11                             1.41115
+xpb.vgnd.t24                        0.00243278
+xpb.x14.21                             1.49383
+xpb.busp.t1                            1.52076
+xpb.x15.11                             1.51746
+xpb.vgnd.t3                        0.000525006
+xpb.x15.21                           0.0189486
+xpb.vgnd.t1                          0.0156515
+xpb.xrp2.p.t2                          2.91944
+xpb.xtn_xp.g.t2                      0.0154722
+xpb.xrp.p.t3                           2.93101
+xpb.vdpwr.t21                          2.99299
+xpb.vdpwr.t10                          2.99176
+xpb.xbuf_xn.g.t3                       2.90358
+xpb.xout_xn.g.t1                     0.0153397
+xpb.vdpwr.t9                           2.99176
+xpb.busp.t3                            1.52218
+xpb.xoe_n_xp.g.t2                      2.99238
+xpb.vdpwr.t23                          2.99418
+xpb.xrt.p                             0.694079
+xpb.busn.t4                            1.47729
+xpb.xp2.g.t0                           2.06014
+xpb.vgnd.t19                        0.00453489
+xpb.x20.11                             2.92861
+xpb.vgnd.t21                        0.00371666
+xpb.x20.21                              1.5976
+xpb.vdpwr.t0                           2.98328
+xpb.x21.11                             2.97793
+xpb.vgnd.t25                        0.00228333
+xpb.x21.21                             1.50518
+xpb.busn.t1                            1.47587
+xpb.x22.11                             1.47257
+xpb.vgnd.t4                        2.11351e-05
+xpb.x22.21                           0.0189498
+xpb.vdpwr.t6                           2.99131
+xpb.din.t1                                   3
+xpb.xrn.p.t3                         0.0693401
+xpb.vdpwr.t5                           2.99131
+xpb.vdpwr.t14                           2.9892
+xpb.xp2.d.t3                          0.776274
+xpb.xbuf_xn.g.t0                       2.90462
+xpb.vdpwr.t13                          2.99143
+xpb.boost.t0                                 3
+xpb.xtn_xp.g.t0                      0.0154722
+xpb.vgnd.t5                          0.0154657
+xpb.busp.t4                            1.52218
+xpb.xp2.d.t0                          0.776028
+xpb.vgnd.t20                         0.0042792
+xpb.vdpwr.t8                           2.99239
+xpb.tx_en.t1                                 0
+xpb.xoe_n_xp.g.t1                      2.99238
+xpb.vdpwr.t7                           2.99239
+xpb.x28.11                            0.691634
+xpb.vgnd.t2                         0.00110923
+xpb.x28.21                           0.0180967
+xpb.vdpwr.t12                          2.99176
+xpb.xout_xn.g.t3                     0.0153397
+xpb.dout.t0                            2.99176
+xpb.vdpwr.t11                          2.99176
+xpb.vdpwr.t1                           2.98353
+xpb.x30.11                             2.98023
+xpb.vgnd.t28                       0.000684064
+xpb.x30.21                             1.52645
+xpb.busp.t0                            1.52315
+xpb.xbuf_xn.g.t2                       2.90358
+xpb.xout_xn.g.t0                     0.0153397
+xpb.vgnd.t10                         0.0153369
+xpb.xp2.d.t2                          0.776274
+xpb.xbuf_xn.g.t1                       2.90358
+xpb.vgnd.t13                         0.0154084
+xpb.busp.t2                            1.52218
+xpb.tx_en.t2                                 0
+xpb.vgnd.t17                        0.00592232
+xpb.vgnd.t8                          0.0156066
+xpb.din.t0                                   3
+xpb.xrn.p.t2                         0.0687026
+xpb.vgnd.t7                          0.0155977
+xpb.x35.11                             1.49449
+xpb.vgnd.t0                         0.00185595
+xpb.x35.21                           0.0210009
+xpb.vdpwr.t2                           2.98345
+xpb.x36.11                             2.98016
+xpb.vgnd.t29                       0.000110281
+xpb.x36.21                             1.48156
+xpb.busn.t0                            1.47826
+xpb.xrp2.p.t0                          2.91687
+xpb.x37.11                             2.91388
+xpb.vgnd.t26                        0.00169891
+xpb.x37.21                             1.59756
+xpb.tx_en.t0                                 0
+xpb.xoe_n_xp.g.t0                      2.99238
+xpb.vgnd.t9                          0.0155518
+xpb.xrn.p.n0                         0.0705697
+xpb.xrn.p.n1                         0.0699903
+xpb.tx_en.n0                                 0
+qb                                     2.99176
+xpb.busp.n0                            1.52218
+bp                                     1.52218
+xpb.busn.n0                            1.47729
+bn                                     1.47729
+xpb.boost.n0                                 3
+xpb.vgnd.n11                        0.00295364
+xpb.vgnd.n2                          0.0154765
+xpb.vgnd.n1                          0.0153483
+xpb.vgnd.n0                          0.0153451
+xpb.vgnd.n3                          0.0155518
+xpb.vgnd.n18                        0.00531248
+xpb.vgnd.n17                        0.00650136
+xpb.vgnd.n19                        0.00284477
+xpb.vgnd.n8                         0.00228333
+xpb.vgnd.n7                         0.00185595
+xpb.vgnd.n10                        0.00127115
+xpb.vgnd.n9                        0.000684064
+xpb.vgnd.n12                       0.000110281
+xpb.vgnd.n16                          0.011953
+xpb.vgnd.n5                          0.0023529
+xpb.vgnd.n4                         0.00294116
+xpb.vgnd.n14                        0.00896605
+xpb.vgnd.n6                         0.00117664
+xpb.vgnd.n13                        0.00456578
+xpb.vgnd.n15                        0.00806202
+xpb.vdpwr.n8                           2.99627
+xpb.vdpwr.n3                           2.99239
+xpb.vdpwr.n1                           2.99176
+xpb.vdpwr.n0                           2.99143
+xpb.vdpwr.n2                           2.99131
+xpb.vdpwr.n7                           2.99477
+xpb.vdpwr.n6                           2.99358
+xpb.vdpwr.n5                           2.98583
+xpb.vdpwr.n4                           2.98507
+lp                                     1.52218
+ln                                     1.47729
+vbb#branch                        -3.23197e-16
+veb#branch                                   0
+vdb#branch                        -1.87749e-18
+vba#branch                        -3.23197e-16
+vea#branch                                   0
+vda#branch                         1.73472e-18
+vh#branch                         -5.97105e-09
+vddb#branch                       -0.000496181
+vdda#branch                       -0.000496181
+
+ Reference value :  1.71140e-05
+ Reference value :  4.07643e-05
+ Reference value :  6.00119e-05
+ Reference value :  7.83651e-05
+ Reference value :  9.99489e-05
+ Reference value :  1.16264e-04
+ Reference value :  1.38199e-04
+ Reference value :  1.60499e-04
+ Reference value :  1.87699e-04
+ Reference value :  2.14849e-04
+ Reference value :  2.37365e-04
+ Reference value :  2.54865e-04
+ Reference value :  2.80949e-04
+ Reference value :  3.08449e-04
+ Reference value :  3.36049e-04
+ Reference value :  3.63161e-04
+ Reference value :  3.91111e-04
+ Reference value :  4.18618e-04
+ Reference value :  4.40010e-04
+ Reference value :  4.58114e-04
+ Reference value :  4.79749e-04
+ Reference value :  4.97215e-04
+ Reference value :  5.14615e-04
+ Reference value :  5.32165e-04
+ Reference value :  5.57999e-04
+ Reference value :  5.85299e-04
+ Reference value :  6.12849e-04
+ Reference value :  6.35899e-04
+ Reference value :  6.63549e-04
+ Reference value :  6.90899e-04
+ Reference value :  7.13915e-04
+ Reference value :  7.37815e-04
+ Reference value :  7.61802e-04
+ Reference value :  7.86396e-04
+ Reference value :  8.10008e-04
+ Reference value :  8.33863e-04
+ Reference value :  8.58335e-04
+ Reference value :  8.82713e-04
+No. of Data Rows : 19452
+ngspice-46 done

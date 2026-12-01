@@ -1,0 +1,61 @@
+{
+  "description": "GF26e 1x2 phase82 with the byte-identical PHY at (0.56, 2) um and unchanged 4 um halo. Downshift BIST/lower-column boundary one row to give counters 26 rows; seven rectangular regions, 82 row levels, 146 segments and 64 vertical seams. Full fresh native physical qualification is required.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        182.56,
+        215.04,
+        346.08,
+        324.8
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        0.56,
+        215.04,
+        182.56,
+        324.8
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        0.56,
+        113.12,
+        346.08,
+        215.04
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        73.92,
+        346.08,
+        113.12
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        145.04,
+        3.36,
+        243.6,
+        73.92
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        243.6,
+        3.36,
+        320.88,
+        73.92
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        320.88,
+        3.36,
+        346.08,
+        73.92
+      ]
+    }
+  }
+}

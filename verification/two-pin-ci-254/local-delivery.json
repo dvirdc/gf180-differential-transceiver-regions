@@ -1,0 +1,122 @@
+{
+  "utc": "2026-12-01T02:02:24.280391+00:00",
+  "status": "LOCAL_CHECKS_COMPLETE_RELEASE_BLOCKED_ON_POSTFILL_RC",
+  "local_checks_passed": true,
+  "full_postfill_electrical_signoff": false,
+  "main_promoted": false,
+  "commit_or_push_performed": false,
+  "fresh_candidate_github_checks_run": false,
+  "main_commit_observed": "ea80171721fee65be51519bd60f6f5bb45b41446",
+  "repository": "dvirdc/gf180-differential-transceiver-regions",
+  "run": "regions_254",
+  "tiles": "1x2",
+  "die_um": [
+    346.64,
+    325.36
+  ],
+  "analog_pins": 2,
+  "digital_regions": 7,
+  "flip_flops": 599,
+  "digital_utilization": 0.906089,
+  "worst_hold_slack_ns": 0.03392086707532497,
+  "worst_setup_slack_ns": 487.46501548372584,
+  "timing_scope": "Nine extracted min/nom/max RC corners before additive Dummy COMP fill; no post-fill RC/SDF claim.",
+  "tests": {
+    "rtl": 100,
+    "actual_mapped": 85,
+    "routed_functional": 85,
+    "routed_nominal_specify": 85,
+    "timing_corners": 9,
+    "official_prechecks": 12,
+    "body_active_polygons": 9149,
+    "body_active_edges": 53512
+  },
+  "final_gds_sha256": "592f8a3d1953992bdbf4e2e4e6728a73a7c93fd01c544cb4251d886d73b3b546",
+  "bundle": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-local-bundle-01",
+  "bundle_provenance": {
+    "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-local-bundle-01/PROVENANCE.json",
+    "sha256": "e3ab496f27f49591489f83d608eec9692928147f93ab98e5d8bcaeb88872058a"
+  },
+  "archive_file_count": 15618,
+  "artifacts": {
+    "gds/tt_um_dvirdc_gf180_diff8.gds": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-local-bundle-01/gds/tt_um_dvirdc_gf180_diff8.gds",
+      "sha256": "592f8a3d1953992bdbf4e2e4e6728a73a7c93fd01c544cb4251d886d73b3b546"
+    },
+    "lef/tt_um_dvirdc_gf180_diff8.lef": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-local-bundle-01/lef/tt_um_dvirdc_gf180_diff8.lef",
+      "sha256": "2980f636ea4bbb654ca9b2c21a40f63d9790b77adb664959a480984864f8e53a"
+    },
+    "gds/tt_um_dvirdc_gf180_diff8.v": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-local-bundle-01/gds/tt_um_dvirdc_gf180_diff8.v",
+      "sha256": "9c48eb91ba3e8a47dc40f0938fae9c01e89794f5564658b2681ecbaa94aa7b5d"
+    },
+    "info.yaml": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-local-bundle-01/info.yaml",
+      "sha256": "beb9eb3b54fb2f9d42fa82223f1db8ed3e123f4dadb16f5ce23c6e4596a9d505"
+    },
+    "src/project.v": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-local-bundle-01/src/project.v",
+      "sha256": "0d143b96779efd8ee733ece4b660ce6fdabb8bc26b2822385aeb60af5bba76d4"
+    }
+  },
+  "pngs": {
+    "clean": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254-screen.png",
+      "sha256": "568947045d8ecc1ac56076edfab83b0ad9d73b73c217650014c34f83b9966e19"
+    },
+    "annotated": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254-annotated-screen.png",
+      "sha256": "aad40a3b50c16392df16b9c6f1267f8e80dd42de9265db3c252a9d53327bcb31"
+    },
+    "clean_full": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254.png",
+      "sha256": "aca82e0ddc8fcdb045e481ad8491bedc6070b71c1e47b210c21824633850e99e"
+    },
+    "annotated_full": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254-annotated.png",
+      "sha256": "0b843605b51c52e04a4b9cc872341e3adbe3113cf4762c9edc1ba9e6f51e0d31"
+    }
+  },
+  "checks": {
+    "rtl": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/halfduplex-v2/attempt-001/summary.json",
+      "sha256": "f591c77387a5df1a2c3212d30d8d2dd0978410a292b2376cd8bf7b313a09e501"
+    },
+    "mapped": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions-evidence/regions_254-mapped/attempt-001/summary.json",
+      "sha256": "5db028fe2e155d80a4bbefacbc18a4b20483f277f55face8d0e312b233daaadc"
+    },
+    "routed": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/summary.json",
+      "sha256": "1008076fd4a1757ad7d43e132490a85e4f4df3a24b619b9e242ed0a1e7536223"
+    },
+    "precheck": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-candidate-01/precheck/summary.json",
+      "sha256": "7bf9c9e241a993d56070294f91e57d1bc3e7be03c1c923de89bb2c6236fb9655"
+    },
+    "lvs": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-candidate-01/verification/summary.json",
+      "sha256": "b31633319189218869a42786c33c8e223eafd26b4ed4d459e5d7ad4c0d2fc301"
+    },
+    "physical_audit": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-candidate-01/physical-audit/summary.json",
+      "sha256": "943f6ad2ba07bccb7fd6f8cf6ca09b9ab4f26ba893771f72c218c3b3c65b9b2b"
+    },
+    "clock": {
+      "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions-evidence/regions_254-clock-01/summary.json",
+      "sha256": "4d1465ffa3c10b0fdea4a80fe27347f04f98234a30b077b84739cff24e2089c3"
+    }
+  },
+  "postfill_coverage_report": {
+    "path": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-postfill-coverage-01/coverage.json",
+    "sha256": "691912adfd3e9ca36af1587757d318e0922d6033d8d223788d3caf4126d3f5b6"
+  },
+  "frozen_prelaunch_inputs_unchanged": 51,
+  "four_pin_root_artifacts_preserved": true,
+  "remaining": [
+    "A supported GF180 extraction/signoff path for this exact final dummy-filled GDS, followed by validation of the resulting electrical views.",
+    "After meeting that release condition: resolve release documentation, normal candidate commit/push, exact-head GitHub checks, then main promotion."
+  ],
+  "submission_performed": false
+}

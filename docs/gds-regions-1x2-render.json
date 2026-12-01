@@ -1,7 +1,7 @@
 {
-  "source": "build/regions_118-comp-closure/candidate/gds/tt_um_dvirdc_gf180_diff8.gds",
-  "source_sha256": "bbf415f3f7f7db7fdf6bee639bf1843229017318ab1a09a1a96f0bf41fc29c2a",
-  "source_bytes": 5307134,
+  "source": "build/regions_254-candidate-01/gds/tt_um_dvirdc_gf180_diff8.gds",
+  "source_sha256": "592f8a3d1953992bdbf4e2e4e6728a73a7c93fd01c544cb4251d886d73b3b546",
+  "source_bytes": 4725360,
   "top_cell": "tt_um_dvirdc_gf180_diff8",
   "frame": "1x2",
   "dimensions_um": [
@@ -19,109 +19,109 @@
     ]
   ],
   "phy_bbox_um": [
-    7.36,
-    4.0,
-    132.36,
+    0.56,
+    2.0,
+    140.56,
     69.0
   ],
   "gdstk_version": "0.9.52",
-  "cell_definitions": 96,
-  "labels_omitted_in_memory": 834,
+  "cell_definitions": 98,
+  "labels_omitted_in_memory": 870,
   "baseline_test": false,
   "source_unchanged": true,
   "scope": "Direct render of source GDS polygon/path geometry. GDS text labels omitted in memory only. Layer colors are the native gdstk palette; separate annotation overlays do not change geometry or raw colors. Rendering is not signoff evidence.",
   "svg": {
-    "path": "build/previews/gf180-regions-1x2-118.svg",
-    "sha256": "8427698c909ba80046e242ce0bb219f6f3013ba58c28c2746e9321a59402206d"
+    "path": "build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254.svg",
+    "sha256": "ac90a5c6d184956db7e03c6d89778800052846d4af3bf3cfa34c54e498815bdc"
   },
   "rsvg_version": "rsvg-convert version 2.63.2\n\nlibraries used:\n  cairo 1.18.4\n  pango 1.58.2\n  harfbuzz 14.5.0\n  fontconfig 2.18.3",
   "annotation": {
-    "regions_path": "physical/regions_floorplan_116.json",
-    "regions_sha256": "f1349b682bc631658d335ffa2ab2cbc3b210c86c7b95322d7d45697ea99af04e",
-    "audit_path": "physical/runs/regions_118/60-odb-auditfunctionalregions/region_audit.json",
-    "audit_sha256": "69606aafdeaa6b89e3e679084d041e56639f971587979dc0680cead8b39698a7",
+    "regions_path": "physical/regions_floorplan_228.json",
+    "regions_sha256": "01e7809e10564122ea0c7124bfd90b40ed699aa04d5bee7d8efce04c6e09dad9",
+    "audit_path": "physical/runs/regions_254/60-odb-auditfunctionalregions/region_audit.json",
+    "audit_sha256": "022a48f3bee682db0cb8f032c12a1f44aea2798670c8436aa7ec973b2ee14e67",
     "regions": {
       "spi": [
-        184.8,
-        211.68,
+        182.56,
+        215.04,
         346.08,
-        321.44
+        324.8
       ],
       "snapshot": [
         0.56,
-        211.68,
-        183.12,
-        321.44
+        215.04,
+        182.56,
+        324.8
       ],
       "counters": [
         0.56,
-        121.52,
+        113.12,
         346.08,
-        211.68
+        215.04
       ],
       "bist": [
-        217.28,
-        3.92,
+        0.56,
+        73.92,
         346.08,
-        121.52
+        113.12
       ],
       "tx": [
-        0.56,
-        74.48,
-        137.2,
-        121.52
+        145.04,
+        3.36,
+        243.6,
+        73.92
       ],
       "rx": [
-        138.88,
-        3.92,
-        215.6,
-        78.4
+        243.6,
+        3.36,
+        320.88,
+        73.92
       ],
       "infrastructure": [
-        138.88,
-        82.32,
-        215.6,
-        121.52
+        320.88,
+        3.36,
+        346.08,
+        73.92
       ],
       "phy": [
-        7.36,
-        4.0,
-        132.36,
+        0.56,
+        2.0,
+        140.56,
         69.0
       ]
     },
-    "svg_path": "build/previews/gf180-regions-1x2-118-annotated.svg",
-    "svg_sha256": "394bca522bf3e3e7bc82d637d793ae063fda01b996308cdb50a6242f788650c9",
+    "svg_path": "build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254-annotated.svg",
+    "svg_sha256": "274611cbd0bafe15536b421284dadbf06a5bd58ddb7c50a3068ad0c81ac7a3dc",
     "scope": "Dashed region outlines and labels overlay the direct GDS view; no physical geometry is added or changed. See raw PNG for an unobstructed rendering."
   },
   "pngs": {
     "raw": {
-      "path": "build/previews/gf180-regions-1x2-118.png",
-      "sha256": "c5066c60ec0066c2c18cfc41ffa56c3cfe6acf99ba0dee7b7ee9986a22fa5195",
+      "path": "build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254.png",
+      "sha256": "aca82e0ddc8fcdb045e481ad8491bedc6070b71c1e47b210c21824633850e99e",
       "pixels": [
         2800,
         2632
       ]
     },
     "screen": {
-      "path": "build/previews/gf180-regions-1x2-118-screen.png",
-      "sha256": "f8533bc18ee8b67b07699683fb1a5f95ace7f3f387d8c3a1fc3dbc1de7564f77",
+      "path": "build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254-screen.png",
+      "sha256": "568947045d8ecc1ac56076edfab83b0ad9d73b73c217650014c34f83b9966e19",
       "pixels": [
         1600,
         1504
       ]
     },
     "annotated": {
-      "path": "build/previews/gf180-regions-1x2-118-annotated.png",
-      "sha256": "4dd685178a7096c8ab65ec453347940297e614aa854425e7464da9299756ce28",
+      "path": "build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254-annotated.png",
+      "sha256": "0b843605b51c52e04a4b9cc872341e3adbe3113cf4762c9edc1ba9e6f51e0d31",
       "pixels": [
         2800,
         2866
       ]
     },
     "annotated_screen": {
-      "path": "build/previews/gf180-regions-1x2-118-annotated-screen.png",
-      "sha256": "ab3e15aab445145a1c1eaa1f9d308a3699367140f0e6c35c6378e5d6792b5298",
+      "path": "build/previews/regions_254-final-filled/gf180-1x2-two-pin-filled-254-annotated-screen.png",
+      "sha256": "aad40a3b50c16392df16b9c6f1267f8e80dd42de9265db3c252a9d53327bcb31",
       "pixels": [
         1600,
         1638

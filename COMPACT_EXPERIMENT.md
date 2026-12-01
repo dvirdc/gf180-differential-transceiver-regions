@@ -1,3 +1,5 @@
+> CI candidate notice: this branch selects the two-pin Run254 layout. Older release/rebuild descriptions below are historical; use README.md, docs/info.md and docs/VERIFICATION.md for current candidate identity and limitations.
+
 # Preserved GF180 1×2 compaction baseline
 
 The verified `compact_23b` implementation is preserved at commit `76001b199c746e8c4f0f24ee2d5f42cadb3d7ae6` in the original compact checkout and `compact/gf26e-1x2` branch. Its `verification/compact-1x2/` archive records local routing, all nine extracted timing corners, native clock-gate coverage, full final-GDS transistor/resistor LVS, 44 RTL / 44 actual mapped / 44 routed functional / 44 limited nominal-delay cases, 60 loaded analog cases and all 12 official prechecks.

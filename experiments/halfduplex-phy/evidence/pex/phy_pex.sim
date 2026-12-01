@@ -1,0 +1,266 @@
+| units: 0.5 tech: gf180mcuD format: MIT
+x xout_xn.G dout VGND VGND s=104800,1862 d=104800,1862 l=56 w=800 x=5172 y=2600 nfet_03v3
+x a_21980_1700# xrn2.P xrn2.N VGND s=24400,644 d=24400,644 l=6400 w=200 x=21980 y=1700 ppolyf_u_1k
+x a_17980_4800# xrp2.N xrc2.P VGND s=24400,644 d=24400,644 l=200 w=200 x=17980 y=4800 ppolyf_u_1k
+x xrn.P xrp.P VDPWR VDPWR s=262000,4262 d=262000,4262 l=56 w=2000 x=1812 y=5000 pfet_03v3
+x xp2.G xp2.D VDPWR VDPWR s=211200,4976 d=211200,4976 l=200 w=2400 x=16380 y=3700 pfet_03v3
+x boost xrn.P xrn2.P VGND s=314400,5062 d=314400,5062 l=56 w=2400 x=8452 y=3700 nfet_03v3
+x tx_en xrn2.N busn VGND s=314400,5062 d=314400,5062 l=56 w=2400 x=11652 y=3700 nfet_03v3
+x xtn_xp.G xrn.P xrn2.P VDPWR s=628800,9862 d=628800,9862 l=56 w=4800 x=9252 y=2500 pfet_03v3
+x xoe_n_xp.G xrn2.N busn VDPWR s=628800,9862 d=628800,9862 l=56 w=4800 x=12452 y=2500 pfet_03v3
+x boost xtn_xp.G VDPWR VDPWR s=262000,4262 d=262000,4262 l=56 w=2000 x=2652 y=5000 pfet_03v3
+x xp2.G xp2.G VDPWR VDPWR s=211200,4976 d=211200,4976 l=200 w=2400 x=14780 y=3700 pfet_03v3
+x a_17180_1700# xrn.P xrn2.N VGND s=24400,644 d=24400,644 l=6400 w=200 x=17180 y=1700 ppolyf_u_1k
+x xrn.P xrp.P VGND VGND s=104800,1862 d=104800,1862 l=56 w=800 x=1812 y=2600 nfet_03v3
+x boost xrp.P xrp2.P VGND s=314400,5062 d=314400,5062 l=56 w=2400 x=6852 y=3700 nfet_03v3
+x a_18780_4800# xrn2.N xrc2.P VGND s=24400,644 d=24400,644 l=200 w=200 x=18780 y=4800 ppolyf_u_1k
+x a_24380_1600# busp VGND VGND s=24400,644 d=24400,644 l=6600 w=200 x=24380 y=1600 ppolyf_u_1k
+x xtn_xp.G xrp.P xrp2.P VDPWR s=628800,9862 d=628800,9862 l=56 w=4800 x=7652 y=2500 pfet_03v3
+x xbuf_xn.G xout_xn.G VDPWR VDPWR s=262000,4262 d=262000,4262 l=56 w=2000 x=4332 y=5000 pfet_03v3
+x xoe_n_xp.G xrp2.N busp VDPWR s=628800,9862 d=628800,9862 l=56 w=4800 x=10852 y=2500 pfet_03v3
+x busn xp2.G xrt.P VGND s=422400,9776 d=422400,9776 l=200 w=4800 x=13180 y=2500 nfet_03v3
+x a_15580_1700# xrp.P xrp2.N VGND s=24400,644 d=24400,644 l=6400 w=200 x=15580 y=1700 ppolyf_u_1k
+x a_19580_2900# VDPWR xrc2.P VGND s=24400,644 d=24400,644 l=4000 w=200 x=19580 y=2900 ppolyf_u_1k
+x a_25980_1700# busn VGND VGND s=24400,644 d=24400,644 l=6400 w=200 x=25980 y=1700 ppolyf_u_1k
+x din xrn.P VDPWR VDPWR s=262000,4262 d=262000,4262 l=56 w=2000 x=972 y=5000 pfet_03v3
+x xp2.D xbuf_xn.G VDPWR VDPWR s=262000,4262 d=262000,4262 l=56 w=2000 x=3492 y=5000 pfet_03v3
+x boost xtn_xp.G VGND VGND s=104800,1862 d=104800,1862 l=56 w=800 x=2652 y=2600 nfet_03v3
+x busp xp2.D xrt.P VGND s=422400,9776 d=422400,9776 l=200 w=4800 x=13980 y=2500 nfet_03v3
+x tx_en xoe_n_xp.G VDPWR VDPWR s=262000,4262 d=262000,4262 l=56 w=2000 x=6012 y=5000 pfet_03v3
+x a_22780_2900# xrt.P VGND VGND s=24400,644 d=24400,644 l=4000 w=200 x=22780 y=2900 ppolyf_u_1k
+x xout_xn.G dout VDPWR VDPWR s=262000,4262 d=262000,4262 l=56 w=2000 x=5172 y=5000 pfet_03v3
+x a_23580_1700# VDPWR busp VGND s=24400,644 d=24400,644 l=6400 w=200 x=23580 y=1700 ppolyf_u_1k
+x xbuf_xn.G xout_xn.G VGND VGND s=104800,1862 d=104800,1862 l=56 w=800 x=4332 y=2600 nfet_03v3
+x xp2.D xbuf_xn.G VGND VGND s=104800,1862 d=104800,1862 l=56 w=800 x=3492 y=2600 nfet_03v3
+x tx_en xrp2.N busp VGND s=314400,5062 d=314400,5062 l=56 w=2400 x=10052 y=3700 nfet_03v3
+x din xrn.P VGND VGND s=104800,1862 d=104800,1862 l=56 w=800 x=972 y=2600 nfet_03v3
+x a_20380_2900# xrc2.P VGND VGND s=24400,644 d=24400,644 l=4000 w=200 x=20380 y=2900 ppolyf_u_1k
+x a_25180_1600# VDPWR busn VGND s=24400,644 d=24400,644 l=6600 w=200 x=25180 y=1600 ppolyf_u_1k
+x a_21180_1700# xrp2.P xrp2.N VGND s=24400,644 d=24400,644 l=6400 w=200 x=21180 y=1700 ppolyf_u_1k
+x tx_en xoe_n_xp.G VGND VGND s=104800,1862 d=104800,1862 l=56 w=800 x=6012 y=2600 nfet_03v3
+C xrn.P xrn2.P 4.4
+C xrn.P VDPWR 10.5
+C xrn.P din 25.3
+C xrn.P dout 23.9
+C xrp.P xrp2.P 4.1
+C xrp.P xp2.G 24.2
+C xrp.P VDPWR 7.0
+C xrp.P dout 23.8
+C xtn_xp.G VDPWR 5.5
+C xtn_xp.G boost 25.1
+C xtn_xp.G busn 23.8
+C xp2.D xbuf_xn.G 25.2
+C xp2.D xp2.G 24.3
+C xp2.D VDPWR 7.4
+C xbuf_xn.G xout_xn.G 25.2
+C xbuf_xn.G VDPWR 7.6
+C xout_xn.G xrt.P 23.8
+C xout_xn.G VDPWR 7.4
+C xoe_n_xp.G xrn2.N 24.1
+C xoe_n_xp.G VDPWR 7.1
+C xoe_n_xp.G tx_en 25.2
+C xrp2.P xrn2.P 24.0
+C xrp2.P VDPWR 4.3
+C xrp2.P boost 24.1
+C xrn2.P VDPWR 4.6
+C xrp2.N xrn2.N 24.0
+C xrp2.N VDPWR 28.1
+C xrp2.N busp 3.3
+C xrn2.N VDPWR 4.5
+C xrn2.N busn 3.4
+C xp2.G VDPWR 7.8
+C xrt.P tx_en 24.0
+C xrc2.P din 24.0
+C xrc2.P busp 23.9
+C VDPWR din 4.0
+C VDPWR boost 4.4
+C VDPWR dout 3.6
+C VDPWR tx_en 6.7
+C VDPWR busp 4.6
+C VDPWR busn 5.0
+C busp busn 24.2
+C busn0 12.2
+R busn 670
+= busn xoe_n_xn.S
+= busn xoe_n_xp.S
+= busn xn1.G
+= busn xid_nu.N
+= busn xid_nd.P
+C busp0 12.4
+R busp 670
+= busp xoe_p_xn.S
+= busp xoe_p_xp.S
+= busp xn2.G
+= busp xid_pu.N
+= busp xid_pd.P
+C tx_en0 11.6
+R tx_en 1294
+= tx_en xie_xp.G
+= tx_en xie_xn.G
+= tx_en xoe_p_xn.G
+= tx_en xoe_n_xn.G
+C dout0 5.9
+R dout 200
+= dout xout_xp.D
+= dout xout_xn.D
+C boost0 9.0
+R boost 1285
+= boost xib_xp.G
+= boost xib_xn.G
+= boost xtp_xn.G
+= boost xtn_xn.G
+C din0 6.3
+R din 529
+= din xi0_xp.G
+= din xi0_xn.G
+C VDPWR0 165.0
+R VDPWR 100149
+= VDPWR xi0_xp.B
+= VDPWR xi0_xp.S
+= VDPWR xi1_xp.B
+= VDPWR xi1_xp.S
+= VDPWR xib_xp.B
+= VDPWR xib_xp.S
+= VDPWR xis_xp.B
+= VDPWR xis_xp.S
+= VDPWR xbuf_xp.B
+= VDPWR xbuf_xp.S
+= VDPWR xout_xp.B
+= VDPWR xout_xp.S
+= VDPWR xie_xp.B
+= VDPWR xie_xp.S
+= VDPWR xtp_xp.B
+= VDPWR xtn_xp.B
+= VDPWR xoe_p_xp.B
+= VDPWR xoe_n_xp.B
+= VDPWR xp1.B
+= VDPWR xp1.S
+= VDPWR xp2.B
+= VDPWR xp2.S
+= VDPWR xrc1.P
+= VDPWR xid_pu.P
+= VDPWR xid_nu.P
+R VGND 21888
+= VGND xi0_xn.B
+= VGND xi0_xn.S
+= VGND xi1_xn.B
+= VGND xi1_xn.S
+= VGND xib_xn.B
+= VGND xib_xn.S
+= VGND xis_xn.B
+= VGND xis_xn.S
+= VGND xbuf_xn.B
+= VGND xbuf_xn.S
+= VGND xout_xn.B
+= VGND xout_xn.S
+= VGND xie_xn.B
+= VGND xie_xn.S
+= VGND xtp_xn.B
+= VGND xtn_xn.B
+= VGND xoe_p_xn.B
+= VGND xoe_n_xn.B
+= VGND xn1.B
+= VGND xn2.B
+= VGND xrp.B
+= VGND xrn.B
+= VGND xrbp.B
+= VGND xrbn.B
+= VGND xrc1.B
+= VGND xrc2.B
+= VGND xrc2.N
+= VGND xrp2.B
+= VGND xrn2.B
+= VGND xrt.B
+= VGND xrt.N
+= VGND xid_pu.B
+= VGND xid_pd.B
+= VGND xid_pd.N
+= VGND xid_nu.B
+= VGND xid_nd.B
+= VGND xid_nd.N
+R a_25980_1700# 32000
+R a_25180_1600# 33000
+R a_24380_1600# 33000
+R a_23580_1700# 32000
+R a_22780_2900# 20000
+R a_21980_1700# 32000
+R a_21180_1700# 32000
+R a_20380_2900# 20000
+R a_19580_2900# 20000
+R a_18780_4800# 1000
+C xrc2.P0 9.3
+R xrc2.P 171
+= xrc2.P xrbp.N
+= xrc2.P xrbn.N
+= xrc2.P xrc1.N
+R a_17980_4800# 1000
+R a_17180_1700# 32000
+R a_15580_1700# 32000
+C xrt.P0 12.0
+R xrt.P 785
+= xrt.P xn1.S
+= xrt.P xn2.S
+C xp2.G0 10.0
+R xp2.G 818
+= xp2.G xn1.D
+= xp2.G xp1.G
+= xp2.G xp1.D
+C xrn2.N0 8.8
+R xrn2.N 516
+= xrn2.N xoe_n_xn.D
+= xrn2.N xoe_n_xp.D
+= xrn2.N xrn.N
+= xrn2.N xrbn.P
+C xrp2.N0 8.6
+R xrp2.N 516
+= xrp2.N xoe_p_xn.D
+= xrp2.N xoe_p_xp.D
+= xrp2.N xrp.N
+= xrp2.N xrbp.P
+C xrn2.P0 17.8
+R xrn2.P 458
+= xrn2.P xtn_xn.S
+= xrn2.P xtn_xp.S
+C xrp2.P0 9.3
+R xrp2.P 458
+= xrp2.P xtp_xn.S
+= xrp2.P xtp_xp.S
+C xoe_n_xp.G0 8.2
+R xoe_n_xp.G 1571
+= xoe_n_xp.G xie_xp.D
+= xoe_n_xp.G xie_xn.D
+= xoe_n_xp.G xoe_p_xp.G
+C xout_xn.G0 8.2
+R xout_xn.G 683
+= xout_xn.G xbuf_xp.D
+= xout_xn.G xbuf_xn.D
+= xout_xn.G xout_xp.G
+C xbuf_xn.G0 8.2
+R xbuf_xn.G 683
+= xbuf_xn.G xis_xp.D
+= xbuf_xn.G xis_xn.D
+= xbuf_xn.G xbuf_xp.G
+C xp2.D0 9.7
+R xp2.D 1083
+= xp2.D xis_xp.G
+= xp2.D xis_xn.G
+= xp2.D xn2.D
+C xtn_xp.G0 7.2
+R xtn_xp.G 1567
+= xtn_xp.G xib_xp.D
+= xtn_xp.G xib_xn.D
+= xtn_xp.G xtp_xp.G
+C xrp.P0 9.6
+R xrp.P 632
+= xrp.P xi1_xp.D
+= xrp.P xi1_xn.D
+= xrp.P xtp_xn.D
+= xrp.P xtp_xp.D
+C xrn.P0 11.6
+R xrn.P 1132
+= xrn.P xi0_xp.D
+= xrn.P xi0_xn.D
+= xrn.P xi1_xp.G
+= xrn.P xi1_xn.G
+= xrn.P xtn_xn.D
+= xrn.P xtn_xp.D

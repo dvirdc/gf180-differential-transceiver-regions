@@ -1,0 +1,18 @@
+{
+  "pdk_revision": "1689ac3f2dc763876eaf967227c7dfe831b031ae",
+  "technology_sha256": {
+    "libs.tech/magic/gf180mcuD.tech": "3393fd8c487b80926d0a0235694a3523df8a8d88614c773b814a02d8f2070a25",
+    "libs.tech/magic/gf180mcuD-GDS.tech": "e62d657d57fd328e1f7a7de55b9caba90b84e98a8c981a2ade87302725702b2f",
+    "libs.tech/netgen/gf180mcuD_setup.tcl": "eb6217e33acb2c81680351745bc184a2ee37b31a25d37f4dce423f61ba466fe4"
+  },
+  "gds_sha256": "6c2e6dbaecc694a65256f9e184535d5d67e9b15697a72e1ca36b9e23c9a0aa99",
+  "lef_sha256": "e2e67a4c877223d18df0dc702a595c38d3344afc267b27196021b8d104db6686",
+  "reference_spice_sha256": "2f9ba3236639287334e1fde48fd77d0c0bc347a5f36712737644b51ef632a01a",
+  "macro_um": [
+    140,
+    67
+  ],
+  "devices": 39,
+  "magic_drc_errors": 0,
+  "scope": "Connected native GF180 macro; independent GDS reimport/LVS/PEX still required."
+}

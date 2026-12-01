@@ -22,7 +22,7 @@ jobs:
           python-version: '3.11'
       - name: Install Icarus Verilog
         run: sudo apt-get update && sudo apt-get install -y iverilog
-      - name: Run all external-pin RTL tests
+      - name: Run digital and host regressions
         run: python3 scripts/test_rtl.py
       - name: Upload functional results
         if: always()
@@ -30,5 +30,5 @@ jobs:
         with:
           name: rtl_results
           path: |
-            build/rtl/summary.json
-            build/rtl/simulation.log
+            build/rtl/**/*.json
+            build/rtl/**/*.log

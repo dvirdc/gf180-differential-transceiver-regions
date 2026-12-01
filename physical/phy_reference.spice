@@ -1,4 +1,4 @@
-* GF180 3.3V short-wire differential PHY. Ports are internal ua nodes.
+* GF180 3.3V half-duplex differential PHY; complete TX disconnect and on-chip weak idle bias.
 .subckt inv a y VDPWR VGND
 xn y a VGND VGND nfet_03v3 w=4u l=0.28u
 xp y a VDPWR VDPWR pfet_03v3 w=10u l=0.28u
@@ -7,7 +7,8 @@ xp y a VDPWR VDPWR pfet_03v3 w=10u l=0.28u
 xn a en b VGND nfet_03v3 w=12u l=0.28u
 xp a enb b VDPWR pfet_03v3 w=24u l=0.28u
 .ends
-.subckt gf180_diff_phy din boost rxp rxn txp txn dout VDPWR VGND
+.subckt gf180_diff_phy din boost tx_en busp busn dout VDPWR VGND
+xie tx_en tx_enb VDPWR VGND inv
 xi0 din dinb VDPWR VGND inv
 xi1 dinb dp VDPWR VGND inv
 xib boost boostb VDPWR VGND inv
@@ -23,9 +24,17 @@ xtp dp ap boost boostb VDPWR VGND tg
 xtn dinb an boost boostb VDPWR VGND tg
 xrp2 ap txp VGND ppolyf_u_1k r_length=32u r_width=1u
 xrn2 an txn VGND ppolyf_u_1k r_length=32u r_width=1u
+* Complete output disconnect includes all drive and 1k shunt paths.
+xoe_p txp busp tx_en tx_enb VDPWR VGND tg
+xoe_n txn busn tx_en tx_enb VDPWR VGND tg
+* Weak mirrored rail dividers hold common mode and positive UART idle.
+xid_pu VDPWR busp VGND ppolyf_u_1k r_length=32u r_width=1u
+xid_pd busp VGND VGND ppolyf_u_1k r_length=33u r_width=1u
+xid_nu VDPWR busn VGND ppolyf_u_1k r_length=33u r_width=1u
+xid_nd busn VGND VGND ppolyf_u_1k r_length=32u r_width=1u
 * NMOS differential preamp with PMOS current mirror and resistive tail.
-xn1 n1 rxn tail VGND nfet_03v3 w=24u l=1u
-xn2 pre rxp tail VGND nfet_03v3 w=24u l=1u
+xn1 n1 busn tail VGND nfet_03v3 w=24u l=1u
+xn2 pre busp tail VGND nfet_03v3 w=24u l=1u
 xp1 n1 n1 VDPWR VDPWR pfet_03v3 w=12u l=1u
 xp2 pre n1 VDPWR VDPWR pfet_03v3 w=12u l=1u
 xrt tail VGND VGND ppolyf_u_1k r_length=20u r_width=1u

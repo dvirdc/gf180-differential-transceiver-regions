@@ -1,3 +1,5 @@
+> CI candidate notice: this branch selects the two-pin Run254 layout. Older release/rebuild descriptions below are historical; use README.md, docs/info.md and docs/VERIFICATION.md for current candidate identity and limitations.
+
 # GF26e target and provenance
 
 Verified against official sources on 2026-11-25. The pinned target data below were verified on that date; current local implementation evidence is listed in [VERIFICATION.md](VERIFICATION.md). It is not a shuttle submission approval.

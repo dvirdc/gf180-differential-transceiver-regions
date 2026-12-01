@@ -2,6 +2,7 @@
 """Launch an isolated region-placement run with immutable prelaunch receipts."""
 from pathlib import Path
 import argparse, datetime, hashlib, json, re, shutil, subprocess
+from design_contract import load_contract, validate_config_rtl, contract_inputs
 
 ROOT = Path(__file__).resolve().parents[1]
 p = argparse.ArgumentParser(description=__doc__)
@@ -37,6 +38,14 @@ def config_inputs(value):
 
 frame = config_input(configuration['FP_DEF_TEMPLATE'])
 regions = config_input(configuration['REGIONS_FILE'])
+contract_path = config_input(configuration['DESIGN_CONTRACT']) if configuration.get('DESIGN_CONTRACT') else None
+contract = load_contract(contract_path) if contract_path else None
+if int(a.tag.split('_')[1]) >= 200 and contract is None:
+ raise RuntimeError('New design trials require an explicit reviewed DESIGN_CONTRACT')
+if configuration.get('SYNTH_BALANCED_CLOCK_DISCOVERY'):
+ raise RuntimeError('Discovery-only synthesis cannot be launched as a physical region trial')
+if contract:
+ validate_config_rtl(contract, [config_input(v) for v in configuration['VERILOG_FILES']])
 assert a.from_step or not run.exists(), 'Fresh run tag required'
 out = ROOT/'build/regions-evidence'; out.mkdir(parents=True, exist_ok=True)
 label = a.tag + ('-'+a.phase if a.phase else '')
@@ -47,9 +56,11 @@ result_path=out/(label+'-result.json')
 assert not any(path.exists() for path in [receipt, snapshot, log, result_path]), 'Refusing to overwrite trial evidence'
 files = {ROOT/n for n in [
  'tools/run_librelane.py','tools/gf180_balanced_clockgate_flow.py','tools/synthesize_balanced_clockgate.py',
- 'tools/gf180_regions_flow.py','tools/classify_regions.py','tools/place_regions.py','tools/audit_regions.py','tools/run_regions_trial.py']}
+ 'tools/gf180_regions_flow.py','tools/classify_regions.py','tools/place_regions.py','tools/audit_regions.py','tools/run_regions_trial.py','tools/design_contract.py']}
 files.add(config)
 files.update(config_inputs(configuration))
+if contract:
+ files.update(contract_inputs(contract))
 sha = lambda f: hashlib.sha256(f.read_bytes()).hexdigest()
 if a.initial_state:
  statepath = a.initial_state.resolve()
@@ -80,6 +91,7 @@ record={'run':a.tag,'recorded_before_flow':True,
  'selected_config':str(config.relative_to(ROOT)),
  'selected_frame':str(frame.relative_to(ROOT)),
  'selected_regions':str(regions.relative_to(ROOT)),
+ 'design_contract':contract['_binding'] if contract else None,
  'inputs_sha256':{str(f.relative_to(ROOT)):sha(f) for f in sorted(files)}}
 receipt.write_text(json.dumps(record,indent=2)+'\n')
 snapshot.mkdir()

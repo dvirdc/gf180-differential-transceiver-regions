@@ -1,0 +1,1567 @@
+{
+  "status": "DIAGNOSTIC_CONDITIONAL_CAPACITANCE_ENVELOPE_NOT_SIGNOFF",
+  "source_gds_sha256": "592f8a3d1953992bdbf4e2e4e6728a73a7c93fd01c544cb4251d886d73b3b546",
+  "deck_sha256": "3393fd8c487b80926d0a0235694a3523df8a8d88614c773b814a02d8f2070a25",
+  "fill_count": 36,
+  "fill_area_um2": 900,
+  "halo_um": 8,
+  "verified_poly_spacing_um": 1.495,
+  "coefficients_maximum_across_all_five_styles": {
+    "1": {
+      "area_aF_per_um2": 60.319,
+      "metal_edge_aF_per_um": 49.813,
+      "poly_edge_aF_per_um": 19.203
+    },
+    "2": {
+      "area_aF_per_um2": 21.231,
+      "metal_edge_aF_per_um": 37.753,
+      "poly_edge_aF_per_um": 9.032
+    },
+    "3": {
+      "area_aF_per_um2": 12.883,
+      "metal_edge_aF_per_um": 33.123,
+      "poly_edge_aF_per_um": 6.048
+    },
+    "4": {
+      "area_aF_per_um2": 9.247,
+      "metal_edge_aF_per_um": 30.173,
+      "poly_edge_aF_per_um": 8.557
+    },
+    "5": {
+      "area_aF_per_um2": 6.82,
+      "metal_edge_aF_per_um": 33.05,
+      "poly_edge_aF_per_um": 3.402
+    }
+  },
+  "lateral_coefficient_aF_per_um": 8.268121041520056,
+  "total_envelope_fF": 1782.9457356701946,
+  "stress_cap_pF_per_node": 3.57,
+  "formula": "For each fill square and metal layer: actual overlap area*Amax + perimeter(metal clipped to 8um fill halo)*Emax + whole fill perimeter*reverseEmax; add lateral Poly2 perimeter*max(sidewall_coeff/(1.495+offset)). Sum all squares, omit shielding/distance attenuation, double for full-swing opposite transition and round up to0.01pF.",
+  "assumptions": [
+    "Dummy diffusion is replaced by a perfect conductive poly plate at same XY; poly lies above diffusion and closer to metals.",
+    "This is an envelope of the supplied local piecewise capacitance model, assuming its8um halo and coefficients describe relevant fields. It is NOT a rigorous bound on manufactured Dummy COMP.",
+    "Metal perimeter counts include artificial clip edges and overlapping halos; no cancellation/shielding credit.",
+    "The entire aggregate capacitance is assigned separately to every PHY PEX non-supply node in the stress simulation; this intentionally overcounts loading.",
+    "2C bounds same-rail passive full-swing coupling in this simplified model; it does not bound arbitrary overshoot or noise."
+  ],
+  "limitations": [
+    "No calibrated dummy-diffusion dielectric/doping/substrate boundary model.",
+    "No guarantee for fields beyond8um, process stress/layout-dependent device effects, substrate coupling, aggressor noise or leakage.",
+    "Uniform load additions do not give a conservative hold/skew bound for the digital design; this is analog load sensitivity only.",
+    "Passing a surrogate stress cannot qualify final-filled-GDS timing or replace all9 digital STA corners."
+  ],
+  "per_square": [
+    {
+      "fill_index": 0,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 60.54,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 3399.73902
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 5.36,
+          "halo_metal_perimeter_um": 495.92,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 19016.905919999997
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 12.5,
+          "halo_metal_perimeter_um": 560.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 18850.751299999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 171.14000000000001
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 41671.9386608304
+    },
+    {
+      "fill_index": 1,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 31.44,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1950.18072
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 4.72,
+          "halo_metal_perimeter_um": 383.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 14747.79992
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 604.8000000000001,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 20346.9954
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 43.88,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1495.1312400000002
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 38773.50970083041
+    },
+    {
+      "fill_index": 2,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 6.0,
+          "halo_metal_perimeter_um": 421.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 16224.6908
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 690.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 23188.9488
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 4.7,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2869.8248999999996
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 42900.9269208304
+    },
+    {
+      "fill_index": 3,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 40.34,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2393.5164200000004
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 263.04,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 10153.65112
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 690.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 23188.9488
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2826.3639999999996
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 38795.882760830405
+    },
+    {
+      "fill_index": 4,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 6.0,
+          "halo_metal_perimeter_um": 444.40000000000003,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 17085.4592
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 734.4,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 24639.736199999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 3.8000000000000003,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2861.5026
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 45204.1604208304
+    },
+    {
+      "fill_index": 5,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 23.98,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1578.57574
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 221.44,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8583.12632
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 734.4,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 24639.736199999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 5.0,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2872.5989999999997
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 37907.4396808304
+    },
+    {
+      "fill_index": 6,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 84.60000000000001,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 4598.239800000001
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 316.46,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 12127.95438
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0304,
+          "halo_metal_perimeter_um": 534.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 18008.9032432
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 8.1256,
+          "halo_metal_perimeter_um": 370.94,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 11438.6500432
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 46407.1498872304
+    },
+    {
+      "fill_index": 7,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 4.0,
+          "halo_metal_perimeter_um": 396.8,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 15245.9544
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 820.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 27494.938799999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 43.52,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1484.26896
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 44842.6245808304
+    },
+    {
+      "fill_index": 8,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 18.28,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1294.64164
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 214.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8302.244
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 820.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 27494.938799999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 44.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1498.752
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 38823.9788608304
+    },
+    {
+      "fill_index": 9,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 391.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 15007.1768
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 906.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 30330.267599999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 171.14000000000001
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 46126.046820830394
+    },
+    {
+      "fill_index": 10,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 5.76,
+          "halo_metal_perimeter_um": 333.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 12882.23016
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 906.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 30330.267599999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 171.14000000000001
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 44001.10018083039
+    },
+    {
+      "fill_index": 11,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 214.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8302.244
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 906.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 30330.267599999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 171.14000000000001
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 39421.1140208304
+    },
+    {
+      "fill_index": 12,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 262.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 10114.387999999999
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 907.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 30363.3906
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 44.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1498.752
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 42593.9930208304
+    },
+    {
+      "fill_index": 13,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 5.12,
+          "halo_metal_perimeter_um": 295.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 11434.028319999998
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 907.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 30363.3906
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 43.88,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1495.1312400000002
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 43910.0125808304
+    },
+    {
+      "fill_index": 14,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 212.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8226.738000000001
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 907.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 30363.3906
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 171.14000000000001
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 39378.731020830404
+    },
+    {
+      "fill_index": 15,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 4.0,
+          "halo_metal_perimeter_um": 286.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 11062.922
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 863.4,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 28912.603199999994
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 5.0,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2872.5989999999997
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 43465.5866208304
+    },
+    {
+      "fill_index": 16,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 4.0,
+          "halo_metal_perimeter_um": 252.4,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 9794.4212
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 863.4,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 28912.603199999994
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 4.7,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2869.8248999999996
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 42194.311720830396
+    },
+    {
+      "fill_index": 17,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 156.8,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 6142.772400000002
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 801.96,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 26877.526079999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 197.06,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 6117.03138
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 39754.7922808304
+    },
+    {
+      "fill_index": 18,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 384.06
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 3.84,
+          "halo_metal_perimeter_um": 288.7,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 11161.45814
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 819.5,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 27458.503499999995
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2826.3639999999996
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 42063.7880608304
+    },
+    {
+      "fill_index": 19,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 20.1,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1385.3013
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 4.0,
+          "halo_metal_perimeter_um": 219.44,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8550.08232
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 862.72,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 28890.07956
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 3.8000000000000003,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2861.5026
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 41920.3682008304
+    },
+    {
+      "fill_index": 20,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 195.94,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 10144.41922
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 449.84000000000003,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 17163.449520000002
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 10.38,
+          "halo_metal_perimeter_um": 669.38,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 22426.559279999998
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 6.9398,
+          "halo_metal_perimeter_um": 476.12,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 14601.2810906
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 64569.111531430404
+    },
+    {
+      "fill_index": 21,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 47.24,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2737.2261200000003
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 7.4,
+          "halo_metal_perimeter_um": 340.88,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 13206.99204
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 733.4,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 24606.613199999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 147.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 4606.571
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 45390.80478083039
+    },
+    {
+      "fill_index": 22,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 49.92,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2870.72496
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 225.48000000000002,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8735.648439999999
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 810.78,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 27169.670939999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 6.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 358.2126
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 39367.659360830396
+    },
+    {
+      "fill_index": 23,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 167.32,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8718.77116
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 4.0,
+          "halo_metal_perimeter_um": 216.22,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8428.51766
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 934.08,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 31253.736839999998
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 44.94,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 1527.11462
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 50161.542700830396
+    },
+    {
+      "fill_index": 24,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 200.32,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 10362.60016
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.3000000000000003,
+          "halo_metal_perimeter_um": 259.76,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 10036.190579999999
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 654.98,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 22009.107539999997
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 171.14000000000001
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 42812.4407008304
+    },
+    {
+      "fill_index": 25,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 154.04,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8057.25452
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.0,
+          "halo_metal_perimeter_um": 179.44,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 6997.500320000001
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 821.32,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 27518.78736
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 12.6,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 551.3198
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 43358.2644208304
+    },
+    {
+      "fill_index": 26,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 312.24,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 15937.67112
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 4.0,
+          "halo_metal_perimeter_um": 212.94,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8304.68782
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 956.62,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 32000.329259999995
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 4.62,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 310.53926
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 56786.6298808304
+    },
+    {
+      "fill_index": 27,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 241.69,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 12423.36397
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.148,
+          "halo_metal_perimeter_um": 224.84,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8714.628707999998
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 642.1800000000001,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 21585.133139999998
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 86.88,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2792.5702399999996
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 45749.0984788304
+    },
+    {
+      "fill_index": 28,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 252.65,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 12969.31445
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 1.52,
+          "halo_metal_perimeter_um": 182.52,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 7103.588680000001
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 867.7,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 29055.032099999997
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 67.26,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2200.57598
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 51561.9136308304
+    },
+    {
+      "fill_index": 29,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 362.1,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 18421.347300000005
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 3.84,
+          "halo_metal_perimeter_um": 288.46,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 11152.39742
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 15.0,
+          "halo_metal_perimeter_um": 982.7,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 32864.1771
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 89.92,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2884.29616
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 65555.6204008304
+    },
+    {
+      "fill_index": 30,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 284.34000000000003,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 14547.888420000001
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 1.412,
+          "halo_metal_perimeter_um": 278.76,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 10734.644451999999
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 10.5,
+          "halo_metal_perimeter_um": 769.0600000000001,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 25729.80588
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 7.2,
+          "halo_metal_perimeter_um": 88.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 2892.9423999999995
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 54138.6835728304
+    },
+    {
+      "fill_index": 31,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 375.44,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 19085.852720000003
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 1.28,
+          "halo_metal_perimeter_um": 213.76,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 8277.89696
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 10.5,
+          "halo_metal_perimeter_um": 976.62,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 32604.815759999994
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 5.0,
+          "halo_metal_perimeter_um": 114.34,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 3667.3558199999998
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 63869.3236808304
+    },
+    {
+      "fill_index": 32,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 447.98,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 22699.287740000003
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 2.56,
+          "halo_metal_perimeter_um": 331.2,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 12738.784959999999
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 10.5,
+          "halo_metal_perimeter_um": 973.58,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 32504.121839999996
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 4.7,
+          "halo_metal_perimeter_um": 351.94,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 10833.68652
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 79009.2834808304
+    },
+    {
+      "fill_index": 33,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 331.29,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 16886.608770000003
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 0.676,
+          "halo_metal_perimeter_um": 243.22,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 9377.276816
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 7.4,
+          "halo_metal_perimeter_um": 812.98,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 27144.63074
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 111.86,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 3546.2917799999996
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 57188.21052683041
+    },
+    {
+      "fill_index": 34,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 0.7911,
+          "halo_metal_perimeter_um": 479.7,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 24327.0744609
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 0.9396,
+          "halo_metal_perimeter_um": 251.54,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 9696.9782676
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 8.8,
+          "halo_metal_perimeter_um": 1004.48,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 33505.721439999994
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 128.86,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 4059.2327800000003
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 71822.40936933039
+    },
+    {
+      "fill_index": 35,
+      "layers": [
+        {
+          "metal": 1,
+          "overlap_um2": 2.3000000000000003,
+          "halo_metal_perimeter_um": 620.0500000000001,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 31409.344350000007
+        },
+        {
+          "metal": 2,
+          "overlap_um2": 1.5344000000000002,
+          "halo_metal_perimeter_um": 685.78,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 26103.469186399998
+        },
+        {
+          "metal": 3,
+          "overlap_um2": 4.8836,
+          "halo_metal_perimeter_um": 976.64,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 32533.122138799994
+        },
+        {
+          "metal": 4,
+          "overlap_um2": 10.5088,
+          "halo_metal_perimeter_um": 692.66,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 21167.945053599997
+        },
+        {
+          "metal": 5,
+          "overlap_um2": 0.0,
+          "halo_metal_perimeter_um": 0.0,
+          "fill_perimeter_um": 20.0,
+          "cap_envelope_aF": 68.04
+        }
+      ],
+      "lateral_poly_aF": 165.3624208304011,
+      "envelope_aF": 111447.28314963038
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+from design_contract import load_contract, validate_mapped_inventory, mapped_clock_inventory
 
 DIGITAL_REGIONS = ("spi", "tx", "rx", "bist", "counters", "snapshot", "infrastructure")
 TIE_ORDER = ("bist", "spi", "snapshot", "counters", "rx", "tx", "infrastructure")
@@ -116,7 +117,156 @@ def liberty_areas(path):
         r"cell\s*\(\s*([^\s)]+)\s*\)\s*\{.*?\barea\s*:\s*([0-9.]+)",
         text, re.S)}
 
-def classify(cells, areas):
+
+COUNTER_VALUE_POLICY = "gf26e-counter-value-support-v1"
+COUNTER_VALUE_DESIGN = "gf26e-diff8-halfduplex-2pin-v1"
+COUNTER_VALUE_CATALOGUE = "physical/design-evidence-2pin/repair-family-proof/catalogue.json"
+
+def counter_value_assignment(cells, assigned, contract, catalogue, catalogue_binding):
+    """Return a new assignment using complete structural sequential support.
+
+    This changes physical ownership only. It never changes cells, pins, nets,
+    hard assignments or the legacy baseline. Unrecognized leaves exclude a
+    candidate; inconsistent graph structure or a traversed cycle is an error.
+    """
+    import copy
+    if not contract or contract.get("design_id") != COUNTER_VALUE_DESIGN:
+        raise ValueError("Counter-value ownership requires the contracted two-pin design")
+    if set(cells) != set(assigned):
+        raise ValueError("Counter-value ownership requires a complete baseline assignment")
+    state_regions = contract.get("state_regions")
+    if not isinstance(state_regions, dict) or not state_regions:
+        raise ValueError("Counter-value ownership requires exact contracted state owners")
+    for bit in range(32):
+        if (state_regions.get(f"core.checked_bytes[{bit}]") != "counters"
+                or state_regions.get(f"core.target_count[{bit}]") != "spi"):
+            raise ValueError("Counter-value policy requires the exact32-bit counter/target owners")
+    masters = catalogue.get("masters")
+    if not isinstance(masters, dict) or not masters:
+        raise ValueError("Counter-value ownership requires a source-bound master catalogue")
+    drivers = {}
+    for name, cell in cells.items():
+        if set(cell["pins"]) != set(cell["dirs"]):
+            raise ValueError(f"Counter-value cell pin/direction mismatch: {name}")
+        for pin, net in cell["pins"].items():
+            direction = cell["dirs"][pin]
+            if direction not in ("input", "output", "inout") or not isinstance(net, str) or not net:
+                raise ValueError(f"Counter-value unsupported connection: {name}.{pin}")
+            if direction == "output":
+                if net in drivers:
+                    raise ValueError(f"Counter-value multiple drivers: {net}")
+                drivers[net] = (name, pin)
+    memo = {}
+    visiting = set()
+
+    # Leaf tuple: kind, net, instance, pin, region, master.
+    def support(net):
+        if net in memo:
+            return memo[net]
+        if net in visiting:
+            raise ValueError(f"Counter-value combinational cycle: {net}")
+        visiting.add(net)
+        source = drivers.get(net)
+        if source is None:
+            value = frozenset((("external_or_unknown", net, "", "", "", ""),))
+        else:
+            name, pin = source
+            cell = cells[name]
+            typ = cell["type"]
+            spec = masters.get(typ)
+            if "__dff" in typ:
+                q = cell["pins"].get("Q")
+                region = state_regions.get(q)
+                if (pin != "Q" or q != net or region is None
+                        or assigned[name].get("method") != "named_state_register"
+                        or assigned[name].get("region") != region
+                        or not spec or not spec["semantics"].get("sequential")):
+                    value = frozenset((("unsupported_state", net, name, pin, "", typ),))
+                else:
+                    value = frozenset((("state", net, name, pin, region, typ),))
+            elif "__icgtp_" in typ:
+                value = frozenset((("clock_gate", net, name, pin, "", typ),))
+            elif typ == contract.get("macro", {}).get("cell"):
+                value = frozenset((("macro", net, name, pin, "", typ),))
+            elif not spec or spec["semantics"].get("sequential"):
+                value = frozenset((("unsupported_master", net, name, pin, "", typ),))
+            else:
+                expected_dirs = {p:v["attributes"].get("direction")
+                                 for p,v in spec["semantics"]["pins"].items()
+                                 if v["attributes"].get("direction") in ("input", "output", "inout")}
+                if expected_dirs != cell["dirs"] or any(d == "inout" for d in expected_dirs.values()):
+                    value = frozenset((("unsupported_pin_signature", net, name, pin, "", typ),))
+                elif spec.get("constant") in (0, 1) and not any(d == "input" for d in expected_dirs.values()):
+                    value = frozenset((("constant", net, name, pin, "", typ),))
+                else:
+                    inputs = [before for p, before in cell["pins"].items() if cell["dirs"][p] == "input"]
+                    if not inputs:
+                        value = frozenset((("unsupported_source", net, name, pin, "", typ),))
+                    else:
+                        value = frozenset().union(*(support(before) for before in inputs))
+        visiting.remove(net)
+        memo[net] = value
+        return value
+
+    result = copy.deepcopy(assigned)
+    for name in sorted(cells):
+        baseline = assigned[name]
+        cell = cells[name]
+        if (baseline.get("region") != "bist"
+                or baseline.get("method") != "nearest_data_or_enable_sink"
+                or "__dff" in cell["type"] or "__icgtp_" in cell["type"]
+                or cell["type"] == contract.get("macro", {}).get("cell")):
+            continue
+        outputs = [net for pin, net in cell["pins"].items() if cell["dirs"][pin] == "output"]
+        if not outputs:
+            continue
+        leaves = frozenset().union(*(support(net) for net in outputs))
+        nonconstant = {leaf for leaf in leaves if leaf[0] != "constant"}
+        if not nonconstant or any(leaf[0] != "state" for leaf in nonconstant):
+            continue
+        regions = {leaf[4] for leaf in nonconstant}
+        families = {leaf[1].split("[", 1)[0] for leaf in nonconstant}
+        if regions == {"counters"}:
+            rule = "nonempty_counter_only"
+        elif families == {"core.checked_bytes", "core.target_count"} and all(
+                re.fullmatch(r"core\.(checked_bytes|target_count)\[(?:[0-9]|[12][0-9]|3[01])\]", leaf[1])
+                and leaf[4] == ("counters" if leaf[1].startswith("core.checked_bytes[") else "spi")
+                for leaf in nonconstant):
+            rule = "checked_bytes_and_target_count_only"
+        else:
+            continue
+        updated = {
+            "region": "counters",
+            "method": "counter_value_sequential_support",
+            "ownership_policy": COUNTER_VALUE_POLICY,
+            "baseline_assignment": copy.deepcopy(baseline),
+            "sequential_support": {
+                "rule": rule,
+                "catalogue_binding": copy.deepcopy(catalogue_binding),
+                "leaves": [dict(zip(("kind", "net", "instance", "pin", "region", "master"), leaf))
+                           for leaf in sorted(leaves)],
+            },
+        }
+        for key in ("type", "area_um2"):
+            if key in baseline:
+                updated[key] = baseline[key]
+        result[name] = updated
+    return result
+
+def load_counter_value_catalogue(contract):
+    from design_contract import ROOT as contract_root
+    path = contract_root / COUNTER_VALUE_CATALOGUE
+    expected = contract.get("other_inputs_sha256", {}).get(COUNTER_VALUE_CATALOGUE)
+    if not expected or digest(path) != expected:
+        raise ValueError("Counter-value master catalogue lacks an exact contract binding")
+    return json.loads(path.read_text()), {"path": COUNTER_VALUE_CATALOGUE, "sha256": expected}
+
+
+def _classify_with_policy(cells, areas, contract=None, ownership_policy=None):
+    if ownership_policy not in (None, COUNTER_VALUE_POLICY):
+        raise ValueError("Unsupported combinational ownership policy")
+    if ownership_policy and (not contract or contract.get("design_id") != COUNTER_VALUE_DESIGN):
+        raise ValueError("Counter-value ownership requires the contracted two-pin design")
     drivers = {}
     sinks = defaultdict(list)
     ff = {}
@@ -138,12 +288,14 @@ def classify(cells, areas):
                 drivers[net] = name
             elif direction == "input":
                 sinks[net].append((name, pin))
-    if len(ff) != 598 or len(icg) != 16 or len(macro) != 1:
+    if contract:
+        validate_mapped_inventory(cells, contract)
+    elif len(ff) != 598 or len(icg) != 16 or len(macro) != 1:
         raise ValueError(f"Unexpected baseline inventory: FF={len(ff)}, ICG={len(icg)}, PHY={len(macro)}")
     hard = {}
     for name, cell in ff.items():
         q = cell["pins"]["Q"]
-        region = seed_region(q)
+        region = contract["state_regions"].get(q) if contract else seed_region(q)
         if region is None:
             raise ValueError(f"Unrecognized state register {name}: {q}")
         hard[name] = {"region": region, "method": "named_state_register", "seed_net": q}
@@ -210,8 +362,16 @@ def classify(cells, areas):
                       "uo_out[4]": "bist", "uo_out[5]": "spi",
                       "uo_out[6]": "tx", "uo_out[7]": "rx",
                       "uio_out[0]": "spi"}
+    if contract:
+        # The reviewed two-pin wrapper exports its actual TX-enable control
+        # on uio_out[1]. Its separate output buffer has no state sink.
+        output_regions["uio_out[1]"] = "tx"
     for net, region in output_regions.items():
         add_endpoint(net, region)
+    if contract:
+        for cell in macro.values():
+            for pin, region in contract["analog_input_regions"].items():
+                add_endpoint(cell["pins"][pin], region)
 
     assigned = dict(hard)
     for name, options in distances.items():
@@ -234,6 +394,9 @@ def classify(cells, areas):
             assigned[name]["area_um2"] = areas[cell["type"]]
         elif cell["type"] != "gf180_diff_phy" and areas:
             raise ValueError(f"No Liberty area for {cell['type']}")
+    if ownership_policy:
+        catalogue, binding = load_counter_value_catalogue(contract)
+        assigned = counter_value_assignment(cells, assigned, contract, catalogue, binding)
     summary = {}
     for region in (*DIGITAL_REGIONS, "analog"):
         names = [n for n, value in assigned.items() if value["region"] == region]
@@ -244,34 +407,56 @@ def classify(cells, areas):
         if areas:
             entry["standard_cell_area_um2"] = round(sum(assigned[n].get("area_um2", 0) for n in names), 6)
         if region == "analog":
-            entry["macro_area_um2"] = 8125
+            entry["macro_area_um2"] = (contract["macro"]["width_um"] * contract["macro"]["height_um"]) if contract else 8125
         summary[region] = entry
     return assigned, summary, dict(endpoint_counts)
+
+def classify(cells, areas, contract=None):
+    """Production entry: the explicit two-pin contract selects its bound policy."""
+    policy = COUNTER_VALUE_POLICY if contract is not None else None
+    return _classify_with_policy(cells, areas, contract, policy)
+
+def classify_baseline_for_review(cells, areas, contract=None):
+    """Isolated comparison only; deliberately unavailable through the CLI."""
+    return _classify_with_policy(cells, areas, contract, None)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--netlist", type=Path, required=True)
     parser.add_argument("--json", dest="json_path", type=Path, required=True)
     parser.add_argument("--liberty", type=Path)
+    parser.add_argument("--design-contract", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     top, cells = parse_netlist(args.netlist, args.json_path)
-    assigned, summary, endpoints = classify(cells, liberty_areas(args.liberty))
+    contract = load_contract(args.design_contract) if args.design_contract else None
+    if contract and contract["top"] != top:
+        raise ValueError("Mapped top differs from reviewed design contract")
+    assigned, summary, endpoints = classify(cells, liberty_areas(args.liberty), contract)
+    clocks = mapped_clock_inventory(cells, contract)
     paths = {"netlist": args.netlist, "mapped_json": args.json_path,
              "classifier": Path(__file__).resolve()}
     if args.liberty:
         paths["liberty"] = args.liberty
+    if args.design_contract:
+        paths["design_contract"] = args.design_contract.resolve()
     result = {
-        "schema_version": 1, "top": top,
+        "schema_version": 2 if contract else 1, "top": top,
+        "design_contract": contract["_binding"] if contract else None,
+        "clock_inventory": clocks,
         "method": "Named FF Q seeds, shortest reverse combinational path to a data/enable endpoint; deterministic shared-cone tie order",
         "method_limits": "Physical ownership of shared flattened logic is a documented partitioning choice, not preserved RTL module hierarchy.",
         "tie_order": list(TIE_ORDER),
         "provenance": {k: {"path": str(p), "sha256": digest(p)} for k, p in paths.items()},
         "summary": summary, "seed_endpoints": endpoints,
         "totals": {"cells": len(cells), "assigned": len(assigned), "unassigned": 0,
-                   "flip_flops": 598, "clock_gates": 16, "analog_macros": 1},
+                   "flip_flops": clocks["flip_flops"], "clock_gates": clocks["clock_gates"],
+                   "analog_macros": summary["analog"]["cell_count"]},
         "cells": dict(sorted(assigned.items())),
     }
+    if contract is not None:
+        result["method"] += "; " + COUNTER_VALUE_POLICY + " overrides after hard assignments"
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     print(json.dumps({"output": str(args.output), "totals": result["totals"], "summary": summary}, sort_keys=True))

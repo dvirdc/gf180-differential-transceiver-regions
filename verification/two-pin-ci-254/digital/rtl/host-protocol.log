@@ -1,0 +1,13 @@
+test_actual_clock_must_be_valid (__main__.DriverTest.test_actual_clock_must_be_valid) ... ok
+test_configuration_writes_mode_and_little_endian_target (__main__.DriverTest.test_configuration_writes_mode_and_little_endian_target) ... ok
+test_default_echo_waits_before_send (__main__.DriverTest.test_default_echo_waits_before_send) ... ok
+test_guard_rounds_up_at_actual_clock (__main__.DriverTest.test_guard_rounds_up_at_actual_clock) ... ok
+test_invalid_divisor_does_not_transmit (__main__.DriverTest.test_invalid_divisor_does_not_transmit) ... ok
+test_large_divisor_uses_current_registers (__main__.DriverTest.test_large_divisor_uses_current_registers) ... ok
+test_no_byte_returns_without_delay_or_send (__main__.DriverTest.test_no_byte_returns_without_delay_or_send) ... ok
+test_send_rejects_active_receiver (__main__.DriverTest.test_send_rejects_active_receiver) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

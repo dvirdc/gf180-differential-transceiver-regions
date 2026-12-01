@@ -1,3 +1,5 @@
+> CI candidate notice: this branch selects the two-pin Run254 layout. Older release/rebuild descriptions below are historical; use README.md, docs/info.md and docs/VERIFICATION.md for current candidate identity and limitations.
+
 # Integrated wrapper dummy COMP fill
 
 The standalone PHY keeps its verified GDS and RC model. Integrated KLayout DRC found two DCF.1a coverage gaps in otherwise empty regions around that macro. They are resolved by a separate wrapper-level dummy COMP stage, not by a rule exclusion or a change to the transistor circuit.

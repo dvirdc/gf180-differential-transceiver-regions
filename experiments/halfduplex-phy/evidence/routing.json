@@ -1,0 +1,1236 @@
+{
+  "nets": [
+    "an",
+    "ap",
+    "boost",
+    "boostb",
+    "busn",
+    "busp",
+    "cm",
+    "din",
+    "dinb",
+    "dout",
+    "dp",
+    "n1",
+    "pre",
+    "q",
+    "qb",
+    "tail",
+    "tx_en",
+    "tx_enb",
+    "txn",
+    "txp",
+    "VDPWR",
+    "VGND"
+  ],
+  "lower_tracks": {
+    "an": 4,
+    "ap": 5,
+    "boost": 6,
+    "boostb": 7,
+    "busn": 8,
+    "busp": 9,
+    "cm": 10,
+    "din": 11,
+    "dinb": 12,
+    "dout": 13,
+    "dp": 14,
+    "n1": 15,
+    "pre": 16,
+    "q": 17,
+    "qb": 18,
+    "tail": 19,
+    "tx_en": 20,
+    "tx_enb": 21,
+    "txn": 22,
+    "txp": 23,
+    "VDPWR": 24,
+    "VGND": 25
+  },
+  "upper_tracks": {
+    "an": 44,
+    "ap": 45,
+    "boost": 46,
+    "boostb": 47,
+    "busn": 48,
+    "busp": 49,
+    "cm": 50,
+    "din": 51,
+    "dinb": 52,
+    "dout": 53,
+    "dp": 54,
+    "n1": 55,
+    "pre": 56,
+    "q": 57,
+    "qb": 58,
+    "tail": 59,
+    "tx_en": 60,
+    "tx_enb": 61,
+    "txn": 62,
+    "txp": 63,
+    "VDPWR": 64,
+    "VGND": 65
+  },
+  "access": [
+    {
+      "instance": "xi0_xn",
+      "pin": "D",
+      "net": "dinb",
+      "x": 4.26,
+      "y": 15.0,
+      "track_y": 12
+    },
+    {
+      "instance": "xi0_xn",
+      "pin": "G",
+      "net": "din",
+      "x": 5.0,
+      "y": 17.6,
+      "track_y": 51
+    },
+    {
+      "instance": "xi0_xn",
+      "pin": "S",
+      "net": "VGND",
+      "x": 5.74,
+      "y": 15.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xi0_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 6.5,
+      "y": 16.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xi0_xp",
+      "pin": "D",
+      "net": "dinb",
+      "x": 4.26,
+      "y": 30.0,
+      "track_y": 12
+    },
+    {
+      "instance": "xi0_xp",
+      "pin": "G",
+      "net": "din",
+      "x": 5.0,
+      "y": 35.6,
+      "track_y": 51
+    },
+    {
+      "instance": "xi0_xp",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 5.74,
+      "y": 30.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xi0_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 6.5,
+      "y": 31.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xi1_xn",
+      "pin": "D",
+      "net": "dp",
+      "x": 8.459999999999999,
+      "y": 15.0,
+      "track_y": 14
+    },
+    {
+      "instance": "xi1_xn",
+      "pin": "G",
+      "net": "dinb",
+      "x": 9.2,
+      "y": 17.6,
+      "track_y": 52
+    },
+    {
+      "instance": "xi1_xn",
+      "pin": "S",
+      "net": "VGND",
+      "x": 9.94,
+      "y": 15.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xi1_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 10.7,
+      "y": 16.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xi1_xp",
+      "pin": "D",
+      "net": "dp",
+      "x": 8.459999999999999,
+      "y": 30.0,
+      "track_y": 14
+    },
+    {
+      "instance": "xi1_xp",
+      "pin": "G",
+      "net": "dinb",
+      "x": 9.2,
+      "y": 35.6,
+      "track_y": 52
+    },
+    {
+      "instance": "xi1_xp",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 9.94,
+      "y": 30.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xi1_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 10.7,
+      "y": 31.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xib_xn",
+      "pin": "D",
+      "net": "boostb",
+      "x": 12.66,
+      "y": 15.0,
+      "track_y": 7
+    },
+    {
+      "instance": "xib_xn",
+      "pin": "G",
+      "net": "boost",
+      "x": 13.4,
+      "y": 17.6,
+      "track_y": 46
+    },
+    {
+      "instance": "xib_xn",
+      "pin": "S",
+      "net": "VGND",
+      "x": 14.14,
+      "y": 15.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xib_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 14.9,
+      "y": 16.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xib_xp",
+      "pin": "D",
+      "net": "boostb",
+      "x": 12.66,
+      "y": 30.0,
+      "track_y": 7
+    },
+    {
+      "instance": "xib_xp",
+      "pin": "G",
+      "net": "boost",
+      "x": 13.4,
+      "y": 35.6,
+      "track_y": 46
+    },
+    {
+      "instance": "xib_xp",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 14.14,
+      "y": 30.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xib_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 14.9,
+      "y": 31.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xis_xn",
+      "pin": "D",
+      "net": "q",
+      "x": 16.860000000000003,
+      "y": 15.0,
+      "track_y": 17
+    },
+    {
+      "instance": "xis_xn",
+      "pin": "G",
+      "net": "pre",
+      "x": 17.6,
+      "y": 17.6,
+      "track_y": 56
+    },
+    {
+      "instance": "xis_xn",
+      "pin": "S",
+      "net": "VGND",
+      "x": 18.34,
+      "y": 15.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xis_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 19.1,
+      "y": 16.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xis_xp",
+      "pin": "D",
+      "net": "q",
+      "x": 16.860000000000003,
+      "y": 30.0,
+      "track_y": 17
+    },
+    {
+      "instance": "xis_xp",
+      "pin": "G",
+      "net": "pre",
+      "x": 17.6,
+      "y": 35.6,
+      "track_y": 56
+    },
+    {
+      "instance": "xis_xp",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 18.34,
+      "y": 30.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xis_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 19.1,
+      "y": 31.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xbuf_xn",
+      "pin": "D",
+      "net": "qb",
+      "x": 21.060000000000002,
+      "y": 15.0,
+      "track_y": 18
+    },
+    {
+      "instance": "xbuf_xn",
+      "pin": "G",
+      "net": "q",
+      "x": 21.8,
+      "y": 17.6,
+      "track_y": 57
+    },
+    {
+      "instance": "xbuf_xn",
+      "pin": "S",
+      "net": "VGND",
+      "x": 22.54,
+      "y": 15.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xbuf_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 23.3,
+      "y": 16.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xbuf_xp",
+      "pin": "D",
+      "net": "qb",
+      "x": 21.060000000000002,
+      "y": 30.0,
+      "track_y": 18
+    },
+    {
+      "instance": "xbuf_xp",
+      "pin": "G",
+      "net": "q",
+      "x": 21.8,
+      "y": 35.6,
+      "track_y": 57
+    },
+    {
+      "instance": "xbuf_xp",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 22.54,
+      "y": 30.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xbuf_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 23.3,
+      "y": 31.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xout_xn",
+      "pin": "D",
+      "net": "dout",
+      "x": 25.26,
+      "y": 15.0,
+      "track_y": 13
+    },
+    {
+      "instance": "xout_xn",
+      "pin": "G",
+      "net": "qb",
+      "x": 26.0,
+      "y": 17.6,
+      "track_y": 58
+    },
+    {
+      "instance": "xout_xn",
+      "pin": "S",
+      "net": "VGND",
+      "x": 26.74,
+      "y": 15.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xout_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 27.5,
+      "y": 16.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xout_xp",
+      "pin": "D",
+      "net": "dout",
+      "x": 25.26,
+      "y": 30.0,
+      "track_y": 13
+    },
+    {
+      "instance": "xout_xp",
+      "pin": "G",
+      "net": "qb",
+      "x": 26.0,
+      "y": 35.6,
+      "track_y": 58
+    },
+    {
+      "instance": "xout_xp",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 26.74,
+      "y": 30.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xout_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 27.5,
+      "y": 31.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xie_xn",
+      "pin": "D",
+      "net": "tx_enb",
+      "x": 29.460000000000004,
+      "y": 15.0,
+      "track_y": 21
+    },
+    {
+      "instance": "xie_xn",
+      "pin": "G",
+      "net": "tx_en",
+      "x": 30.200000000000003,
+      "y": 17.6,
+      "track_y": 60
+    },
+    {
+      "instance": "xie_xn",
+      "pin": "S",
+      "net": "VGND",
+      "x": 30.94,
+      "y": 15.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xie_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 31.700000000000003,
+      "y": 16.0,
+      "track_y": 25
+    },
+    {
+      "instance": "xie_xp",
+      "pin": "D",
+      "net": "tx_enb",
+      "x": 29.460000000000004,
+      "y": 30.0,
+      "track_y": 21
+    },
+    {
+      "instance": "xie_xp",
+      "pin": "G",
+      "net": "tx_en",
+      "x": 30.200000000000003,
+      "y": 35.6,
+      "track_y": 60
+    },
+    {
+      "instance": "xie_xp",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 30.94,
+      "y": 30.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xie_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 31.700000000000003,
+      "y": 31.0,
+      "track_y": 64
+    },
+    {
+      "instance": "xtp_xn",
+      "pin": "D",
+      "net": "dp",
+      "x": 33.86,
+      "y": 24.5,
+      "track_y": 14
+    },
+    {
+      "instance": "xtp_xn",
+      "pin": "G",
+      "net": "boost",
+      "x": 34.4,
+      "y": 31.1,
+      "track_y": 46
+    },
+    {
+      "instance": "xtp_xn",
+      "pin": "S",
+      "net": "ap",
+      "x": 34.94,
+      "y": 24.5,
+      "track_y": 5
+    },
+    {
+      "instance": "xtp_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 35.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xtp_xp",
+      "pin": "D",
+      "net": "dp",
+      "x": 37.86,
+      "y": 24.5,
+      "track_y": 14
+    },
+    {
+      "instance": "xtp_xp",
+      "pin": "G",
+      "net": "boostb",
+      "x": 38.4,
+      "y": 37.1,
+      "track_y": 47
+    },
+    {
+      "instance": "xtp_xp",
+      "pin": "S",
+      "net": "ap",
+      "x": 38.94,
+      "y": 24.5,
+      "track_y": 5
+    },
+    {
+      "instance": "xtp_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 39.78,
+      "y": 25.5,
+      "track_y": 64
+    },
+    {
+      "instance": "xtn_xn",
+      "pin": "D",
+      "net": "dinb",
+      "x": 41.86,
+      "y": 24.5,
+      "track_y": 12
+    },
+    {
+      "instance": "xtn_xn",
+      "pin": "G",
+      "net": "boost",
+      "x": 42.4,
+      "y": 31.1,
+      "track_y": 46
+    },
+    {
+      "instance": "xtn_xn",
+      "pin": "S",
+      "net": "an",
+      "x": 42.94,
+      "y": 24.5,
+      "track_y": 4
+    },
+    {
+      "instance": "xtn_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 43.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xtn_xp",
+      "pin": "D",
+      "net": "dinb",
+      "x": 45.86,
+      "y": 24.5,
+      "track_y": 12
+    },
+    {
+      "instance": "xtn_xp",
+      "pin": "G",
+      "net": "boostb",
+      "x": 46.4,
+      "y": 37.1,
+      "track_y": 47
+    },
+    {
+      "instance": "xtn_xp",
+      "pin": "S",
+      "net": "an",
+      "x": 46.94,
+      "y": 24.5,
+      "track_y": 4
+    },
+    {
+      "instance": "xtn_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 47.78,
+      "y": 25.5,
+      "track_y": 64
+    },
+    {
+      "instance": "xoe_p_xn",
+      "pin": "D",
+      "net": "txp",
+      "x": 49.86,
+      "y": 24.5,
+      "track_y": 23
+    },
+    {
+      "instance": "xoe_p_xn",
+      "pin": "G",
+      "net": "tx_en",
+      "x": 50.4,
+      "y": 31.1,
+      "track_y": 60
+    },
+    {
+      "instance": "xoe_p_xn",
+      "pin": "S",
+      "net": "busp",
+      "x": 50.94,
+      "y": 24.5,
+      "track_y": 9
+    },
+    {
+      "instance": "xoe_p_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 51.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xoe_p_xp",
+      "pin": "D",
+      "net": "txp",
+      "x": 53.86,
+      "y": 24.5,
+      "track_y": 23
+    },
+    {
+      "instance": "xoe_p_xp",
+      "pin": "G",
+      "net": "tx_enb",
+      "x": 54.4,
+      "y": 37.1,
+      "track_y": 61
+    },
+    {
+      "instance": "xoe_p_xp",
+      "pin": "S",
+      "net": "busp",
+      "x": 54.94,
+      "y": 24.5,
+      "track_y": 9
+    },
+    {
+      "instance": "xoe_p_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 55.78,
+      "y": 25.5,
+      "track_y": 64
+    },
+    {
+      "instance": "xoe_n_xn",
+      "pin": "D",
+      "net": "txn",
+      "x": 57.86,
+      "y": 24.5,
+      "track_y": 22
+    },
+    {
+      "instance": "xoe_n_xn",
+      "pin": "G",
+      "net": "tx_en",
+      "x": 58.4,
+      "y": 31.1,
+      "track_y": 60
+    },
+    {
+      "instance": "xoe_n_xn",
+      "pin": "S",
+      "net": "busn",
+      "x": 58.94,
+      "y": 24.5,
+      "track_y": 8
+    },
+    {
+      "instance": "xoe_n_xn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 59.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xoe_n_xp",
+      "pin": "D",
+      "net": "txn",
+      "x": 61.86,
+      "y": 24.5,
+      "track_y": 22
+    },
+    {
+      "instance": "xoe_n_xp",
+      "pin": "G",
+      "net": "tx_enb",
+      "x": 62.4,
+      "y": 37.1,
+      "track_y": 61
+    },
+    {
+      "instance": "xoe_n_xp",
+      "pin": "S",
+      "net": "busn",
+      "x": 62.94,
+      "y": 24.5,
+      "track_y": 8
+    },
+    {
+      "instance": "xoe_n_xp",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 63.78,
+      "y": 25.5,
+      "track_y": 64
+    },
+    {
+      "instance": "xn1",
+      "pin": "D",
+      "net": "n1",
+      "x": 65.64,
+      "y": 24.5,
+      "track_y": 15
+    },
+    {
+      "instance": "xn1",
+      "pin": "G",
+      "net": "busn",
+      "x": 66.4,
+      "y": 36.66,
+      "track_y": 48
+    },
+    {
+      "instance": "xn1",
+      "pin": "S",
+      "net": "tail",
+      "x": 67.16000000000001,
+      "y": 24.5,
+      "track_y": 19
+    },
+    {
+      "instance": "xn1",
+      "pin": "B",
+      "net": "VGND",
+      "x": 67.85000000000001,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xn2",
+      "pin": "D",
+      "net": "pre",
+      "x": 69.64,
+      "y": 24.5,
+      "track_y": 16
+    },
+    {
+      "instance": "xn2",
+      "pin": "G",
+      "net": "busp",
+      "x": 70.4,
+      "y": 36.66,
+      "track_y": 49
+    },
+    {
+      "instance": "xn2",
+      "pin": "S",
+      "net": "tail",
+      "x": 71.16000000000001,
+      "y": 24.5,
+      "track_y": 19
+    },
+    {
+      "instance": "xn2",
+      "pin": "B",
+      "net": "VGND",
+      "x": 71.85000000000001,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xp1",
+      "pin": "D",
+      "net": "n1",
+      "x": 73.64,
+      "y": 24.5,
+      "track_y": 15
+    },
+    {
+      "instance": "xp1",
+      "pin": "G",
+      "net": "n1",
+      "x": 74.4,
+      "y": 30.66,
+      "track_y": 55
+    },
+    {
+      "instance": "xp1",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 75.16000000000001,
+      "y": 24.5,
+      "track_y": 24
+    },
+    {
+      "instance": "xp1",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 75.85000000000001,
+      "y": 25.5,
+      "track_y": 64
+    },
+    {
+      "instance": "xrp",
+      "pin": "P",
+      "net": "dp",
+      "x": 77.9,
+      "y": 40.93,
+      "track_y": 14
+    },
+    {
+      "instance": "xrp",
+      "pin": "N",
+      "net": "txp",
+      "x": 78.9,
+      "y": 8.07,
+      "track_y": 23
+    },
+    {
+      "instance": "xrp",
+      "pin": "B",
+      "net": "VGND",
+      "x": 79.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xp2",
+      "pin": "D",
+      "net": "pre",
+      "x": 81.64,
+      "y": 24.5,
+      "track_y": 16
+    },
+    {
+      "instance": "xp2",
+      "pin": "G",
+      "net": "n1",
+      "x": 82.4,
+      "y": 30.66,
+      "track_y": 55
+    },
+    {
+      "instance": "xp2",
+      "pin": "S",
+      "net": "VDPWR",
+      "x": 83.16000000000001,
+      "y": 24.5,
+      "track_y": 24
+    },
+    {
+      "instance": "xp2",
+      "pin": "B",
+      "net": "VDPWR",
+      "x": 83.85000000000001,
+      "y": 25.5,
+      "track_y": 64
+    },
+    {
+      "instance": "xrn",
+      "pin": "P",
+      "net": "dinb",
+      "x": 85.9,
+      "y": 40.93,
+      "track_y": 12
+    },
+    {
+      "instance": "xrn",
+      "pin": "N",
+      "net": "txn",
+      "x": 86.9,
+      "y": 8.07,
+      "track_y": 22
+    },
+    {
+      "instance": "xrn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 87.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xrbp",
+      "pin": "P",
+      "net": "txp",
+      "x": 89.9,
+      "y": 25.43,
+      "track_y": 23
+    },
+    {
+      "instance": "xrbp",
+      "pin": "N",
+      "net": "cm",
+      "x": 90.9,
+      "y": 23.57,
+      "track_y": 10
+    },
+    {
+      "instance": "xrbp",
+      "pin": "B",
+      "net": "VGND",
+      "x": 91.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xrbn",
+      "pin": "P",
+      "net": "txn",
+      "x": 93.9,
+      "y": 25.43,
+      "track_y": 22
+    },
+    {
+      "instance": "xrbn",
+      "pin": "N",
+      "net": "cm",
+      "x": 94.9,
+      "y": 23.57,
+      "track_y": 10
+    },
+    {
+      "instance": "xrbn",
+      "pin": "B",
+      "net": "VGND",
+      "x": 95.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xrc1",
+      "pin": "P",
+      "net": "VDPWR",
+      "x": 97.9,
+      "y": 34.93,
+      "track_y": 24
+    },
+    {
+      "instance": "xrc1",
+      "pin": "N",
+      "net": "cm",
+      "x": 98.9,
+      "y": 14.07,
+      "track_y": 10
+    },
+    {
+      "instance": "xrc1",
+      "pin": "B",
+      "net": "VGND",
+      "x": 99.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xrc2",
+      "pin": "P",
+      "net": "cm",
+      "x": 101.9,
+      "y": 34.93,
+      "track_y": 10
+    },
+    {
+      "instance": "xrc2",
+      "pin": "N",
+      "net": "VGND",
+      "x": 102.9,
+      "y": 14.07,
+      "track_y": 25
+    },
+    {
+      "instance": "xrc2",
+      "pin": "B",
+      "net": "VGND",
+      "x": 103.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xrp2",
+      "pin": "P",
+      "net": "ap",
+      "x": 105.9,
+      "y": 40.93,
+      "track_y": 5
+    },
+    {
+      "instance": "xrp2",
+      "pin": "N",
+      "net": "txp",
+      "x": 106.9,
+      "y": 8.07,
+      "track_y": 23
+    },
+    {
+      "instance": "xrp2",
+      "pin": "B",
+      "net": "VGND",
+      "x": 107.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xrn2",
+      "pin": "P",
+      "net": "an",
+      "x": 109.9,
+      "y": 40.93,
+      "track_y": 4
+    },
+    {
+      "instance": "xrn2",
+      "pin": "N",
+      "net": "txn",
+      "x": 110.9,
+      "y": 8.07,
+      "track_y": 22
+    },
+    {
+      "instance": "xrn2",
+      "pin": "B",
+      "net": "VGND",
+      "x": 111.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xrt",
+      "pin": "P",
+      "net": "tail",
+      "x": 113.9,
+      "y": 34.93,
+      "track_y": 19
+    },
+    {
+      "instance": "xrt",
+      "pin": "N",
+      "net": "VGND",
+      "x": 114.9,
+      "y": 14.07,
+      "track_y": 25
+    },
+    {
+      "instance": "xrt",
+      "pin": "B",
+      "net": "VGND",
+      "x": 115.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xid_pu",
+      "pin": "P",
+      "net": "VDPWR",
+      "x": 117.9,
+      "y": 40.93,
+      "track_y": 24
+    },
+    {
+      "instance": "xid_pu",
+      "pin": "N",
+      "net": "busp",
+      "x": 118.9,
+      "y": 8.07,
+      "track_y": 9
+    },
+    {
+      "instance": "xid_pu",
+      "pin": "B",
+      "net": "VGND",
+      "x": 119.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xid_pd",
+      "pin": "P",
+      "net": "busp",
+      "x": 121.9,
+      "y": 41.43,
+      "track_y": 9
+    },
+    {
+      "instance": "xid_pd",
+      "pin": "N",
+      "net": "VGND",
+      "x": 122.9,
+      "y": 7.57,
+      "track_y": 25
+    },
+    {
+      "instance": "xid_pd",
+      "pin": "B",
+      "net": "VGND",
+      "x": 123.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xid_nu",
+      "pin": "P",
+      "net": "VDPWR",
+      "x": 125.9,
+      "y": 41.43,
+      "track_y": 24
+    },
+    {
+      "instance": "xid_nu",
+      "pin": "N",
+      "net": "busn",
+      "x": 126.9,
+      "y": 7.57,
+      "track_y": 8
+    },
+    {
+      "instance": "xid_nu",
+      "pin": "B",
+      "net": "VGND",
+      "x": 127.78,
+      "y": 25.5,
+      "track_y": 65
+    },
+    {
+      "instance": "xid_nd",
+      "pin": "P",
+      "net": "busn",
+      "x": 129.9,
+      "y": 40.93,
+      "track_y": 8
+    },
+    {
+      "instance": "xid_nd",
+      "pin": "N",
+      "net": "VGND",
+      "x": 130.9,
+      "y": 8.07,
+      "track_y": 25
+    },
+    {
+      "instance": "xid_nd",
+      "pin": "B",
+      "net": "VGND",
+      "x": 131.78,
+      "y": 25.5,
+      "track_y": 65
+    }
+  ],
+  "ports": [
+    "din",
+    "boost",
+    "tx_en",
+    "busp",
+    "busn",
+    "dout",
+    "VDPWR",
+    "VGND"
+  ],
+  "bbox_um": [
+    0,
+    0,
+    140,
+    67
+  ]
+}

@@ -1,0 +1,1611 @@
+{
+  "source_gds_sha256": "d45e568f22e0e08ffc3465b5ac601921355e8775bcb4c4af2c9c96a067ad1bee",
+  "source_lef_sha256": "e2e67a4c877223d18df0dc702a595c38d3344afc267b27196021b8d104db6686",
+  "source_frame_sha256": "482a4daa330ae746487a5b43fd40bec12284885fd3039410308f6aa87e03756e",
+  "source_standalone_pex_sha256": "46d69751fefc73f73bed85e63a1c8e0bc0d0a5db5eda4157e9bc880fad86db43",
+  "macro_location_um": [
+    0.56,
+    2.0
+  ],
+  "macro_orientation": "N",
+  "macro_bbox_um": [
+    0.56,
+    2.0,
+    140.56,
+    69.0
+  ],
+  "die_bbox_um": [
+    0.0,
+    0.0,
+    346.64,
+    325.36
+  ],
+  "all_mask_polygons_inside_die": true,
+  "layers": [
+    {
+      "layer": 0,
+      "datatype": 0,
+      "bbox_um": [
+        0.56,
+        2.0,
+        140.56,
+        69.0
+      ],
+      "polygon_count": 40,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 21,
+      "datatype": 0,
+      "bbox_um": [
+        3.805,
+        12.905,
+        84.71,
+        40.095
+      ],
+      "polygon_count": 13,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 22,
+      "datatype": 0,
+      "bbox_um": [
+        3.925,
+        8.33,
+        132.52,
+        44.67
+      ],
+      "polygon_count": 182,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 30,
+      "datatype": 0,
+      "bbox_um": [
+        5.305,
+        9.39,
+        131.46,
+        43.61
+      ],
+      "polygon_count": 83,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 31,
+      "datatype": 0,
+      "bbox_um": [
+        3.895,
+        8.31,
+        132.55,
+        44.69
+      ],
+      "polygon_count": 273,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 32,
+      "datatype": 0,
+      "bbox_um": [
+        3.765,
+        12.865,
+        84.75,
+        40.135
+      ],
+      "polygon_count": 91,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 33,
+      "datatype": 0,
+      "bbox_um": [
+        4.07,
+        9.0,
+        132.45,
+        44.0
+      ],
+      "polygon_count": 4404,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 34,
+      "datatype": 0,
+      "bbox_um": [
+        3.99,
+        8.395,
+        132.54,
+        44.605
+      ],
+      "polygon_count": 429,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 35,
+      "datatype": 0,
+      "bbox_um": [
+        4.69,
+        9.44,
+        132.47,
+        43.56
+      ],
+      "polygon_count": 143,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 36,
+      "datatype": 0,
+      "bbox_um": [
+        4.62,
+        5.8,
+        132.54,
+        67.2
+      ],
+      "polygon_count": 129,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 38,
+      "datatype": 0,
+      "bbox_um": [
+        4.69,
+        5.87,
+        132.47,
+        67.13
+      ],
+      "polygon_count": 129,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 40,
+      "datatype": 0,
+      "bbox_um": [
+        2.43,
+        5.87,
+        23.69,
+        67.13
+      ],
+      "polygon_count": 44,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 42,
+      "datatype": 0,
+      "bbox_um": [
+        2.26,
+        5.7,
+        137.86,
+        67.3
+      ],
+      "polygon_count": 44,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 42,
+      "datatype": 10,
+      "bbox_um": [
+        134.56,
+        47.7,
+        136.56,
+        67.3
+      ],
+      "polygon_count": 8,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 46,
+      "datatype": 0,
+      "bbox_um": [
+        2.26,
+        5.7,
+        23.86,
+        67.3
+      ],
+      "polygon_count": 22,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 49,
+      "datatype": 0,
+      "bbox_um": [
+        78.18,
+        9.9,
+        131.74,
+        43.1
+      ],
+      "polygon_count": 26,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 62,
+      "datatype": 0,
+      "bbox_um": [
+        78.06,
+        8.99,
+        131.86,
+        44.01
+      ],
+      "polygon_count": 13,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 110,
+      "datatype": 5,
+      "bbox_um": [
+        78.18,
+        10.0,
+        131.74,
+        43.0
+      ],
+      "polygon_count": 26,
+      "outside_die_area_um2": 0.0
+    },
+    {
+      "layer": 204,
+      "datatype": 0,
+      "bbox_um": [
+        3.805,
+        8.21,
+        132.64,
+        44.79
+      ],
+      "polygon_count": 26,
+      "outside_die_area_um2": 0.0
+    }
+  ],
+  "pins": {
+    "din": {
+      "direction": "INPUT",
+      "use": "SIGNAL",
+      "placed_rects_um": [
+        [
+          133.56,
+          52.7,
+          137.56,
+          53.3
+        ]
+      ]
+    },
+    "boost": {
+      "direction": "INPUT",
+      "use": "SIGNAL",
+      "placed_rects_um": [
+        [
+          133.56,
+          47.7,
+          137.56,
+          48.3
+        ]
+      ]
+    },
+    "tx_en": {
+      "direction": "INPUT",
+      "use": "SIGNAL",
+      "placed_rects_um": [
+        [
+          133.56,
+          61.7,
+          137.56,
+          62.3
+        ]
+      ]
+    },
+    "busp": {
+      "direction": "INOUT",
+      "use": "SIGNAL",
+      "placed_rects_um": [
+        [
+          133.56,
+          50.7,
+          137.56,
+          51.3
+        ]
+      ]
+    },
+    "busn": {
+      "direction": "INOUT",
+      "use": "SIGNAL",
+      "placed_rects_um": [
+        [
+          133.56,
+          49.7,
+          137.56,
+          50.3
+        ]
+      ]
+    },
+    "dout": {
+      "direction": "OUTPUT",
+      "use": "SIGNAL",
+      "placed_rects_um": [
+        [
+          133.56,
+          54.7,
+          137.56,
+          55.3
+        ]
+      ]
+    },
+    "VDPWR": {
+      "direction": "INOUT",
+      "use": "POWER",
+      "placed_rects_um": [
+        [
+          2.56,
+          65.7,
+          137.56,
+          66.3
+        ]
+      ]
+    },
+    "VGND": {
+      "direction": "INOUT",
+      "use": "GROUND",
+      "placed_rects_um": [
+        [
+          2.56,
+          66.7,
+          137.56,
+          67.3
+        ]
+      ]
+    }
+  },
+  "placement_halo_um": [
+    -3.44,
+    -2.0,
+    144.56,
+    73.0
+  ],
+  "macro_m4_obstruction_um": [
+    1.96,
+    5.4,
+    24.16,
+    67.6
+  ],
+  "actual_mask_bbox_excluding_layer_0_0_um": [
+    2.26,
+    5.7,
+    137.86,
+    67.3
+  ],
+  "all_lef_pins_inside_die_and_covered_by_actual_m3": true,
+  "all_gds_text_anchors_inside_die": true,
+  "official_frame_pins": {
+    "clk": {
+      "layer": "Metal4",
+      "rect_um": [
+        331.09,
+        324.36,
+        331.39,
+        325.36
+      ]
+    },
+    "ena": {
+      "layer": "Metal4",
+      "rect_um": [
+        338.37,
+        324.36,
+        338.67,
+        325.36
+      ]
+    },
+    "rst_n": {
+      "layer": "Metal4",
+      "rect_um": [
+        323.81,
+        324.36,
+        324.11,
+        325.36
+      ]
+    },
+    "ua[0]": {
+      "layer": "Metal4",
+      "rect_um": [
+        325.82,
+        0.0,
+        328.82,
+        1.0
+      ]
+    },
+    "ua[1]": {
+      "layer": "Metal4",
+      "rect_um": [
+        282.14,
+        0.0,
+        285.14,
+        1.0
+      ]
+    },
+    "ua[2]": {
+      "layer": "Metal4",
+      "rect_um": [
+        238.46,
+        0.0,
+        241.46,
+        1.0
+      ]
+    },
+    "ua[3]": {
+      "layer": "Metal4",
+      "rect_um": [
+        194.78,
+        0.0,
+        197.78,
+        1.0
+      ]
+    },
+    "ua[4]": {
+      "layer": "Metal4",
+      "rect_um": [
+        151.1,
+        0.0,
+        154.1,
+        1.0
+      ]
+    },
+    "ua[5]": {
+      "layer": "Metal4",
+      "rect_um": [
+        107.42,
+        0.0,
+        110.42,
+        1.0
+      ]
+    },
+    "ua[6]": {
+      "layer": "Metal4",
+      "rect_um": [
+        63.74,
+        0.0,
+        66.74,
+        1.0
+      ]
+    },
+    "ua[7]": {
+      "layer": "Metal4",
+      "rect_um": [
+        20.06,
+        0.0,
+        23.06,
+        1.0
+      ]
+    },
+    "ui_in[0]": {
+      "layer": "Metal4",
+      "rect_um": [
+        316.53,
+        324.36,
+        316.83,
+        325.36
+      ]
+    },
+    "ui_in[1]": {
+      "layer": "Metal4",
+      "rect_um": [
+        309.25,
+        324.36,
+        309.55,
+        325.36
+      ]
+    },
+    "ui_in[2]": {
+      "layer": "Metal4",
+      "rect_um": [
+        301.97,
+        324.36,
+        302.27,
+        325.36
+      ]
+    },
+    "ui_in[3]": {
+      "layer": "Metal4",
+      "rect_um": [
+        294.69,
+        324.36,
+        294.99,
+        325.36
+      ]
+    },
+    "ui_in[4]": {
+      "layer": "Metal4",
+      "rect_um": [
+        287.41,
+        324.36,
+        287.71,
+        325.36
+      ]
+    },
+    "ui_in[5]": {
+      "layer": "Metal4",
+      "rect_um": [
+        280.13,
+        324.36,
+        280.43,
+        325.36
+      ]
+    },
+    "ui_in[6]": {
+      "layer": "Metal4",
+      "rect_um": [
+        272.85,
+        324.36,
+        273.15,
+        325.36
+      ]
+    },
+    "ui_in[7]": {
+      "layer": "Metal4",
+      "rect_um": [
+        265.57,
+        324.36,
+        265.87,
+        325.36
+      ]
+    },
+    "uio_in[0]": {
+      "layer": "Metal4",
+      "rect_um": [
+        258.29,
+        324.36,
+        258.59,
+        325.36
+      ]
+    },
+    "uio_in[1]": {
+      "layer": "Metal4",
+      "rect_um": [
+        251.01,
+        324.36,
+        251.31,
+        325.36
+      ]
+    },
+    "uio_in[2]": {
+      "layer": "Metal4",
+      "rect_um": [
+        243.73,
+        324.36,
+        244.03,
+        325.36
+      ]
+    },
+    "uio_in[3]": {
+      "layer": "Metal4",
+      "rect_um": [
+        236.45,
+        324.36,
+        236.75,
+        325.36
+      ]
+    },
+    "uio_in[4]": {
+      "layer": "Metal4",
+      "rect_um": [
+        229.17,
+        324.36,
+        229.47,
+        325.36
+      ]
+    },
+    "uio_in[5]": {
+      "layer": "Metal4",
+      "rect_um": [
+        221.89,
+        324.36,
+        222.19,
+        325.36
+      ]
+    },
+    "uio_in[6]": {
+      "layer": "Metal4",
+      "rect_um": [
+        214.61,
+        324.36,
+        214.91,
+        325.36
+      ]
+    },
+    "uio_in[7]": {
+      "layer": "Metal4",
+      "rect_um": [
+        207.33,
+        324.36,
+        207.63,
+        325.36
+      ]
+    },
+    "uio_oe[0]": {
+      "layer": "Metal4",
+      "rect_um": [
+        83.57,
+        324.36,
+        83.87,
+        325.36
+      ]
+    },
+    "uio_oe[1]": {
+      "layer": "Metal4",
+      "rect_um": [
+        76.29,
+        324.36,
+        76.59,
+        325.36
+      ]
+    },
+    "uio_oe[2]": {
+      "layer": "Metal4",
+      "rect_um": [
+        69.01,
+        324.36,
+        69.31,
+        325.36
+      ]
+    },
+    "uio_oe[3]": {
+      "layer": "Metal4",
+      "rect_um": [
+        61.73,
+        324.36,
+        62.03,
+        325.36
+      ]
+    },
+    "uio_oe[4]": {
+      "layer": "Metal4",
+      "rect_um": [
+        54.45,
+        324.36,
+        54.75,
+        325.36
+      ]
+    },
+    "uio_oe[5]": {
+      "layer": "Metal4",
+      "rect_um": [
+        47.17,
+        324.36,
+        47.47,
+        325.36
+      ]
+    },
+    "uio_oe[6]": {
+      "layer": "Metal4",
+      "rect_um": [
+        39.89,
+        324.36,
+        40.19,
+        325.36
+      ]
+    },
+    "uio_oe[7]": {
+      "layer": "Metal4",
+      "rect_um": [
+        32.61,
+        324.36,
+        32.91,
+        325.36
+      ]
+    },
+    "uio_out[0]": {
+      "layer": "Metal4",
+      "rect_um": [
+        141.81,
+        324.36,
+        142.11,
+        325.36
+      ]
+    },
+    "uio_out[1]": {
+      "layer": "Metal4",
+      "rect_um": [
+        134.53,
+        324.36,
+        134.83,
+        325.36
+      ]
+    },
+    "uio_out[2]": {
+      "layer": "Metal4",
+      "rect_um": [
+        127.25,
+        324.36,
+        127.55,
+        325.36
+      ]
+    },
+    "uio_out[3]": {
+      "layer": "Metal4",
+      "rect_um": [
+        119.97,
+        324.36,
+        120.27,
+        325.36
+      ]
+    },
+    "uio_out[4]": {
+      "layer": "Metal4",
+      "rect_um": [
+        112.69,
+        324.36,
+        112.99,
+        325.36
+      ]
+    },
+    "uio_out[5]": {
+      "layer": "Metal4",
+      "rect_um": [
+        105.41,
+        324.36,
+        105.71,
+        325.36
+      ]
+    },
+    "uio_out[6]": {
+      "layer": "Metal4",
+      "rect_um": [
+        98.13,
+        324.36,
+        98.43,
+        325.36
+      ]
+    },
+    "uio_out[7]": {
+      "layer": "Metal4",
+      "rect_um": [
+        90.85,
+        324.36,
+        91.15,
+        325.36
+      ]
+    },
+    "uo_out[0]": {
+      "layer": "Metal4",
+      "rect_um": [
+        200.05,
+        324.36,
+        200.35,
+        325.36
+      ]
+    },
+    "uo_out[1]": {
+      "layer": "Metal4",
+      "rect_um": [
+        192.77,
+        324.36,
+        193.07,
+        325.36
+      ]
+    },
+    "uo_out[2]": {
+      "layer": "Metal4",
+      "rect_um": [
+        185.49,
+        324.36,
+        185.79,
+        325.36
+      ]
+    },
+    "uo_out[3]": {
+      "layer": "Metal4",
+      "rect_um": [
+        178.21,
+        324.36,
+        178.51,
+        325.36
+      ]
+    },
+    "uo_out[4]": {
+      "layer": "Metal4",
+      "rect_um": [
+        170.93,
+        324.36,
+        171.23,
+        325.36
+      ]
+    },
+    "uo_out[5]": {
+      "layer": "Metal4",
+      "rect_um": [
+        163.65,
+        324.36,
+        163.95,
+        325.36
+      ]
+    },
+    "uo_out[6]": {
+      "layer": "Metal4",
+      "rect_um": [
+        156.37,
+        324.36,
+        156.67,
+        325.36
+      ]
+    },
+    "uo_out[7]": {
+      "layer": "Metal4",
+      "rect_um": [
+        149.09,
+        324.36,
+        149.39,
+        325.36
+      ]
+    }
+  },
+  "all_frame_pins_disjoint_from_actual_phy_m4": true,
+  "frame_collision_check": {
+    "scope": "All 51 fixed pin rectangles from the byte-bound official tile DEF template only; not full shuttle, carrier or package geometry.",
+    "matched_layer": "Metal4 / GDS 46:0",
+    "frame_pin_rectangles": 51,
+    "actual_macro_rectangles": 22,
+    "pairs_checked": 1122,
+    "overlap_or_touch_pairs": 0,
+    "test": "Every actual translated Metal4 rectangle against every same-layer frame pin rectangle; strictly positive exact rectangle separation required."
+  },
+  "frame_pin_phy_m4_clearances": [
+    {
+      "pin": "clk",
+      "minimum_phy_m4_rectangle_distance_um": 400.58721459876875,
+      "distance_squared_um2_exact": "320940233/2000"
+    },
+    {
+      "pin": "ena",
+      "minimum_phy_m4_rectangle_distance_um": 406.1974688498194,
+      "distance_squared_um2_exact": "1649963837/10000"
+    },
+    {
+      "pin": "rst_n",
+      "minimum_phy_m4_rectangle_distance_um": 395.0314495075044,
+      "distance_squared_um2_exact": "1560498461/10000"
+    },
+    {
+      "pin": "ua[0]",
+      "minimum_phy_m4_rectangle_distance_um": 303.0516978998798,
+      "distance_squared_um2_exact": "229600829/2500"
+    },
+    {
+      "pin": "ua[1]",
+      "minimum_phy_m4_rectangle_distance_um": 259.55548231543867,
+      "distance_squared_um2_exact": "168422621/2500"
+    },
+    {
+      "pin": "ua[2]",
+      "minimum_phy_m4_rectangle_distance_um": 216.13340787578397,
+      "distance_squared_um2_exact": "934273/20"
+    },
+    {
+      "pin": "ua[3]",
+      "minimum_phy_m4_rectangle_distance_um": 172.84136194788562,
+      "distance_squared_um2_exact": "74685341/2500"
+    },
+    {
+      "pin": "ua[4]",
+      "minimum_phy_m4_rectangle_distance_um": 129.8095050448926,
+      "distance_squared_um2_exact": "42126269/2500"
+    },
+    {
+      "pin": "ua[5]",
+      "minimum_phy_m4_rectangle_distance_um": 87.42290088986981,
+      "distance_squared_um2_exact": "19106909/2500"
+    },
+    {
+      "pin": "ua[6]",
+      "minimum_phy_m4_rectangle_distance_um": 47.44369715778904,
+      "distance_squared_um2_exact": "5627261/2500"
+    },
+    {
+      "pin": "ua[7]",
+      "minimum_phy_m4_rectangle_distance_um": 15.489673979784081,
+      "distance_squared_um2_exact": "23993/100"
+    },
+    {
+      "pin": "ui_in[0]",
+      "minimum_phy_m4_rectangle_distance_um": 389.53250506215784,
+      "distance_squared_um2_exact": "60694229/400"
+    },
+    {
+      "pin": "ui_in[1]",
+      "minimum_phy_m4_rectangle_distance_um": 384.09282172412435,
+      "distance_squared_um2_exact": "1475272957/10000"
+    },
+    {
+      "pin": "ui_in[2]",
+      "minimum_phy_m4_rectangle_distance_um": 378.71495309797314,
+      "distance_squared_um2_exact": "1434250157/10000"
+    },
+    {
+      "pin": "ui_in[3]",
+      "minimum_phy_m4_rectangle_distance_um": 373.4015700288364,
+      "distance_squared_um2_exact": "55771493/400"
+    },
+    {
+      "pin": "ui_in[4]",
+      "minimum_phy_m4_rectangle_distance_um": 368.15546457984294,
+      "distance_squared_um2_exact": "1355384461/10000"
+    },
+    {
+      "pin": "ui_in[5]",
+      "minimum_phy_m4_rectangle_distance_um": 362.9795538318929,
+      "distance_squared_um2_exact": "263508313/2000"
+    },
+    {
+      "pin": "ui_in[6]",
+      "minimum_phy_m4_rectangle_distance_um": 357.8768834389838,
+      "distance_squared_um2_exact": "1280758637/10000"
+    },
+    {
+      "pin": "ui_in[7]",
+      "minimum_phy_m4_rectangle_distance_um": 352.850630862409,
+      "distance_squared_um2_exact": "1245035677/10000"
+    },
+    {
+      "pin": "uio_in[0]",
+      "minimum_phy_m4_rectangle_distance_um": 347.9041081964972,
+      "distance_squared_um2_exact": "242074537/2000"
+    },
+    {
+      "pin": "uio_in[1]",
+      "minimum_phy_m4_rectangle_distance_um": 343.0407644872545,
+      "distance_squared_um2_exact": "1176769661/10000"
+    },
+    {
+      "pin": "uio_in[2]",
+      "minimum_phy_m4_rectangle_distance_um": 338.26418743343197,
+      "distance_squared_um2_exact": "228845321/2000"
+    },
+    {
+      "pin": "uio_in[3]",
+      "minimum_phy_m4_rectangle_distance_um": 333.5781043473927,
+      "distance_squared_um2_exact": "1112743517/10000"
+    },
+    {
+      "pin": "uio_in[4]",
+      "minimum_phy_m4_rectangle_distance_um": 328.98638224096754,
+      "distance_squared_um2_exact": "1082320397/10000"
+    },
+    {
+      "pin": "uio_in[5]",
+      "minimum_phy_m4_rectangle_distance_um": 324.49302688963905,
+      "distance_squared_um2_exact": "210591449/2000"
+    },
+    {
+      "pin": "uio_in[6]",
+      "minimum_phy_m4_rectangle_distance_um": 320.10218071734533,
+      "distance_squared_um2_exact": "1024654061/10000"
+    },
+    {
+      "pin": "uio_in[7]",
+      "minimum_phy_m4_rectangle_distance_um": 315.8181193345309,
+      "distance_squared_um2_exact": "199482169/2000"
+    },
+    {
+      "pin": "uio_oe[0]",
+      "minimum_phy_m4_rectangle_distance_um": 263.9036333588456,
+      "distance_squared_um2_exact": "696451277/10000"
+    },
+    {
+      "pin": "uio_oe[1]",
+      "minimum_phy_m4_rectangle_distance_um": 262.35233656287494,
+      "distance_squared_um2_exact": "137657497/2000"
+    },
+    {
+      "pin": "uio_oe[2]",
+      "minimum_phy_m4_rectangle_distance_um": 260.9949541657846,
+      "distance_squared_um2_exact": "681183661/10000"
+    },
+    {
+      "pin": "uio_oe[3]",
+      "minimum_phy_m4_rectangle_distance_um": 259.8345252271145,
+      "distance_squared_um2_exact": "135027961/2000"
+    },
+    {
+      "pin": "uio_oe[4]",
+      "minimum_phy_m4_rectangle_distance_um": 258.8736983550086,
+      "distance_squared_um2_exact": "670155917/10000"
+    },
+    {
+      "pin": "uio_oe[5]",
+      "minimum_phy_m4_rectangle_distance_um": 258.11470260331936,
+      "distance_squared_um2_exact": "666231997/10000"
+    },
+    {
+      "pin": "uio_oe[6]",
+      "minimum_phy_m4_rectangle_distance_um": 257.55932229294285,
+      "distance_squared_um2_exact": "132673609/2000"
+    },
+    {
+      "pin": "uio_oe[7]",
+      "minimum_phy_m4_rectangle_distance_um": 257.2088764020402,
+      "distance_squared_um2_exact": "661564061/10000"
+    },
+    {
+      "pin": "uio_out[0]",
+      "minimum_phy_m4_rectangle_distance_um": 282.82865148354404,
+      "distance_squared_um2_exact": "799920461/10000"
+    },
+    {
+      "pin": "uio_out[1]",
+      "minimum_phy_m4_rectangle_distance_um": 279.8708496789189,
+      "distance_squared_um2_exact": "31331077/400"
+    },
+    {
+      "pin": "uio_out[2]",
+      "minimum_phy_m4_rectangle_distance_um": 277.07279855662483,
+      "distance_squared_um2_exact": "767693357/10000"
+    },
+    {
+      "pin": "uio_out[3]",
+      "minimum_phy_m4_rectangle_distance_um": 274.43938438205254,
+      "distance_squared_um2_exact": "753169757/10000"
+    },
+    {
+      "pin": "uio_out[4]",
+      "minimum_phy_m4_rectangle_distance_um": 271.97538951162477,
+      "distance_squared_um2_exact": "5917649/80"
+    },
+    {
+      "pin": "uio_out[5]",
+      "minimum_phy_m4_rectangle_distance_um": 269.68545770953244,
+      "distance_squared_um2_exact": "727302461/10000"
+    },
+    {
+      "pin": "uio_out[6]",
+      "minimum_phy_m4_rectangle_distance_um": 267.57405797274146,
+      "distance_squared_um2_exact": "143191753/2000"
+    },
+    {
+      "pin": "uio_out[7]",
+      "minimum_phy_m4_rectangle_distance_um": 265.6454473541755,
+      "distance_squared_um2_exact": "705675037/10000"
+    },
+    {
+      "pin": "uo_out[0]",
+      "minimum_phy_m4_rectangle_distance_um": 311.64524655447576,
+      "distance_squared_um2_exact": "971227597/10000"
+    },
+    {
+      "pin": "uo_out[1]",
+      "minimum_phy_m4_rectangle_distance_um": 307.5880877082206,
+      "distance_squared_um2_exact": "946104317/10000"
+    },
+    {
+      "pin": "uo_out[2]",
+      "minimum_phy_m4_rectangle_distance_um": 303.65128107748865,
+      "distance_squared_um2_exact": "184408201/2000"
+    },
+    {
+      "pin": "uo_out[3]",
+      "minimum_phy_m4_rectangle_distance_um": 299.83956726889795,
+      "distance_squared_um2_exact": "899037661/10000"
+    },
+    {
+      "pin": "uo_out[4]",
+      "minimum_phy_m4_rectangle_distance_um": 296.1577763625328,
+      "distance_squared_um2_exact": "175418857/2000"
+    },
+    {
+      "pin": "uo_out[5]",
+      "minimum_phy_m4_rectangle_distance_um": 292.610812684699,
+      "distance_squared_um2_exact": "856210877/10000"
+    },
+    {
+      "pin": "uo_out[6]",
+      "minimum_phy_m4_rectangle_distance_um": 289.20363707948076,
+      "distance_squared_um2_exact": "836387437/10000"
+    },
+    {
+      "pin": "uo_out[7]",
+      "minimum_phy_m4_rectangle_distance_um": 285.9412465874764,
+      "distance_squared_um2_exact": "163524793/2000"
+    }
+  ],
+  "gds_geometry_inventory": {
+    "cells": 11,
+    "expanded_boundary_polygons": 6125,
+    "expanded_text_anchors": 151,
+    "expanded_instances": [
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w10_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          5000,
+          30000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w4_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          5000,
+          15000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w10_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          9200,
+          30000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w4_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          9200,
+          15000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w10_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          13400,
+          30000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w4_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          13400,
+          15000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w10_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          17600,
+          30000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w4_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          17600,
+          15000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w10_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          21800,
+          30000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w4_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          21800,
+          15000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w10_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          26000,
+          30000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w4_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          26000,
+          15000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w10_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          30200,
+          30000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w4_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          30200,
+          15000
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w12_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          34400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w24_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          38400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w12_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          42400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w24_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          46400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w12_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          50400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w24_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          54400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w12_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          58400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w24_l0p28",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          62400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w24_l1",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          66400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "nfet_03v3_w24_l1",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          70400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w12_l1",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          74400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l32",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          78400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "pfet_03v3_w12_l1",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          82400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l32",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          86400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l1",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          90400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l1",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          94400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l20",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          98400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l20",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          102400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l32",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          106400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l32",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          110400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l20",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          114400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l32",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          118400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l33",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          122400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l33",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          126400,
+          24500
+        ]
+      },
+      {
+        "parent": "gf180_diff_phy",
+        "master": "ppolyf_u_1k_w1_l32",
+        "transform_dbu": [
+          1,
+          0,
+          0,
+          1,
+          130400,
+          24500
+        ]
+      }
+    ],
+    "device_families": {
+      "pfet": 13,
+      "nfet": 13,
+      "resistor": 13
+    },
+    "gds_dbu_um": 0.001,
+    "record_counts": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 11,
+      "6": 11,
+      "7": 11,
+      "8": 2129,
+      "10": 39,
+      "12": 44,
+      "13": 2173,
+      "14": 2129,
+      "16": 2212,
+      "17": 2212,
+      "18": 39,
+      "22": 44,
+      "25": 44,
+      "26": 39,
+      "43": 39,
+      "44": 39
+    }
+  },
+  "producer": {
+    "path": "build/two-pin-flow-planning/macro-y2-edge-228-01/generate_edge_evidence.py",
+    "sha256": "0c543d1d7286d36d1bd903de9b8effe5ab670c21f40864f92d292de1c47c51cb",
+    "method": "Exact integer GDS hierarchy transforms and Fraction LEF/DEF parsing; containment of every polygon in the rectangular official die; actual rectangular M3 pin coverage and M4/frame-pin separation."
+  },
+  "interpretation": "The 4 um placement halo extends 3.44 um left and 2 um below the official die; it is an exclusion box, not mask geometry. Every actual polygon, text anchor and LEF pin remains inside the die. The unchanged macro top is 69 um and halo top is 73 um. Native row cutting, placement, PDN connectivity and complete integrated DRC are not certified by this geometry report.",
+  "pdn_note": "Both macro supply pins remain on Metal3 at x=2.56..137.56 um, with VDPWR y=65.7..66.3 um and VGND y=66.7..67.3 um. The Metal4 obstruction is x=1.96..24.16 um, y=5.4..67.6 um. This report does not certify generated PDN vias, connectivity or integrated electrical behavior."
+}

@@ -1,0 +1,40 @@
+Half-duplex transient verification 100ns_ENABLE_DIN_HAZARD_ff_T-40_V3.6_b1_vh5.0
+.option seed=123
+.include "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice"
+.lib "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" ff
+.lib "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" res_ff
+.param sw_stat_global=0 sw_stat_mismatch=0
+.temp -40
+.include "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/experiments/halfduplex-phy/build/enable-glitch/input.spice"
+.include "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/analog/access-switch/tt_asw_5v0.spice"
+vdda vdda 0 3.6
+vddb vddb 0 3.6
+vh vh 0 5.0
+vda da 0 PWL(0 3.6 20u 3.6 20.01u 0 20.11u 0 20.12u 3.6 50u 3.6)
+vdb db 0 3.6
+vea ea 0 PWL(0 0 20u 0 20.01u 3.6 50u 3.6)
+veb eb 0 0
+vba ba 0 3.6
+vbb bb 0 3.6
+xpa da ba ea ap an qa vdda 0 phy_pex
+xpb db bb eb bp bn qb vddb 0 phy_pex
+* Four transistor-extracted shuttle switches. No access-switch RC extraction.
+xsap 0 vdda vh vdda ap lp tt_asw_5v0
+xsan 0 vdda vh vdda an ln tt_asw_5v0
+xsbp 0 vddb vh vddb bp lp tt_asw_5v0
+xsbn 0 vddb vh vddb bn ln tt_asw_5v0
+cap ap 0 20p
+can an 0 20p
+cbp bp 0 20p
+cbn bn 0 20p
+rleak lp ln 1meg
+cqa qa 0 5p
+cqb qb 0 5p
+.control
+set wr_vecnames
+set wr_singlescale
+tran 2n 50u
+wrdata wave.dat v(ap) v(an) v(bp) v(bn) v(qa) v(qb)
+quit
+.endc
+.end

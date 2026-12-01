@@ -1,0 +1,306 @@
+
+Magic 8.3 revision 706 - Compiled on Tue Nov 24 19:10:32 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Loading "/work/experiments/halfduplex-phy/inputs/cells/verify.tcl" from command line.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-0.540,  0.000), (-0.540,  0.000)
+lambda:     0.00 x 0.00    (-10.80,  0.00 ), (-10.80,  0.00 )
+internal:      0 x 0       (  -108,  0    ), (  -108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.540,  0.000), ( 0.540,  0.000)
+lambda:     0.00 x 0.00    ( 10.80,  0.00 ), ( 10.80,  0.00 )
+internal:      0 x 0       (   108,  0    ), (   108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  2.600), ( 0.000,  2.600)
+lambda:     0.00 x 0.00    (  0.00,  52.00), (  0.00,  52.00)
+internal:      0 x 0       (     0,  520  ), (     0,  520  )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+Loading DRC CIF style.
+CELL_DRC nfet_03v3_w4_l0p28 0
+No errors found.
+CELL_WHY nfet_03v3_w4_l0p28 
+Extracting nfet_03v3_w4_l0p28 into nfet_03v3_w4_l0p28.ext:
+Processing nfet_03v3_w4_l0p28
+exttospice finished.
+   Generating output for cell nfet_03v3_w4_l0p28
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-0.540,  0.000), (-0.540,  0.000)
+lambda:     0.00 x 0.00    (-10.80,  0.00 ), (-10.80,  0.00 )
+internal:      0 x 0       (  -108,  0    ), (  -108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.540,  0.000), ( 0.540,  0.000)
+lambda:     0.00 x 0.00    ( 10.80,  0.00 ), ( 10.80,  0.00 )
+internal:      0 x 0       (   108,  0    ), (   108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  5.600), ( 0.000,  5.600)
+lambda:     0.00 x 0.00    (  0.00,  112.00), (  0.00,  112.00)
+internal:      0 x 0       (     0,  1120 ), (     0,  1120 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+CELL_DRC pfet_03v3_w10_l0p28 0
+No errors found.
+CELL_WHY pfet_03v3_w10_l0p28 
+Extracting pfet_03v3_w10_l0p28 into pfet_03v3_w10_l0p28.ext:
+Processing pfet_03v3_w10_l0p28
+exttospice finished.
+   Generating output for cell pfet_03v3_w10_l0p28
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-0.540,  0.000), (-0.540,  0.000)
+lambda:     0.00 x 0.00    (-10.80,  0.00 ), (-10.80,  0.00 )
+internal:      0 x 0       (  -108,  0    ), (  -108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.540,  0.000), ( 0.540,  0.000)
+lambda:     0.00 x 0.00    ( 10.80,  0.00 ), ( 10.80,  0.00 )
+internal:      0 x 0       (   108,  0    ), (   108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  6.600), ( 0.000,  6.600)
+lambda:     0.00 x 0.00    (  0.00,  132.00), (  0.00,  132.00)
+internal:      0 x 0       (     0,  1320 ), (     0,  1320 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+CELL_DRC nfet_03v3_w12_l0p28 0
+No errors found.
+CELL_WHY nfet_03v3_w12_l0p28 
+Extracting nfet_03v3_w12_l0p28 into nfet_03v3_w12_l0p28.ext:
+Processing nfet_03v3_w12_l0p28
+exttospice finished.
+   Generating output for cell nfet_03v3_w12_l0p28
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-0.540,  0.000), (-0.540,  0.000)
+lambda:     0.00 x 0.00    (-10.80,  0.00 ), (-10.80,  0.00 )
+internal:      0 x 0       (  -108,  0    ), (  -108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.540,  0.000), ( 0.540,  0.000)
+lambda:     0.00 x 0.00    ( 10.80,  0.00 ), ( 10.80,  0.00 )
+internal:      0 x 0       (   108,  0    ), (   108,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  12.600), ( 0.000,  12.600)
+lambda:     0.00 x 0.00    (  0.00,  252.00), (  0.00,  252.00)
+internal:      0 x 0       (     0,  2520 ), (     0,  2520 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+CELL_DRC pfet_03v3_w24_l0p28 0
+No errors found.
+CELL_WHY pfet_03v3_w24_l0p28 
+Extracting pfet_03v3_w24_l0p28 into pfet_03v3_w24_l0p28.ext:
+Processing pfet_03v3_w24_l0p28
+exttospice finished.
+   Generating output for cell pfet_03v3_w24_l0p28
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-0.760,  0.000), (-0.760,  0.000)
+lambda:     0.00 x 0.00    (-15.20,  0.00 ), (-15.20,  0.00 )
+internal:      0 x 0       (  -152,  0    ), (  -152,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.760,  0.000), ( 0.760,  0.000)
+lambda:     0.00 x 0.00    ( 15.20,  0.00 ), ( 15.20,  0.00 )
+internal:      0 x 0       (   152,  0    ), (   152,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  12.280), ( 0.000,  12.280)
+lambda:     0.00 x 0.00    (  0.00,  245.60), (  0.00,  245.60)
+internal:      0 x 0       (     0,  2456 ), (     0,  2456 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.450,  0.000), (-1.450,  0.000)
+lambda:     0.00 x 0.00    (-29.00,  0.00 ), (-29.00,  0.00 )
+internal:      0 x 0       (  -290,  0    ), (  -290,  0    )
+CELL_DRC nfet_03v3_w24_l1 0
+No errors found.
+CELL_WHY nfet_03v3_w24_l1 
+Extracting nfet_03v3_w24_l1 into nfet_03v3_w24_l1.ext:
+Processing nfet_03v3_w24_l1
+exttospice finished.
+   Generating output for cell nfet_03v3_w24_l1
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-0.760,  0.000), (-0.760,  0.000)
+lambda:     0.00 x 0.00    (-15.20,  0.00 ), (-15.20,  0.00 )
+internal:      0 x 0       (  -152,  0    ), (  -152,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.760,  0.000), ( 0.760,  0.000)
+lambda:     0.00 x 0.00    ( 15.20,  0.00 ), ( 15.20,  0.00 )
+internal:      0 x 0       (   152,  0    ), (   152,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  6.280), ( 0.000,  6.280)
+lambda:     0.00 x 0.00    (  0.00,  125.60), (  0.00,  125.60)
+internal:      0 x 0       (     0,  1256 ), (     0,  1256 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.450,  0.000), (-1.450,  0.000)
+lambda:     0.00 x 0.00    (-29.00,  0.00 ), (-29.00,  0.00 )
+internal:      0 x 0       (  -290,  0    ), (  -290,  0    )
+CELL_DRC pfet_03v3_w12_l1 0
+No errors found.
+CELL_WHY pfet_03v3_w12_l1 
+Extracting pfet_03v3_w12_l1 into pfet_03v3_w12_l1.ext:
+Processing pfet_03v3_w12_l1
+exttospice finished.
+   Generating output for cell pfet_03v3_w12_l1
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  16.430), ( 0.000,  16.430)
+lambda:     0.00 x 0.00    (  0.00,  328.60), (  0.00,  328.60)
+internal:      0 x 0       (     0,  3286 ), (     0,  3286 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000, -16.430), ( 0.000, -16.430)
+lambda:     0.00 x 0.00    (  0.00, -328.60), (  0.00, -328.60)
+internal:      0 x 0       (     0, -3286 ), (     0, -3286 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+CELL_DRC ppolyf_u_1k_w1_l32 0
+No errors found.
+CELL_WHY ppolyf_u_1k_w1_l32 
+Extracting ppolyf_u_1k_w1_l32 into ppolyf_u_1k_w1_l32.ext:
+Processing ppolyf_u_1k_w1_l32
+exttospice finished.
+   Generating output for cell ppolyf_u_1k_w1_l32
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  10.430), ( 0.000,  10.430)
+lambda:     0.00 x 0.00    (  0.00,  208.60), (  0.00,  208.60)
+internal:      0 x 0       (     0,  2086 ), (     0,  2086 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000, -10.430), ( 0.000, -10.430)
+lambda:     0.00 x 0.00    (  0.00, -208.60), (  0.00, -208.60)
+internal:      0 x 0       (     0, -2086 ), (     0, -2086 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+CELL_DRC ppolyf_u_1k_w1_l20 0
+No errors found.
+CELL_WHY ppolyf_u_1k_w1_l20 
+Extracting ppolyf_u_1k_w1_l20 into ppolyf_u_1k_w1_l20.ext:
+Processing ppolyf_u_1k_w1_l20
+exttospice finished.
+   Generating output for cell ppolyf_u_1k_w1_l20
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  0.930), ( 0.000,  0.930)
+lambda:     0.00 x 0.00    (  0.00,  18.60), (  0.00,  18.60)
+internal:      0 x 0       (     0,  186  ), (     0,  186  )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000, -0.930), ( 0.000, -0.930)
+lambda:     0.00 x 0.00    (  0.00, -18.60), (  0.00, -18.60)
+internal:      0 x 0       (     0, -186  ), (     0, -186  )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+CELL_DRC ppolyf_u_1k_w1_l1 0
+No errors found.
+CELL_WHY ppolyf_u_1k_w1_l1 
+Extracting ppolyf_u_1k_w1_l1 into ppolyf_u_1k_w1_l1.ext:
+Processing ppolyf_u_1k_w1_l1
+exttospice finished.
+   Generating output for cell ppolyf_u_1k_w1_l1
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  16.930), ( 0.000,  16.930)
+lambda:     0.00 x 0.00    (  0.00,  338.60), (  0.00,  338.60)
+internal:      0 x 0       (     0,  3386 ), (     0,  3386 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000, -16.930), ( 0.000, -16.930)
+lambda:     0.00 x 0.00    (  0.00, -338.60), (  0.00, -338.60)
+internal:      0 x 0       (     0, -3386 ), (     0, -3386 )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   (-1.380,  0.000), (-1.380,  0.000)
+lambda:     0.00 x 0.00    (-27.60,  0.00 ), (-27.60,  0.00 )
+internal:      0 x 0       (  -276,  0    ), (  -276,  0    )
+CELL_DRC ppolyf_u_1k_w1_l33 0
+No errors found.
+CELL_WHY ppolyf_u_1k_w1_l33 
+Extracting ppolyf_u_1k_w1_l33 into ppolyf_u_1k_w1_l33.ext:
+Processing ppolyf_u_1k_w1_l33
+exttospice finished.
+   Generating output for cell ppolyf_u_1k_w1_l33

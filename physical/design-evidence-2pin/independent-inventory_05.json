@@ -1,0 +1,5567 @@
+{
+  "scope": "Independent scalar-Verilog native FF inventory, discovery05 with nine-bit registered serial, full8N1 and unchanged pre/post guards. No ABC or physical candidate.",
+  "source_sha256": {
+    "rtl/diff8_uart_tx.v": "420c5153dbd957c33c1725dc2cc1827f0a7434467ccc05ded5196ac4c2e84ecb",
+    "rtl/diff8_uart_rx.v": "2519e9f6a533ec89008bae1749444dfa8936602187b313cba5368de7389c88ce",
+    "rtl/diff8_digital.v": "5b9b0449e1122ff76c03e26df1a2d3eb6ec780895590302994fb9ec3fe26d0d3",
+    "rtl/tt_um_dvirdc_gf180_diff8.v": "8112ffd8acffa3e084d24c10320b2639fa6d84fc613751194066077c2ca30647",
+    "rtl/gf180_diff_phy_blackbox.v": "6f512f556df4e6cc86dad1ea5f5746f9cb443392775b91c37637a39d2458e6f1"
+  },
+  "input_sha256": "857e6e569c3663e9cf20c0b58383232f89cb7fa6966e24a837ba4b3bcba6c824",
+  "scalar_verilog_sha256": "2d3b417cc53c2774b8b6f17d5deef332b8a51205c02f41b710463c7dd678c427",
+  "observed_mapping": {
+    "flip_flops": 599,
+    "functional_clock_gates": 15,
+    "balanced_direct_flip_flops": 319,
+    "total_clock_gates": 16
+  },
+  "q_nets": [
+    "boost",
+    "core.bad_actual[0]",
+    "core.bad_actual[1]",
+    "core.bad_actual[2]",
+    "core.bad_actual[3]",
+    "core.bad_actual[4]",
+    "core.bad_actual[5]",
+    "core.bad_actual[6]",
+    "core.bad_actual[7]",
+    "core.bad_expected[0]",
+    "core.bad_expected[1]",
+    "core.bad_expected[2]",
+    "core.bad_expected[3]",
+    "core.bad_expected[4]",
+    "core.bad_expected[5]",
+    "core.bad_expected[6]",
+    "core.bad_expected[7]",
+    "core.baud_div[0]",
+    "core.baud_div[10]",
+    "core.baud_div[11]",
+    "core.baud_div[12]",
+    "core.baud_div[13]",
+    "core.baud_div[14]",
+    "core.baud_div[15]",
+    "core.baud_div[1]",
+    "core.baud_div[2]",
+    "core.baud_div[3]",
+    "core.baud_div[4]",
+    "core.baud_div[5]",
+    "core.baud_div[6]",
+    "core.baud_div[7]",
+    "core.baud_div[8]",
+    "core.baud_div[9]",
+    "core.bist_state[0]",
+    "core.bist_state[1]",
+    "core.bist_state[2]",
+    "core.bist_state[3]",
+    "core.bus_address[0]",
+    "core.bus_address[1]",
+    "core.bus_address[2]",
+    "core.bus_address[3]",
+    "core.bus_address[4]",
+    "core.bus_address[5]",
+    "core.bus_address[6]",
+    "core.bus_data[0]",
+    "core.bus_data[1]",
+    "core.bus_data[2]",
+    "core.bus_data[3]",
+    "core.bus_data[4]",
+    "core.bus_data[5]",
+    "core.bus_data[6]",
+    "core.bus_data[7]",
+    "core.bus_rd",
+    "core.bus_wr",
+    "core.checked_bytes[0]",
+    "core.checked_bytes[10]",
+    "core.checked_bytes[11]",
+    "core.checked_bytes[12]",
+    "core.checked_bytes[13]",
+    "core.checked_bytes[14]",
+    "core.checked_bytes[15]",
+    "core.checked_bytes[16]",
+    "core.checked_bytes[17]",
+    "core.checked_bytes[18]",
+    "core.checked_bytes[19]",
+    "core.checked_bytes[1]",
+    "core.checked_bytes[20]",
+    "core.checked_bytes[21]",
+    "core.checked_bytes[22]",
+    "core.checked_bytes[23]",
+    "core.checked_bytes[24]",
+    "core.checked_bytes[25]",
+    "core.checked_bytes[26]",
+    "core.checked_bytes[27]",
+    "core.checked_bytes[28]",
+    "core.checked_bytes[29]",
+    "core.checked_bytes[2]",
+    "core.checked_bytes[30]",
+    "core.checked_bytes[31]",
+    "core.checked_bytes[3]",
+    "core.checked_bytes[4]",
+    "core.checked_bytes[5]",
+    "core.checked_bytes[6]",
+    "core.checked_bytes[7]",
+    "core.checked_bytes[8]",
+    "core.checked_bytes[9]",
+    "core.command_error",
+    "core.cs_pipe[0]",
+    "core.cs_pipe[1]",
+    "core.div_count[0]",
+    "core.div_count[10]",
+    "core.div_count[11]",
+    "core.div_count[12]",
+    "core.div_count[13]",
+    "core.div_count[14]",
+    "core.div_count[15]",
+    "core.div_count[1]",
+    "core.div_count[2]",
+    "core.div_count[3]",
+    "core.div_count[4]",
+    "core.div_count[5]",
+    "core.div_count[6]",
+    "core.div_count[7]",
+    "core.div_count[8]",
+    "core.div_count[9]",
+    "core.done",
+    "core.error_bits[0]",
+    "core.error_bits[10]",
+    "core.error_bits[11]",
+    "core.error_bits[12]",
+    "core.error_bits[13]",
+    "core.error_bits[14]",
+    "core.error_bits[15]",
+    "core.error_bits[16]",
+    "core.error_bits[17]",
+    "core.error_bits[18]",
+    "core.error_bits[19]",
+    "core.error_bits[1]",
+    "core.error_bits[20]",
+    "core.error_bits[21]",
+    "core.error_bits[22]",
+    "core.error_bits[23]",
+    "core.error_bits[24]",
+    "core.error_bits[25]",
+    "core.error_bits[26]",
+    "core.error_bits[27]",
+    "core.error_bits[28]",
+    "core.error_bits[29]",
+    "core.error_bits[2]",
+    "core.error_bits[30]",
+    "core.error_bits[31]",
+    "core.error_bits[3]",
+    "core.error_bits[4]",
+    "core.error_bits[5]",
+    "core.error_bits[6]",
+    "core.error_bits[7]",
+    "core.error_bits[8]",
+    "core.error_bits[9]",
+    "core.error_bytes[0]",
+    "core.error_bytes[10]",
+    "core.error_bytes[11]",
+    "core.error_bytes[12]",
+    "core.error_bytes[13]",
+    "core.error_bytes[14]",
+    "core.error_bytes[15]",
+    "core.error_bytes[16]",
+    "core.error_bytes[17]",
+    "core.error_bytes[18]",
+    "core.error_bytes[19]",
+    "core.error_bytes[1]",
+    "core.error_bytes[20]",
+    "core.error_bytes[21]",
+    "core.error_bytes[22]",
+    "core.error_bytes[23]",
+    "core.error_bytes[24]",
+    "core.error_bytes[25]",
+    "core.error_bytes[26]",
+    "core.error_bytes[27]",
+    "core.error_bytes[28]",
+    "core.error_bytes[29]",
+    "core.error_bytes[2]",
+    "core.error_bytes[30]",
+    "core.error_bytes[31]",
+    "core.error_bytes[3]",
+    "core.error_bytes[4]",
+    "core.error_bytes[5]",
+    "core.error_bytes[6]",
+    "core.error_bytes[7]",
+    "core.error_bytes[8]",
+    "core.error_bytes[9]",
+    "core.fail",
+    "core.framing_errors[0]",
+    "core.framing_errors[10]",
+    "core.framing_errors[11]",
+    "core.framing_errors[12]",
+    "core.framing_errors[13]",
+    "core.framing_errors[14]",
+    "core.framing_errors[15]",
+    "core.framing_errors[16]",
+    "core.framing_errors[17]",
+    "core.framing_errors[18]",
+    "core.framing_errors[19]",
+    "core.framing_errors[1]",
+    "core.framing_errors[20]",
+    "core.framing_errors[21]",
+    "core.framing_errors[22]",
+    "core.framing_errors[23]",
+    "core.framing_errors[24]",
+    "core.framing_errors[25]",
+    "core.framing_errors[26]",
+    "core.framing_errors[27]",
+    "core.framing_errors[28]",
+    "core.framing_errors[29]",
+    "core.framing_errors[2]",
+    "core.framing_errors[30]",
+    "core.framing_errors[31]",
+    "core.framing_errors[3]",
+    "core.framing_errors[4]",
+    "core.framing_errors[5]",
+    "core.framing_errors[6]",
+    "core.framing_errors[7]",
+    "core.framing_errors[8]",
+    "core.framing_errors[9]",
+    "core.gap_ticks[0]",
+    "core.gap_ticks[1]",
+    "core.gap_ticks[2]",
+    "core.gap_ticks[3]",
+    "core.gap_ticks[4]",
+    "core.gap_ticks[5]",
+    "core.heartbeat[0]",
+    "core.heartbeat[10]",
+    "core.heartbeat[11]",
+    "core.heartbeat[12]",
+    "core.heartbeat[13]",
+    "core.heartbeat[14]",
+    "core.heartbeat[15]",
+    "core.heartbeat[16]",
+    "core.heartbeat[17]",
+    "core.heartbeat[18]",
+    "core.heartbeat[19]",
+    "core.heartbeat[1]",
+    "core.heartbeat[2]",
+    "core.heartbeat[3]",
+    "core.heartbeat[4]",
+    "core.heartbeat[5]",
+    "core.heartbeat[6]",
+    "core.heartbeat[7]",
+    "core.heartbeat[8]",
+    "core.heartbeat[9]",
+    "core.incoming_address[0]",
+    "core.incoming_address[1]",
+    "core.incoming_address[2]",
+    "core.incoming_address[3]",
+    "core.incoming_address[4]",
+    "core.incoming_address[5]",
+    "core.incoming_address[6]",
+    "core.mosi_pipe[0]",
+    "core.overflow",
+    "core.overruns[0]",
+    "core.overruns[10]",
+    "core.overruns[11]",
+    "core.overruns[12]",
+    "core.overruns[13]",
+    "core.overruns[14]",
+    "core.overruns[15]",
+    "core.overruns[16]",
+    "core.overruns[17]",
+    "core.overruns[18]",
+    "core.overruns[19]",
+    "core.overruns[1]",
+    "core.overruns[20]",
+    "core.overruns[21]",
+    "core.overruns[22]",
+    "core.overruns[23]",
+    "core.overruns[24]",
+    "core.overruns[25]",
+    "core.overruns[26]",
+    "core.overruns[27]",
+    "core.overruns[28]",
+    "core.overruns[29]",
+    "core.overruns[2]",
+    "core.overruns[30]",
+    "core.overruns[31]",
+    "core.overruns[3]",
+    "core.overruns[4]",
+    "core.overruns[5]",
+    "core.overruns[6]",
+    "core.overruns[7]",
+    "core.overruns[8]",
+    "core.overruns[9]",
+    "core.pattern[0]",
+    "core.pattern[1]",
+    "core.pattern[2]",
+    "core.phy_tx",
+    "core.remote_echo",
+    "core.running",
+    "core.rx.bit_index[0]",
+    "core.rx.bit_index[1]",
+    "core.rx.bit_index[2]",
+    "core.rx.bit_index[3]",
+    "core.rx.busy",
+    "core.rx.data[0]",
+    "core.rx.data[1]",
+    "core.rx.data[2]",
+    "core.rx.data[3]",
+    "core.rx.data[4]",
+    "core.rx.data[5]",
+    "core.rx.data[6]",
+    "core.rx.data[7]",
+    "core.rx.frame_error",
+    "core.rx.ones[0]",
+    "core.rx.ones[1]",
+    "core.rx.phase[0]",
+    "core.rx.phase[1]",
+    "core.rx.phase[2]",
+    "core.rx.phase[3]",
+    "core.rx.rx_meta",
+    "core.rx.rx_sync",
+    "core.rx.shift[0]",
+    "core.rx.shift[1]",
+    "core.rx.shift[2]",
+    "core.rx.shift[3]",
+    "core.rx.shift[4]",
+    "core.rx.shift[5]",
+    "core.rx.shift[6]",
+    "core.rx.shift[7]",
+    "core.rx.valid",
+    "core.rx_ready",
+    "core.rx_register[0]",
+    "core.rx_register[1]",
+    "core.rx_register[2]",
+    "core.rx_register[3]",
+    "core.rx_register[4]",
+    "core.rx_register[5]",
+    "core.rx_register[6]",
+    "core.rx_register[7]",
+    "core.rx_sequence[0]",
+    "core.rx_sequence[1]",
+    "core.rx_sequence[2]",
+    "core.rx_sequence[3]",
+    "core.rx_sequence[4]",
+    "core.rx_sequence[5]",
+    "core.rx_sequence[6]",
+    "core.rx_sequence[7]",
+    "core.sck_old",
+    "core.sck_pipe[0]",
+    "core.sck_pipe[1]",
+    "core.sent_bytes[0]",
+    "core.sent_bytes[1]",
+    "core.sent_bytes[2]",
+    "core.snap_bytes[0]",
+    "core.snap_bytes[10]",
+    "core.snap_bytes[11]",
+    "core.snap_bytes[12]",
+    "core.snap_bytes[13]",
+    "core.snap_bytes[14]",
+    "core.snap_bytes[15]",
+    "core.snap_bytes[16]",
+    "core.snap_bytes[17]",
+    "core.snap_bytes[18]",
+    "core.snap_bytes[19]",
+    "core.snap_bytes[1]",
+    "core.snap_bytes[20]",
+    "core.snap_bytes[21]",
+    "core.snap_bytes[22]",
+    "core.snap_bytes[23]",
+    "core.snap_bytes[24]",
+    "core.snap_bytes[25]",
+    "core.snap_bytes[26]",
+    "core.snap_bytes[27]",
+    "core.snap_bytes[28]",
+    "core.snap_bytes[29]",
+    "core.snap_bytes[2]",
+    "core.snap_bytes[30]",
+    "core.snap_bytes[31]",
+    "core.snap_bytes[3]",
+    "core.snap_bytes[4]",
+    "core.snap_bytes[5]",
+    "core.snap_bytes[6]",
+    "core.snap_bytes[7]",
+    "core.snap_bytes[8]",
+    "core.snap_bytes[9]",
+    "core.snap_error_bits[0]",
+    "core.snap_error_bits[10]",
+    "core.snap_error_bits[11]",
+    "core.snap_error_bits[12]",
+    "core.snap_error_bits[13]",
+    "core.snap_error_bits[14]",
+    "core.snap_error_bits[15]",
+    "core.snap_error_bits[16]",
+    "core.snap_error_bits[17]",
+    "core.snap_error_bits[18]",
+    "core.snap_error_bits[19]",
+    "core.snap_error_bits[1]",
+    "core.snap_error_bits[20]",
+    "core.snap_error_bits[21]",
+    "core.snap_error_bits[22]",
+    "core.snap_error_bits[23]",
+    "core.snap_error_bits[24]",
+    "core.snap_error_bits[25]",
+    "core.snap_error_bits[26]",
+    "core.snap_error_bits[27]",
+    "core.snap_error_bits[28]",
+    "core.snap_error_bits[29]",
+    "core.snap_error_bits[2]",
+    "core.snap_error_bits[30]",
+    "core.snap_error_bits[31]",
+    "core.snap_error_bits[3]",
+    "core.snap_error_bits[4]",
+    "core.snap_error_bits[5]",
+    "core.snap_error_bits[6]",
+    "core.snap_error_bits[7]",
+    "core.snap_error_bits[8]",
+    "core.snap_error_bits[9]",
+    "core.snap_error_bytes[0]",
+    "core.snap_error_bytes[10]",
+    "core.snap_error_bytes[11]",
+    "core.snap_error_bytes[12]",
+    "core.snap_error_bytes[13]",
+    "core.snap_error_bytes[14]",
+    "core.snap_error_bytes[15]",
+    "core.snap_error_bytes[16]",
+    "core.snap_error_bytes[17]",
+    "core.snap_error_bytes[18]",
+    "core.snap_error_bytes[19]",
+    "core.snap_error_bytes[1]",
+    "core.snap_error_bytes[20]",
+    "core.snap_error_bytes[21]",
+    "core.snap_error_bytes[22]",
+    "core.snap_error_bytes[23]",
+    "core.snap_error_bytes[24]",
+    "core.snap_error_bytes[25]",
+    "core.snap_error_bytes[26]",
+    "core.snap_error_bytes[27]",
+    "core.snap_error_bytes[28]",
+    "core.snap_error_bytes[29]",
+    "core.snap_error_bytes[2]",
+    "core.snap_error_bytes[30]",
+    "core.snap_error_bytes[31]",
+    "core.snap_error_bytes[3]",
+    "core.snap_error_bytes[4]",
+    "core.snap_error_bytes[5]",
+    "core.snap_error_bytes[6]",
+    "core.snap_error_bytes[7]",
+    "core.snap_error_bytes[8]",
+    "core.snap_error_bytes[9]",
+    "core.snap_framing[0]",
+    "core.snap_framing[10]",
+    "core.snap_framing[11]",
+    "core.snap_framing[12]",
+    "core.snap_framing[13]",
+    "core.snap_framing[14]",
+    "core.snap_framing[15]",
+    "core.snap_framing[16]",
+    "core.snap_framing[17]",
+    "core.snap_framing[18]",
+    "core.snap_framing[19]",
+    "core.snap_framing[1]",
+    "core.snap_framing[20]",
+    "core.snap_framing[21]",
+    "core.snap_framing[22]",
+    "core.snap_framing[23]",
+    "core.snap_framing[24]",
+    "core.snap_framing[25]",
+    "core.snap_framing[26]",
+    "core.snap_framing[27]",
+    "core.snap_framing[28]",
+    "core.snap_framing[29]",
+    "core.snap_framing[2]",
+    "core.snap_framing[30]",
+    "core.snap_framing[31]",
+    "core.snap_framing[3]",
+    "core.snap_framing[4]",
+    "core.snap_framing[5]",
+    "core.snap_framing[6]",
+    "core.snap_framing[7]",
+    "core.snap_framing[8]",
+    "core.snap_framing[9]",
+    "core.snap_overruns[0]",
+    "core.snap_overruns[10]",
+    "core.snap_overruns[11]",
+    "core.snap_overruns[12]",
+    "core.snap_overruns[13]",
+    "core.snap_overruns[14]",
+    "core.snap_overruns[15]",
+    "core.snap_overruns[16]",
+    "core.snap_overruns[17]",
+    "core.snap_overruns[18]",
+    "core.snap_overruns[19]",
+    "core.snap_overruns[1]",
+    "core.snap_overruns[20]",
+    "core.snap_overruns[21]",
+    "core.snap_overruns[22]",
+    "core.snap_overruns[23]",
+    "core.snap_overruns[24]",
+    "core.snap_overruns[25]",
+    "core.snap_overruns[26]",
+    "core.snap_overruns[27]",
+    "core.snap_overruns[28]",
+    "core.snap_overruns[29]",
+    "core.snap_overruns[2]",
+    "core.snap_overruns[30]",
+    "core.snap_overruns[31]",
+    "core.snap_overruns[3]",
+    "core.snap_overruns[4]",
+    "core.snap_overruns[5]",
+    "core.snap_overruns[6]",
+    "core.snap_overruns[7]",
+    "core.snap_overruns[8]",
+    "core.snap_overruns[9]",
+    "core.snap_timeouts[0]",
+    "core.snapshot_valid",
+    "core.spi_address[0]",
+    "core.spi_address[1]",
+    "core.spi_address[2]",
+    "core.spi_address[3]",
+    "core.spi_address[4]",
+    "core.spi_address[5]",
+    "core.spi_address[6]",
+    "core.spi_count[0]",
+    "core.spi_count[1]",
+    "core.spi_count[2]",
+    "core.spi_count[3]",
+    "core.spi_count[4]",
+    "core.spi_reply[0]",
+    "core.spi_reply[1]",
+    "core.spi_reply[2]",
+    "core.spi_reply[3]",
+    "core.spi_reply[4]",
+    "core.spi_reply[5]",
+    "core.spi_reply[6]",
+    "core.spi_reply[7]",
+    "core.spi_shift[6]",
+    "core.spi_write",
+    "core.target_count[0]",
+    "core.target_count[10]",
+    "core.target_count[11]",
+    "core.target_count[12]",
+    "core.target_count[13]",
+    "core.target_count[14]",
+    "core.target_count[15]",
+    "core.target_count[16]",
+    "core.target_count[17]",
+    "core.target_count[18]",
+    "core.target_count[19]",
+    "core.target_count[1]",
+    "core.target_count[20]",
+    "core.target_count[21]",
+    "core.target_count[22]",
+    "core.target_count[23]",
+    "core.target_count[24]",
+    "core.target_count[25]",
+    "core.target_count[26]",
+    "core.target_count[27]",
+    "core.target_count[28]",
+    "core.target_count[29]",
+    "core.target_count[2]",
+    "core.target_count[30]",
+    "core.target_count[31]",
+    "core.target_count[3]",
+    "core.target_count[4]",
+    "core.target_count[5]",
+    "core.target_count[6]",
+    "core.target_count[7]",
+    "core.target_count[8]",
+    "core.target_count[9]",
+    "core.timeout_seen",
+    "core.tx.bit_index[0]",
+    "core.tx.bit_index[1]",
+    "core.tx.bit_index[2]",
+    "core.tx.bit_index[3]",
+    "core.tx.busy",
+    "core.tx.data[0]",
+    "core.tx.data[1]",
+    "core.tx.data[2]",
+    "core.tx.data[3]",
+    "core.tx.data[4]",
+    "core.tx.data[5]",
+    "core.tx.data[6]",
+    "core.tx.data[7]",
+    "core.tx.frame[1]",
+    "core.tx.frame[2]",
+    "core.tx.frame[3]",
+    "core.tx.frame[4]",
+    "core.tx.frame[5]",
+    "core.tx.frame[6]",
+    "core.tx.frame[7]",
+    "core.tx.frame[8]",
+    "core.tx.phase[0]",
+    "core.tx.phase[1]",
+    "core.tx.phase[2]",
+    "core.tx.phase[3]",
+    "core.tx.start",
+    "core.tx_register[0]",
+    "core.tx_register[1]",
+    "core.tx_register[2]",
+    "core.tx_register[3]",
+    "core.tx_register[4]",
+    "core.tx_register[5]",
+    "core.tx_register[6]",
+    "core.tx_register[7]",
+    "core.tx_sequence[0]",
+    "core.tx_sequence[1]",
+    "core.tx_sequence[2]",
+    "core.tx_sequence[3]",
+    "core.tx_sequence[4]",
+    "core.tx_sequence[5]",
+    "core.tx_sequence[6]",
+    "core.tx_sequence[7]",
+    "core.wait_ticks[0]",
+    "core.wait_ticks[1]",
+    "core.wait_ticks[2]",
+    "core.wait_ticks[3]",
+    "core.wait_ticks[4]",
+    "core.wait_ticks[5]",
+    "core.wait_ticks[6]",
+    "core.wait_ticks[7]",
+    "core.wait_ticks[8]",
+    "core.wait_ticks[9]"
+  ],
+  "direct_q_nets": [
+    "boost",
+    "core.bad_actual[0]",
+    "core.bad_actual[1]",
+    "core.bad_actual[2]",
+    "core.bad_actual[3]",
+    "core.bad_actual[4]",
+    "core.bad_actual[5]",
+    "core.bad_actual[6]",
+    "core.bad_actual[7]",
+    "core.bad_expected[0]",
+    "core.bad_expected[1]",
+    "core.bad_expected[2]",
+    "core.bad_expected[3]",
+    "core.bad_expected[4]",
+    "core.bad_expected[5]",
+    "core.bad_expected[6]",
+    "core.bad_expected[7]",
+    "core.bist_state[0]",
+    "core.bist_state[1]",
+    "core.bist_state[2]",
+    "core.bist_state[3]",
+    "core.bus_rd",
+    "core.bus_wr",
+    "core.checked_bytes[0]",
+    "core.checked_bytes[10]",
+    "core.checked_bytes[11]",
+    "core.checked_bytes[12]",
+    "core.checked_bytes[13]",
+    "core.checked_bytes[14]",
+    "core.checked_bytes[15]",
+    "core.checked_bytes[16]",
+    "core.checked_bytes[17]",
+    "core.checked_bytes[18]",
+    "core.checked_bytes[19]",
+    "core.checked_bytes[1]",
+    "core.checked_bytes[20]",
+    "core.checked_bytes[21]",
+    "core.checked_bytes[22]",
+    "core.checked_bytes[23]",
+    "core.checked_bytes[24]",
+    "core.checked_bytes[25]",
+    "core.checked_bytes[26]",
+    "core.checked_bytes[27]",
+    "core.checked_bytes[28]",
+    "core.checked_bytes[29]",
+    "core.checked_bytes[2]",
+    "core.checked_bytes[30]",
+    "core.checked_bytes[31]",
+    "core.checked_bytes[3]",
+    "core.checked_bytes[4]",
+    "core.checked_bytes[5]",
+    "core.checked_bytes[6]",
+    "core.checked_bytes[7]",
+    "core.checked_bytes[8]",
+    "core.checked_bytes[9]",
+    "core.command_error",
+    "core.cs_pipe[0]",
+    "core.cs_pipe[1]",
+    "core.div_count[0]",
+    "core.div_count[10]",
+    "core.div_count[11]",
+    "core.div_count[12]",
+    "core.div_count[13]",
+    "core.div_count[14]",
+    "core.div_count[15]",
+    "core.div_count[1]",
+    "core.div_count[2]",
+    "core.div_count[3]",
+    "core.div_count[4]",
+    "core.div_count[5]",
+    "core.div_count[6]",
+    "core.div_count[7]",
+    "core.div_count[8]",
+    "core.div_count[9]",
+    "core.done",
+    "core.error_bits[0]",
+    "core.error_bits[10]",
+    "core.error_bits[11]",
+    "core.error_bits[12]",
+    "core.error_bits[13]",
+    "core.error_bits[14]",
+    "core.error_bits[15]",
+    "core.error_bits[16]",
+    "core.error_bits[17]",
+    "core.error_bits[18]",
+    "core.error_bits[19]",
+    "core.error_bits[1]",
+    "core.error_bits[20]",
+    "core.error_bits[21]",
+    "core.error_bits[22]",
+    "core.error_bits[23]",
+    "core.error_bits[24]",
+    "core.error_bits[25]",
+    "core.error_bits[26]",
+    "core.error_bits[27]",
+    "core.error_bits[28]",
+    "core.error_bits[29]",
+    "core.error_bits[2]",
+    "core.error_bits[30]",
+    "core.error_bits[31]",
+    "core.error_bits[3]",
+    "core.error_bits[4]",
+    "core.error_bits[5]",
+    "core.error_bits[6]",
+    "core.error_bits[7]",
+    "core.error_bits[8]",
+    "core.error_bits[9]",
+    "core.error_bytes[0]",
+    "core.error_bytes[10]",
+    "core.error_bytes[11]",
+    "core.error_bytes[12]",
+    "core.error_bytes[13]",
+    "core.error_bytes[14]",
+    "core.error_bytes[15]",
+    "core.error_bytes[16]",
+    "core.error_bytes[17]",
+    "core.error_bytes[18]",
+    "core.error_bytes[19]",
+    "core.error_bytes[1]",
+    "core.error_bytes[20]",
+    "core.error_bytes[21]",
+    "core.error_bytes[22]",
+    "core.error_bytes[23]",
+    "core.error_bytes[24]",
+    "core.error_bytes[25]",
+    "core.error_bytes[26]",
+    "core.error_bytes[27]",
+    "core.error_bytes[28]",
+    "core.error_bytes[29]",
+    "core.error_bytes[2]",
+    "core.error_bytes[30]",
+    "core.error_bytes[31]",
+    "core.error_bytes[3]",
+    "core.error_bytes[4]",
+    "core.error_bytes[5]",
+    "core.error_bytes[6]",
+    "core.error_bytes[7]",
+    "core.error_bytes[8]",
+    "core.error_bytes[9]",
+    "core.fail",
+    "core.framing_errors[0]",
+    "core.framing_errors[10]",
+    "core.framing_errors[11]",
+    "core.framing_errors[12]",
+    "core.framing_errors[13]",
+    "core.framing_errors[14]",
+    "core.framing_errors[15]",
+    "core.framing_errors[16]",
+    "core.framing_errors[17]",
+    "core.framing_errors[18]",
+    "core.framing_errors[19]",
+    "core.framing_errors[1]",
+    "core.framing_errors[20]",
+    "core.framing_errors[21]",
+    "core.framing_errors[22]",
+    "core.framing_errors[23]",
+    "core.framing_errors[24]",
+    "core.framing_errors[25]",
+    "core.framing_errors[26]",
+    "core.framing_errors[27]",
+    "core.framing_errors[28]",
+    "core.framing_errors[29]",
+    "core.framing_errors[2]",
+    "core.framing_errors[30]",
+    "core.framing_errors[31]",
+    "core.framing_errors[3]",
+    "core.framing_errors[4]",
+    "core.framing_errors[5]",
+    "core.framing_errors[6]",
+    "core.framing_errors[7]",
+    "core.framing_errors[8]",
+    "core.framing_errors[9]",
+    "core.gap_ticks[0]",
+    "core.gap_ticks[1]",
+    "core.gap_ticks[2]",
+    "core.gap_ticks[3]",
+    "core.gap_ticks[4]",
+    "core.gap_ticks[5]",
+    "core.heartbeat[0]",
+    "core.heartbeat[10]",
+    "core.heartbeat[11]",
+    "core.heartbeat[12]",
+    "core.heartbeat[13]",
+    "core.heartbeat[14]",
+    "core.heartbeat[15]",
+    "core.heartbeat[16]",
+    "core.heartbeat[17]",
+    "core.heartbeat[18]",
+    "core.heartbeat[19]",
+    "core.heartbeat[1]",
+    "core.heartbeat[2]",
+    "core.heartbeat[3]",
+    "core.heartbeat[4]",
+    "core.heartbeat[5]",
+    "core.heartbeat[6]",
+    "core.heartbeat[7]",
+    "core.heartbeat[8]",
+    "core.heartbeat[9]",
+    "core.incoming_address[0]",
+    "core.incoming_address[1]",
+    "core.incoming_address[2]",
+    "core.incoming_address[3]",
+    "core.incoming_address[4]",
+    "core.incoming_address[5]",
+    "core.incoming_address[6]",
+    "core.mosi_pipe[0]",
+    "core.overflow",
+    "core.overruns[0]",
+    "core.overruns[10]",
+    "core.overruns[11]",
+    "core.overruns[12]",
+    "core.overruns[13]",
+    "core.overruns[14]",
+    "core.overruns[15]",
+    "core.overruns[16]",
+    "core.overruns[17]",
+    "core.overruns[18]",
+    "core.overruns[19]",
+    "core.overruns[1]",
+    "core.overruns[20]",
+    "core.overruns[21]",
+    "core.overruns[22]",
+    "core.overruns[23]",
+    "core.overruns[24]",
+    "core.overruns[25]",
+    "core.overruns[26]",
+    "core.overruns[27]",
+    "core.overruns[28]",
+    "core.overruns[29]",
+    "core.overruns[2]",
+    "core.overruns[30]",
+    "core.overruns[31]",
+    "core.overruns[3]",
+    "core.overruns[4]",
+    "core.overruns[5]",
+    "core.overruns[6]",
+    "core.overruns[7]",
+    "core.overruns[8]",
+    "core.overruns[9]",
+    "core.pattern[0]",
+    "core.pattern[1]",
+    "core.pattern[2]",
+    "core.phy_tx",
+    "core.remote_echo",
+    "core.running",
+    "core.rx.bit_index[0]",
+    "core.rx.bit_index[1]",
+    "core.rx.bit_index[2]",
+    "core.rx.bit_index[3]",
+    "core.rx.busy",
+    "core.rx.frame_error",
+    "core.rx.ones[0]",
+    "core.rx.ones[1]",
+    "core.rx.phase[0]",
+    "core.rx.phase[1]",
+    "core.rx.phase[2]",
+    "core.rx.phase[3]",
+    "core.rx.rx_meta",
+    "core.rx.rx_sync",
+    "core.rx.valid",
+    "core.rx_ready",
+    "core.rx_sequence[0]",
+    "core.rx_sequence[1]",
+    "core.rx_sequence[2]",
+    "core.rx_sequence[3]",
+    "core.rx_sequence[4]",
+    "core.rx_sequence[5]",
+    "core.rx_sequence[6]",
+    "core.rx_sequence[7]",
+    "core.sck_old",
+    "core.sck_pipe[0]",
+    "core.sck_pipe[1]",
+    "core.sent_bytes[0]",
+    "core.sent_bytes[1]",
+    "core.sent_bytes[2]",
+    "core.snapshot_valid",
+    "core.spi_count[0]",
+    "core.spi_count[1]",
+    "core.spi_count[2]",
+    "core.spi_count[3]",
+    "core.spi_count[4]",
+    "core.spi_shift[6]",
+    "core.timeout_seen",
+    "core.tx.bit_index[0]",
+    "core.tx.bit_index[1]",
+    "core.tx.bit_index[2]",
+    "core.tx.bit_index[3]",
+    "core.tx.busy",
+    "core.tx.data[0]",
+    "core.tx.data[1]",
+    "core.tx.data[2]",
+    "core.tx.data[3]",
+    "core.tx.data[4]",
+    "core.tx.data[5]",
+    "core.tx.data[6]",
+    "core.tx.data[7]",
+    "core.tx.phase[0]",
+    "core.tx.phase[1]",
+    "core.tx.phase[2]",
+    "core.tx.phase[3]",
+    "core.tx.start",
+    "core.tx_sequence[0]",
+    "core.tx_sequence[1]",
+    "core.tx_sequence[2]",
+    "core.tx_sequence[3]",
+    "core.tx_sequence[4]",
+    "core.tx_sequence[5]",
+    "core.tx_sequence[6]",
+    "core.tx_sequence[7]",
+    "core.wait_ticks[0]",
+    "core.wait_ticks[1]",
+    "core.wait_ticks[2]",
+    "core.wait_ticks[3]",
+    "core.wait_ticks[4]",
+    "core.wait_ticks[5]",
+    "core.wait_ticks[6]",
+    "core.wait_ticks[7]",
+    "core.wait_ticks[8]",
+    "core.wait_ticks[9]"
+  ],
+  "flip_flops": [
+    {
+      "instance": "_12564_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "boost",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12782_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12783_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12784_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12785_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12786_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12787_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12788_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12789_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_actual[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12810_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12811_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12812_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12813_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12814_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12815_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12816_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12817_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bad_expected[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12573_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.baud_div[0]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12567_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[10]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12568_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[11]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12569_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[12]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12570_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[13]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12571_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[14]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12572_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[15]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12574_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[1]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12575_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[2]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12576_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[3]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12577_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[4]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12578_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[5]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12579_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[6]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12580_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[7]",
+      "clock_net": "_06169_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12565_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[8]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12566_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.baud_div[9]",
+      "clock_net": "_06170_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12722_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.bist_state[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12723_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bist_state[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12724_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bist_state[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12725_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bist_state[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12662_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_address[0]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12663_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_address[1]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12664_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_address[2]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12665_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_address[3]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12666_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_address[4]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12667_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_address[5]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12668_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_address[6]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12669_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[0]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12670_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[1]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12671_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[2]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12672_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[3]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12673_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[4]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12674_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[5]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12675_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[6]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12676_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_data[7]",
+      "clock_net": "_06175_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12741_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_rd",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12818_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.bus_wr",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12964_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12974_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[10]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12975_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[11]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12976_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[12]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12977_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[13]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12978_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[14]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12979_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[15]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12980_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[16]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12981_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[17]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12982_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[18]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12983_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[19]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12965_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12984_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[20]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12985_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[21]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12986_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[22]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12987_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[23]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12988_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[24]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12989_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[25]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12990_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[26]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12991_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[27]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12992_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[28]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12993_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[29]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12966_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12994_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[30]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12995_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[31]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12967_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12968_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12969_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12970_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12971_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12972_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12973_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.checked_bytes[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12633_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.command_error",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12770_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.cs_pipe[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12771_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.cs_pipe[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12852_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12862_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[10]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12863_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[11]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12864_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[12]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12865_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[13]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12866_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[14]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12867_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[15]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12853_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12854_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12855_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12856_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12857_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12858_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12859_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12860_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12861_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.div_count[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12999_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.done",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12900_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12910_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[10]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12911_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[11]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12912_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[12]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12913_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[13]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12914_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[14]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12915_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[15]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12916_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[16]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12917_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[17]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12918_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[18]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12919_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[19]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12901_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12920_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[20]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12921_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[21]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12922_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[22]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12923_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[23]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12924_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[24]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12925_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[25]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12926_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[26]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12927_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[27]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12928_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[28]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12929_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[29]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12902_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12930_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[30]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12931_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[31]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12903_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12904_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12905_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12906_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12907_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12908_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12909_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bits[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12932_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12942_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[10]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12943_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[11]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12944_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[12]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12945_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[13]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12946_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[14]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12947_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[15]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12948_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[16]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12949_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[17]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12950_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[18]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12951_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[19]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12933_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12952_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[20]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12953_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[21]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12954_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[22]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12955_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[23]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12956_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[24]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12957_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[25]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12958_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[26]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12959_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[27]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12960_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[28]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12961_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[29]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12934_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12962_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[30]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12963_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[31]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12935_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12936_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12937_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12938_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12939_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12940_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12941_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.error_bytes[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12998_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.fail",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12868_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12878_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[10]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12879_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[11]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12880_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[12]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12881_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[13]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12882_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[14]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12883_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[15]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12884_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[16]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12885_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[17]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12886_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[18]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12887_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[19]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12869_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12888_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[20]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12889_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[21]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12890_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[22]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12891_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[23]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12892_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[24]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12893_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[25]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12894_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[26]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12895_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[27]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12896_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[28]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12897_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[29]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12870_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12898_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[30]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12899_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[31]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12871_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12872_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12873_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12874_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12875_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12876_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12877_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.framing_errors[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12764_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.gap_ticks[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12765_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.gap_ticks[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12766_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.gap_ticks[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12767_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.gap_ticks[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12768_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.gap_ticks[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12769_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.gap_ticks[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12790_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12800_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[10]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12801_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[11]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12802_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[12]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12803_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[13]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12804_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[14]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12805_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[15]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12806_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[16]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12807_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[17]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12808_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[18]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12809_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[19]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12791_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12792_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12793_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12794_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12795_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12796_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12797_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12798_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12799_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.heartbeat[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12732_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.incoming_address[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12639_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.incoming_address[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12640_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.incoming_address[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12641_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.incoming_address[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12642_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.incoming_address[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12643_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.incoming_address[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12644_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.incoming_address[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12731_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.mosi_pipe[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12997_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overflow",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12820_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12830_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[10]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12831_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[11]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12832_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[12]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12833_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[13]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12834_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[14]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12835_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[15]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12836_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[16]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12837_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[17]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12838_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[18]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12839_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[19]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12821_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12840_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[20]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12841_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[21]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12842_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[22]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12843_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[23]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12844_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[24]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12845_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[25]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12846_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[26]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12847_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[27]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12848_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[28]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12849_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[29]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12822_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12850_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[30]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12851_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[31]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12823_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12824_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12825_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12826_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12827_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12828_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12829_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.overruns[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12582_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.pattern[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12583_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.pattern[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12584_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.pattern[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12721_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.phy_tx",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12581_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.remote_echo",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_13000_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.running",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12690_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.bit_index[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12691_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.bit_index[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12692_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.bit_index[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12693_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.bit_index[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12685_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.busy",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12677_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[0]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12678_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[1]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12679_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[2]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12680_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[3]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12681_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[4]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12682_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[5]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12683_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[6]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12684_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.data[7]",
+      "clock_net": "_06174_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12728_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.frame_error",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12694_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.ones[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12695_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.ones[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12686_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.phase[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12687_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.phase[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12688_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.phase[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12689_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.phase[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12726_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.rx.rx_meta",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12729_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.rx.rx_sync",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12696_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[0]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12697_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[1]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12698_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[2]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12699_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[3]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12700_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[4]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12701_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[5]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12702_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[6]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12703_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.shift[7]",
+      "clock_net": "_06173_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12727_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx.valid",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12996_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_ready",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12593_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[0]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12594_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[1]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12595_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[2]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12596_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[3]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12597_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[4]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12598_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[5]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12599_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[6]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12600_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_register[7]",
+      "clock_net": "_06167_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12748_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.rx_sequence[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12749_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_sequence[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12750_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.rx_sequence[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12751_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_sequence[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12752_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_sequence[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12753_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.rx_sequence[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12754_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.rx_sequence[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12755_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.rx_sequence[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12730_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.sck_old",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12746_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.sck_pipe[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12747_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.sck_pipe[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12743_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.sent_bytes[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12744_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.sent_bytes[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12745_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.sent_bytes[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12403_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[0]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12413_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[10]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12414_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[11]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12415_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[12]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12416_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[13]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12417_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[14]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12418_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[15]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12419_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[16]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12420_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[17]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12421_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[18]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12422_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[19]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12404_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[1]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12423_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[20]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12424_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[21]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12425_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[22]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12426_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[23]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12427_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[24]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12428_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[25]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12429_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[26]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12430_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[27]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12431_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[28]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12432_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[29]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12405_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[2]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12433_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[30]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12434_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[31]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12406_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[3]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12407_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[4]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12408_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[5]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12409_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[6]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12410_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[7]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12411_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[8]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12412_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_bytes[9]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12467_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[0]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12477_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[10]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12478_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[11]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12479_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[12]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12480_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[13]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12481_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[14]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12482_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[15]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12483_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[16]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12484_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[17]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12485_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[18]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12486_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[19]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12468_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[1]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12487_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[20]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12488_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[21]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12489_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[22]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12490_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[23]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12491_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[24]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12492_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[25]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12493_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[26]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12494_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[27]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12495_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[28]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12496_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[29]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12469_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[2]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12497_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[30]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12498_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[31]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12470_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[3]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12471_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[4]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12472_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[5]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12473_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[6]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12474_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[7]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12475_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[8]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12476_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bits[9]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12435_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[0]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12445_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[10]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12446_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[11]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12447_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[12]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12448_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[13]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12449_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[14]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12450_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[15]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12451_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[16]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12452_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[17]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12453_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[18]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12454_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[19]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12436_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[1]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12455_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[20]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12456_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[21]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12457_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[22]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12458_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[23]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12459_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[24]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12460_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[25]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12461_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[26]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12462_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[27]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12463_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[28]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12464_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[29]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12437_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[2]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12465_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[30]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12466_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[31]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12438_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[3]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12439_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[4]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12440_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[5]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12441_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[6]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12442_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[7]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12443_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[8]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12444_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_error_bytes[9]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12499_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[0]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12509_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[10]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12510_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[11]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12511_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[12]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12512_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[13]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12513_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[14]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12514_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[15]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12515_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[16]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12516_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[17]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12517_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[18]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12518_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[19]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12500_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[1]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12519_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[20]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12520_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[21]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12521_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[22]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12522_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[23]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12523_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[24]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12524_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[25]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12525_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[26]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12526_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[27]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12527_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[28]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12528_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[29]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12501_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[2]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12529_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[30]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12530_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[31]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12502_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[3]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12503_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[4]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12504_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[5]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12505_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[6]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12506_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[7]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12507_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[8]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12508_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_framing[9]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12531_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[0]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12541_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[10]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12542_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[11]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12543_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[12]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12544_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[13]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12545_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[14]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12546_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[15]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12547_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[16]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12548_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[17]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12549_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[18]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12550_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[19]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12532_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[1]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12551_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[20]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12552_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[21]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12553_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[22]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12554_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[23]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12555_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[24]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12556_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[25]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12557_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[26]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12558_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[27]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12559_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[28]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12560_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[29]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12533_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[2]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12561_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[30]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12562_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[31]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12534_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[3]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12535_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[4]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12536_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[5]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12537_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[6]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12538_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[7]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12539_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[8]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12540_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_overruns[9]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12402_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffq_1",
+      "q_net": "core.snap_timeouts[0]",
+      "clock_net": "_06171_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12563_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.snapshot_valid",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12654_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_address[0]",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12655_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_address[1]",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12656_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_address[2]",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12657_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_address[3]",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12658_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_address[4]",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12659_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_address[5]",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12660_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_address[6]",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12634_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_count[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12635_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_count[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12636_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_count[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12637_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_count[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12638_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_count[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12646_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[0]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12647_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[1]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12648_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[2]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12649_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[3]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12650_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[4]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12651_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[5]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12652_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[6]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12653_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_reply[7]",
+      "clock_net": "_06177_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12645_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_shift[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12661_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.spi_write",
+      "clock_net": "_06176_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12625_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[0]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12619_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[10]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12620_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[11]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12621_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[12]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12622_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[13]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12623_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[14]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12624_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[15]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12609_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[16]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12610_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[17]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12611_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[18]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12612_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[19]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12626_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[1]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12613_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[20]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12614_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[21]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12615_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[22]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12616_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[23]",
+      "clock_net": "_06165_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12601_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[24]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12602_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[25]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12603_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[26]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12604_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[27]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12605_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[28]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12606_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[29]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12627_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[2]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12607_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[30]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12608_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[31]",
+      "clock_net": "_06166_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12628_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[3]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12629_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[4]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12630_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.target_count[5]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12631_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[6]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12632_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[7]",
+      "clock_net": "_06163_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12617_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[8]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12618_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.target_count[9]",
+      "clock_net": "_06164_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12819_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.timeout_seen",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12709_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.bit_index[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12710_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.bit_index[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12711_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.bit_index[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12712_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.bit_index[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12704_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.busy",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12733_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12734_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12735_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12736_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12737_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12738_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12739_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12740_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.data[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12713_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[1]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12714_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[2]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12715_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[3]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12716_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[4]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12717_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[5]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12718_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[6]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12719_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[7]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12720_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx.frame[8]",
+      "clock_net": "_06172_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12705_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.phase[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12706_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.phase[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12707_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.phase[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12708_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.phase[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12742_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx.start",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12585_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_register[0]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12586_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_register[1]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12587_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_register[2]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12588_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_register[3]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12589_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_register[4]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12590_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_register[5]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12591_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_register[6]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12592_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_register[7]",
+      "clock_net": "_06168_",
+      "primary_clock": false
+    },
+    {
+      "instance": "_12756_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_sequence[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12757_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_sequence[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12758_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_sequence[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12759_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_sequence[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12760_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_sequence[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12761_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_sequence[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12762_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.tx_sequence[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12763_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1",
+      "q_net": "core.tx_sequence[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12772_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[0]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12773_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[1]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12774_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[2]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12775_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[3]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12776_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[4]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12777_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[5]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12778_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[6]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12779_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[7]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12780_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[8]",
+      "clock_net": "clk",
+      "primary_clock": true
+    },
+    {
+      "instance": "_12781_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1",
+      "q_net": "core.wait_ticks[9]",
+      "clock_net": "clk",
+      "primary_clock": true
+    }
+  ],
+  "functional_clock_gates": [
+    {
+      "instance": "_12387_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00020_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06163_",
+      "consumer_q_nets": [
+        "core.target_count[0]",
+        "core.target_count[1]",
+        "core.target_count[2]",
+        "core.target_count[3]",
+        "core.target_count[4]",
+        "core.target_count[5]",
+        "core.target_count[6]",
+        "core.target_count[7]"
+      ]
+    },
+    {
+      "instance": "_12388_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00021_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06164_",
+      "consumer_q_nets": [
+        "core.target_count[10]",
+        "core.target_count[11]",
+        "core.target_count[12]",
+        "core.target_count[13]",
+        "core.target_count[14]",
+        "core.target_count[15]",
+        "core.target_count[8]",
+        "core.target_count[9]"
+      ]
+    },
+    {
+      "instance": "_12389_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00022_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06165_",
+      "consumer_q_nets": [
+        "core.target_count[16]",
+        "core.target_count[17]",
+        "core.target_count[18]",
+        "core.target_count[19]",
+        "core.target_count[20]",
+        "core.target_count[21]",
+        "core.target_count[22]",
+        "core.target_count[23]"
+      ]
+    },
+    {
+      "instance": "_12390_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00023_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06166_",
+      "consumer_q_nets": [
+        "core.target_count[24]",
+        "core.target_count[25]",
+        "core.target_count[26]",
+        "core.target_count[27]",
+        "core.target_count[28]",
+        "core.target_count[29]",
+        "core.target_count[30]",
+        "core.target_count[31]"
+      ]
+    },
+    {
+      "instance": "_12391_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00272_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06167_",
+      "consumer_q_nets": [
+        "core.rx_register[0]",
+        "core.rx_register[1]",
+        "core.rx_register[2]",
+        "core.rx_register[3]",
+        "core.rx_register[4]",
+        "core.rx_register[5]",
+        "core.rx_register[6]",
+        "core.rx_register[7]"
+      ]
+    },
+    {
+      "instance": "_12392_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00024_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06168_",
+      "consumer_q_nets": [
+        "core.tx_register[0]",
+        "core.tx_register[1]",
+        "core.tx_register[2]",
+        "core.tx_register[3]",
+        "core.tx_register[4]",
+        "core.tx_register[5]",
+        "core.tx_register[6]",
+        "core.tx_register[7]"
+      ]
+    },
+    {
+      "instance": "_12393_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00027_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06169_",
+      "consumer_q_nets": [
+        "core.baud_div[0]",
+        "core.baud_div[1]",
+        "core.baud_div[2]",
+        "core.baud_div[3]",
+        "core.baud_div[4]",
+        "core.baud_div[5]",
+        "core.baud_div[6]",
+        "core.baud_div[7]"
+      ]
+    },
+    {
+      "instance": "_12394_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00028_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06170_",
+      "consumer_q_nets": [
+        "core.baud_div[10]",
+        "core.baud_div[11]",
+        "core.baud_div[12]",
+        "core.baud_div[13]",
+        "core.baud_div[14]",
+        "core.baud_div[15]",
+        "core.baud_div[8]",
+        "core.baud_div[9]"
+      ]
+    },
+    {
+      "instance": "_12395_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00273_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06171_",
+      "consumer_q_nets": [
+        "core.snap_bytes[0]",
+        "core.snap_bytes[10]",
+        "core.snap_bytes[11]",
+        "core.snap_bytes[12]",
+        "core.snap_bytes[13]",
+        "core.snap_bytes[14]",
+        "core.snap_bytes[15]",
+        "core.snap_bytes[16]",
+        "core.snap_bytes[17]",
+        "core.snap_bytes[18]",
+        "core.snap_bytes[19]",
+        "core.snap_bytes[1]",
+        "core.snap_bytes[20]",
+        "core.snap_bytes[21]",
+        "core.snap_bytes[22]",
+        "core.snap_bytes[23]",
+        "core.snap_bytes[24]",
+        "core.snap_bytes[25]",
+        "core.snap_bytes[26]",
+        "core.snap_bytes[27]",
+        "core.snap_bytes[28]",
+        "core.snap_bytes[29]",
+        "core.snap_bytes[2]",
+        "core.snap_bytes[30]",
+        "core.snap_bytes[31]",
+        "core.snap_bytes[3]",
+        "core.snap_bytes[4]",
+        "core.snap_bytes[5]",
+        "core.snap_bytes[6]",
+        "core.snap_bytes[7]",
+        "core.snap_bytes[8]",
+        "core.snap_bytes[9]",
+        "core.snap_error_bits[0]",
+        "core.snap_error_bits[10]",
+        "core.snap_error_bits[11]",
+        "core.snap_error_bits[12]",
+        "core.snap_error_bits[13]",
+        "core.snap_error_bits[14]",
+        "core.snap_error_bits[15]",
+        "core.snap_error_bits[16]",
+        "core.snap_error_bits[17]",
+        "core.snap_error_bits[18]",
+        "core.snap_error_bits[19]",
+        "core.snap_error_bits[1]",
+        "core.snap_error_bits[20]",
+        "core.snap_error_bits[21]",
+        "core.snap_error_bits[22]",
+        "core.snap_error_bits[23]",
+        "core.snap_error_bits[24]",
+        "core.snap_error_bits[25]",
+        "core.snap_error_bits[26]",
+        "core.snap_error_bits[27]",
+        "core.snap_error_bits[28]",
+        "core.snap_error_bits[29]",
+        "core.snap_error_bits[2]",
+        "core.snap_error_bits[30]",
+        "core.snap_error_bits[31]",
+        "core.snap_error_bits[3]",
+        "core.snap_error_bits[4]",
+        "core.snap_error_bits[5]",
+        "core.snap_error_bits[6]",
+        "core.snap_error_bits[7]",
+        "core.snap_error_bits[8]",
+        "core.snap_error_bits[9]",
+        "core.snap_error_bytes[0]",
+        "core.snap_error_bytes[10]",
+        "core.snap_error_bytes[11]",
+        "core.snap_error_bytes[12]",
+        "core.snap_error_bytes[13]",
+        "core.snap_error_bytes[14]",
+        "core.snap_error_bytes[15]",
+        "core.snap_error_bytes[16]",
+        "core.snap_error_bytes[17]",
+        "core.snap_error_bytes[18]",
+        "core.snap_error_bytes[19]",
+        "core.snap_error_bytes[1]",
+        "core.snap_error_bytes[20]",
+        "core.snap_error_bytes[21]",
+        "core.snap_error_bytes[22]",
+        "core.snap_error_bytes[23]",
+        "core.snap_error_bytes[24]",
+        "core.snap_error_bytes[25]",
+        "core.snap_error_bytes[26]",
+        "core.snap_error_bytes[27]",
+        "core.snap_error_bytes[28]",
+        "core.snap_error_bytes[29]",
+        "core.snap_error_bytes[2]",
+        "core.snap_error_bytes[30]",
+        "core.snap_error_bytes[31]",
+        "core.snap_error_bytes[3]",
+        "core.snap_error_bytes[4]",
+        "core.snap_error_bytes[5]",
+        "core.snap_error_bytes[6]",
+        "core.snap_error_bytes[7]",
+        "core.snap_error_bytes[8]",
+        "core.snap_error_bytes[9]",
+        "core.snap_framing[0]",
+        "core.snap_framing[10]",
+        "core.snap_framing[11]",
+        "core.snap_framing[12]",
+        "core.snap_framing[13]",
+        "core.snap_framing[14]",
+        "core.snap_framing[15]",
+        "core.snap_framing[16]",
+        "core.snap_framing[17]",
+        "core.snap_framing[18]",
+        "core.snap_framing[19]",
+        "core.snap_framing[1]",
+        "core.snap_framing[20]",
+        "core.snap_framing[21]",
+        "core.snap_framing[22]",
+        "core.snap_framing[23]",
+        "core.snap_framing[24]",
+        "core.snap_framing[25]",
+        "core.snap_framing[26]",
+        "core.snap_framing[27]",
+        "core.snap_framing[28]",
+        "core.snap_framing[29]",
+        "core.snap_framing[2]",
+        "core.snap_framing[30]",
+        "core.snap_framing[31]",
+        "core.snap_framing[3]",
+        "core.snap_framing[4]",
+        "core.snap_framing[5]",
+        "core.snap_framing[6]",
+        "core.snap_framing[7]",
+        "core.snap_framing[8]",
+        "core.snap_framing[9]",
+        "core.snap_overruns[0]",
+        "core.snap_overruns[10]",
+        "core.snap_overruns[11]",
+        "core.snap_overruns[12]",
+        "core.snap_overruns[13]",
+        "core.snap_overruns[14]",
+        "core.snap_overruns[15]",
+        "core.snap_overruns[16]",
+        "core.snap_overruns[17]",
+        "core.snap_overruns[18]",
+        "core.snap_overruns[19]",
+        "core.snap_overruns[1]",
+        "core.snap_overruns[20]",
+        "core.snap_overruns[21]",
+        "core.snap_overruns[22]",
+        "core.snap_overruns[23]",
+        "core.snap_overruns[24]",
+        "core.snap_overruns[25]",
+        "core.snap_overruns[26]",
+        "core.snap_overruns[27]",
+        "core.snap_overruns[28]",
+        "core.snap_overruns[29]",
+        "core.snap_overruns[2]",
+        "core.snap_overruns[30]",
+        "core.snap_overruns[31]",
+        "core.snap_overruns[3]",
+        "core.snap_overruns[4]",
+        "core.snap_overruns[5]",
+        "core.snap_overruns[6]",
+        "core.snap_overruns[7]",
+        "core.snap_overruns[8]",
+        "core.snap_overruns[9]",
+        "core.snap_timeouts[0]"
+      ]
+    },
+    {
+      "instance": "_12396_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00007_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06172_",
+      "consumer_q_nets": [
+        "core.tx.frame[1]",
+        "core.tx.frame[2]",
+        "core.tx.frame[3]",
+        "core.tx.frame[4]",
+        "core.tx.frame[5]",
+        "core.tx.frame[6]",
+        "core.tx.frame[7]",
+        "core.tx.frame[8]"
+      ]
+    },
+    {
+      "instance": "_12397_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00010_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06173_",
+      "consumer_q_nets": [
+        "core.rx.shift[0]",
+        "core.rx.shift[1]",
+        "core.rx.shift[2]",
+        "core.rx.shift[3]",
+        "core.rx.shift[4]",
+        "core.rx.shift[5]",
+        "core.rx.shift[6]",
+        "core.rx.shift[7]"
+      ]
+    },
+    {
+      "instance": "_12398_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00014_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06174_",
+      "consumer_q_nets": [
+        "core.rx.data[0]",
+        "core.rx.data[1]",
+        "core.rx.data[2]",
+        "core.rx.data[3]",
+        "core.rx.data[4]",
+        "core.rx.data[5]",
+        "core.rx.data[6]",
+        "core.rx.data[7]"
+      ]
+    },
+    {
+      "instance": "_12399_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00015_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06175_",
+      "consumer_q_nets": [
+        "core.bus_address[0]",
+        "core.bus_address[1]",
+        "core.bus_address[2]",
+        "core.bus_address[3]",
+        "core.bus_address[4]",
+        "core.bus_address[5]",
+        "core.bus_address[6]",
+        "core.bus_data[0]",
+        "core.bus_data[1]",
+        "core.bus_data[2]",
+        "core.bus_data[3]",
+        "core.bus_data[4]",
+        "core.bus_data[5]",
+        "core.bus_data[6]",
+        "core.bus_data[7]"
+      ]
+    },
+    {
+      "instance": "_12400_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00016_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06176_",
+      "consumer_q_nets": [
+        "core.spi_address[0]",
+        "core.spi_address[1]",
+        "core.spi_address[2]",
+        "core.spi_address[3]",
+        "core.spi_address[4]",
+        "core.spi_address[5]",
+        "core.spi_address[6]",
+        "core.spi_write"
+      ]
+    },
+    {
+      "instance": "_12401_",
+      "type": "gf180mcu_fd_sc_mcu7t5v0__icgtp_1",
+      "clock_net": "clk",
+      "enable_net": "_00017_",
+      "test_enable_net": "1'b0",
+      "q_net": "_06177_",
+      "consumer_q_nets": [
+        "core.spi_reply[0]",
+        "core.spi_reply[1]",
+        "core.spi_reply[2]",
+        "core.spi_reply[3]",
+        "core.spi_reply[4]",
+        "core.spi_reply[5]",
+        "core.spi_reply[6]",
+        "core.spi_reply[7]"
+      ]
+    }
+  ]
+}

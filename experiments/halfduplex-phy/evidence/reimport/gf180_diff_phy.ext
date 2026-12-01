@@ -1,0 +1,233 @@
+timestamp 1795895835
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use pfet_03v3_w10_l0p28 xi0_xp 1 0 1000 0 1 6000
+use nfet_03v3_w4_l0p28 xi0_xn 1 0 1000 0 1 3000
+use pfet_03v3_w10_l0p28 xi1_xp 1 0 1840 0 1 6000
+use nfet_03v3_w4_l0p28 xi1_xn 1 0 1840 0 1 3000
+use pfet_03v3_w10_l0p28 xib_xp 1 0 2680 0 1 6000
+use nfet_03v3_w4_l0p28 xib_xn 1 0 2680 0 1 3000
+use pfet_03v3_w10_l0p28 xis_xp 1 0 3520 0 1 6000
+use nfet_03v3_w4_l0p28 xis_xn 1 0 3520 0 1 3000
+use pfet_03v3_w10_l0p28 xbuf_xp 1 0 4360 0 1 6000
+use nfet_03v3_w4_l0p28 xbuf_xn 1 0 4360 0 1 3000
+use pfet_03v3_w10_l0p28 xout_xp 1 0 5200 0 1 6000
+use nfet_03v3_w4_l0p28 xout_xn 1 0 5200 0 1 3000
+use pfet_03v3_w10_l0p28 xie_xp 1 0 6040 0 1 6000
+use nfet_03v3_w4_l0p28 xie_xn 1 0 6040 0 1 3000
+use nfet_03v3_w12_l0p28 xtp_xn 1 0 6880 0 1 4900
+use pfet_03v3_w24_l0p28 xtp_xp 1 0 7680 0 1 4900
+use nfet_03v3_w12_l0p28 xtn_xn 1 0 8480 0 1 4900
+use pfet_03v3_w24_l0p28 xtn_xp 1 0 9280 0 1 4900
+use nfet_03v3_w12_l0p28 xoe_p_xn 1 0 10080 0 1 4900
+use pfet_03v3_w24_l0p28 xoe_p_xp 1 0 10880 0 1 4900
+use nfet_03v3_w12_l0p28 xoe_n_xn 1 0 11680 0 1 4900
+use pfet_03v3_w24_l0p28 xoe_n_xp 1 0 12480 0 1 4900
+use nfet_03v3_w24_l1 xn1 1 0 13280 0 1 4900
+use nfet_03v3_w24_l1 xn2 1 0 14080 0 1 4900
+use pfet_03v3_w12_l1 xp1 1 0 14880 0 1 4900
+use ppolyf_u_1k_w1_l32 xrp 1 0 15680 0 1 4900
+use pfet_03v3_w12_l1 xp2 1 0 16480 0 1 4900
+use ppolyf_u_1k_w1_l32 xrn 1 0 17280 0 1 4900
+use ppolyf_u_1k_w1_l1 xrbp 1 0 18080 0 1 4900
+use ppolyf_u_1k_w1_l1 xrbn 1 0 18880 0 1 4900
+use ppolyf_u_1k_w1_l20 xrc1 1 0 19680 0 1 4900
+use ppolyf_u_1k_w1_l20 xrc2 1 0 20480 0 1 4900
+use ppolyf_u_1k_w1_l32 xrp2 1 0 21280 0 1 4900
+use ppolyf_u_1k_w1_l32 xrn2 1 0 22080 0 1 4900
+use ppolyf_u_1k_w1_l20 xrt 1 0 22880 0 1 4900
+use ppolyf_u_1k_w1_l32 xid_pu 1 0 23680 0 1 4900
+use ppolyf_u_1k_w1_l33 xid_pd 1 0 24480 0 1 4900
+use ppolyf_u_1k_w1_l33 xid_nu 1 0 25280 0 1 4900
+use ppolyf_u_1k_w1_l32 xid_nd 1 0 26080 0 1 4900
+port "VGND" 8 26800 12940 27200 13060 m3
+port "dout" 6 26800 10540 27200 10660 m3
+port "tx_en" 3 26800 11940 27200 12060 m3
+port "boost" 2 26800 9140 27200 9260 m3
+port "din" 1 26800 10140 27200 10260 m3
+port "busn" 5 26800 9540 27200 9660 m3
+port "VDPWR" 7 26800 12740 27200 12860 m3
+port "busp" 4 26800 9740 27200 9860 m3
+node "m1_11532_4860#" 58 0 11532 4860 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 56000 2200 612640 16116 6508800 108960 974400 16480 0 0
+node "m1_9932_4860#" 58 0 9932 4860 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 56000 2200 596640 15716 6508800 108960 974400 16480 0 0
+node "VGND" 282 0 26800 12940 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 304640 13536 15272320 387728 6508800 108960 974400 16480 0 0
+node "dout" 51 0 26800 10540 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 19200 800 278400 7120 6508800 108960 974400 16480 0 0
+node "m1_13088_4860#" 64 0 13088 4860 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25600 1280 1108480 28352 6508800 108960 974400 16480 0 0
+node "m1_13392_4860#" 55 0 13392 4860 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 27200 1160 450080 11732 6508800 108960 974400 16480 0 0
+node "m1_18040_4674#" 62 0 18040 4674 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 57600 2080 923840 23736 6508800 108960 974400 16480 0 0
+node "tx_en" 71 0 26800 11940 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25600 1280 1622400 41040 6508800 108960 974400 16480 0 0
+node "m1_4172_2960#" 61 0 4172 2960 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 32000 1440 899200 22800 6508800 108960 974400 16480 0 0
+node "m1_3332_2960#" 61 0 3332 2960 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 32000 1440 883200 22400 6508800 108960 974400 16480 0 0
+node "m1_3480_3480#" 61 0 3480 3480 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25600 1280 905600 23120 6508800 108960 974400 16480 0 0
+node "boost" 62 0 26800 9140 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25600 1280 950400 24240 6508800 108960 974400 16480 0 0
+node "din" 55 0 26800 10140 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12800 640 540800 13680 6508800 108960 974400 16480 0 0
+node "m1_5852_2960#" 63 0 5852 2960 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 32000 1440 1024000 26080 6508800 108960 974400 16480 0 0
+node "m1_2492_2960#" 58 0 2492 2960 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 32000 1440 704000 18080 6508800 108960 974400 16480 0 0
+node "busn" 67 0 26800 9540 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48000 2000 1275200 32680 6508800 108960 974400 16480 0 0
+node "m1_8548_4860#" 66 0 8548 4860 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 27200 1160 1266080 32132 6508800 108960 974400 16480 0 0
+node "m1_6948_4860#" 65 0 6948 4860 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 27200 1160 1218080 30932 6508800 108960 974400 16480 0 0
+node "m1_812_2960#" 74 0 812 2960 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 59200 2600 1733280 44132 6508800 108960 974400 16480 0 0
+node "m1_1652_2960#" 64 0 1652 2960 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 46400 1960 1048480 26852 6508800 108960 974400 16480 0 0
+node "VDPWR" 231 0 26800 12740 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 219840 9496 12100640 306516 6508800 108960 974400 16480 0 0
+node "busp" 67 0 26800 9740 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48000 2000 1259200 32280 6508800 108960 974400 16480 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xrbp/P" "xoe_p_xp/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xoe_p_xp/D" "xoe_p_xn/D"
+merge "xoe_p_xn/D" "xrp2/N"
+merge "xrp2/N" "xrp/N"
+merge "xrp/N" "m1_9932_4860#"
+merge "xrbn/B" "xrbp/B" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xrbp/B" "xie_xp/VSUBS"
+merge "xie_xp/VSUBS" "xout_xp/VSUBS"
+merge "xout_xp/VSUBS" "xbuf_xp/VSUBS"
+merge "xbuf_xp/VSUBS" "xis_xp/VSUBS"
+merge "xis_xp/VSUBS" "xib_xp/VSUBS"
+merge "xib_xp/VSUBS" "xi1_xp/VSUBS"
+merge "xi1_xp/VSUBS" "xi0_xp/VSUBS"
+merge "xi0_xp/VSUBS" "xrt/N"
+merge "xrt/N" "xrt/B"
+merge "xrt/B" "xrc2/B"
+merge "xrc2/B" "xrc2/N"
+merge "xrc2/N" "xrc1/B"
+merge "xrc1/B" "xp2/VSUBS"
+merge "xp2/VSUBS" "xp1/VSUBS"
+merge "xp1/VSUBS" "xn2/B"
+merge "xn2/B" "xn1/B"
+merge "xn1/B" "xoe_n_xp/VSUBS"
+merge "xoe_n_xp/VSUBS" "xoe_n_xn/B"
+merge "xoe_n_xn/B" "xoe_p_xp/VSUBS"
+merge "xoe_p_xp/VSUBS" "xoe_p_xn/B"
+merge "xoe_p_xn/B" "xtn_xp/VSUBS"
+merge "xtn_xp/VSUBS" "xtn_xn/B"
+merge "xtn_xn/B" "xtp_xp/VSUBS"
+merge "xtp_xp/VSUBS" "xtp_xn/B"
+merge "xtp_xn/B" "xie_xn/S"
+merge "xie_xn/S" "xie_xn/B"
+merge "xie_xn/B" "xout_xn/B"
+merge "xout_xn/B" "xout_xn/S"
+merge "xout_xn/S" "xbuf_xn/B"
+merge "xbuf_xn/B" "xbuf_xn/S"
+merge "xbuf_xn/S" "xis_xn/B"
+merge "xis_xn/B" "xis_xn/S"
+merge "xis_xn/S" "xib_xn/B"
+merge "xib_xn/B" "xib_xn/S"
+merge "xib_xn/S" "xi1_xn/S"
+merge "xi1_xn/S" "xi1_xn/B"
+merge "xi1_xn/B" "xi0_xn/B"
+merge "xi0_xn/B" "xi0_xn/S"
+merge "xi0_xn/S" "xid_nd/N"
+merge "xid_nd/N" "xid_pd/N"
+merge "xid_pd/N" "VGND"
+merge "VGND" "xid_nd/B"
+merge "xid_nd/B" "xid_nu/B"
+merge "xid_nu/B" "xid_pd/B"
+merge "xid_pd/B" "xid_pu/B"
+merge "xid_pu/B" "xrn2/B"
+merge "xrn2/B" "xrp2/B"
+merge "xrp2/B" "xrn/B"
+merge "xrn/B" "xrp/B"
+merge "xrp/B" "VSUBS"
+merge "xid_nu/P" "xid_pu/P" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xid_pu/P" "xrc1/P"
+merge "xrc1/P" "xp2/B"
+merge "xp2/B" "xp1/B"
+merge "xp1/B" "xoe_n_xp/B"
+merge "xoe_n_xp/B" "xoe_p_xp/B"
+merge "xoe_p_xp/B" "xtn_xp/B"
+merge "xtn_xp/B" "xtp_xp/B"
+merge "xtp_xp/B" "xie_xp/B"
+merge "xie_xp/B" "xie_xp/S"
+merge "xie_xp/S" "xout_xp/B"
+merge "xout_xp/B" "xout_xp/S"
+merge "xout_xp/S" "xbuf_xp/B"
+merge "xbuf_xp/B" "xbuf_xp/S"
+merge "xbuf_xp/S" "xis_xp/B"
+merge "xis_xp/B" "xis_xp/S"
+merge "xis_xp/S" "xib_xp/B"
+merge "xib_xp/B" "xib_xp/S"
+merge "xib_xp/S" "xi1_xp/B"
+merge "xi1_xp/B" "xi1_xp/S"
+merge "xi1_xp/S" "xi0_xp/B"
+merge "xi0_xp/B" "xi0_xp/S"
+merge "xi0_xp/S" "xp2/S"
+merge "xp2/S" "xp1/S"
+merge "xp1/S" "VDPWR"
+merge "xtn_xp/G" "xtp_xp/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xtp_xp/G" "xib_xp/D"
+merge "xib_xp/D" "xib_xn/D"
+merge "xib_xn/D" "m1_2492_2960#"
+merge "xid_nd/P" "xn1/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xn1/G" "xoe_n_xp/S"
+merge "xoe_n_xp/S" "xoe_n_xn/S"
+merge "xoe_n_xn/S" "xid_nu/N"
+merge "xid_nu/N" "busn"
+merge "xrp/P" "xi1_xp/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xi1_xp/D" "xtp_xp/D"
+merge "xtp_xp/D" "xtp_xn/D"
+merge "xtp_xn/D" "xi1_xn/D"
+merge "xi1_xn/D" "m1_1652_2960#"
+merge "xrn2/P" "xtn_xp/S" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xtn_xp/S" "xtn_xn/S"
+merge "xtn_xn/S" "m1_8548_4860#"
+merge "xoe_n_xp/G" "xoe_p_xp/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xoe_p_xp/G" "xie_xp/D"
+merge "xie_xp/D" "xie_xn/D"
+merge "xie_xn/D" "m1_5852_2960#"
+merge "xrn/P" "xi1_xp/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xi1_xp/G" "xi0_xp/D"
+merge "xi0_xp/D" "xtn_xp/D"
+merge "xtn_xp/D" "xtn_xn/D"
+merge "xtn_xn/D" "xi1_xn/G"
+merge "xi1_xn/G" "xi0_xn/D"
+merge "xi0_xn/D" "m1_812_2960#"
+merge "xib_xp/G" "xtn_xn/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xtn_xn/G" "xtp_xn/G"
+merge "xtp_xn/G" "xib_xn/G"
+merge "xib_xn/G" "boost"
+merge "xp2/G" "xp1/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xp1/G" "xp1/D"
+merge "xp1/D" "xn1/D"
+merge "xn1/D" "m1_13088_4860#"
+merge "xi0_xp/G" "xi0_xn/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xi0_xn/G" "din"
+merge "xie_xp/G" "xoe_n_xn/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xoe_n_xn/G" "xoe_p_xn/G"
+merge "xoe_p_xn/G" "xie_xn/G"
+merge "xie_xn/G" "tx_en"
+merge "xrc2/P" "xrbn/N" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xrbn/N" "xrbp/N"
+merge "xrbp/N" "xrc1/N"
+merge "xrc1/N" "m1_18040_4674#"
+merge "xid_pd/P" "xn2/G" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xn2/G" "xoe_p_xp/S"
+merge "xoe_p_xp/S" "xoe_p_xn/S"
+merge "xoe_p_xn/S" "xid_pu/N"
+merge "xid_pu/N" "busp"
+merge "xrt/P" "xn2/S" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xn2/S" "xn1/S"
+merge "xn1/S" "m1_13392_4860#"
+merge "xrbn/P" "xoe_n_xp/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xoe_n_xp/D" "xoe_n_xn/D"
+merge "xoe_n_xn/D" "xrn2/N"
+merge "xrn2/N" "xrn/N"
+merge "xrn/N" "m1_11532_4860#"
+merge "xrp2/P" "xtp_xp/S" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xtp_xp/S" "xtp_xn/S"
+merge "xtp_xn/S" "m1_6948_4860#"
+merge "xout_xp/D" "xout_xn/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xout_xn/D" "dout"
+merge "xout_xp/G" "xbuf_xp/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xbuf_xp/D" "xout_xn/G"
+merge "xout_xn/G" "xbuf_xn/D"
+merge "xbuf_xn/D" "m1_4172_2960#"
+merge "xbuf_xp/G" "xis_xp/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xis_xp/D" "xbuf_xn/G"
+merge "xbuf_xn/G" "xis_xn/D"
+merge "xis_xn/D" "m1_3332_2960#"
+merge "xis_xp/G" "xp2/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "xp2/D" "xn2/D"
+merge "xn2/D" "xis_xn/G"
+merge "xis_xn/G" "m1_3480_3480#"

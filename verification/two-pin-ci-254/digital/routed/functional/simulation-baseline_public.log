@@ -1,0 +1,46 @@
+PASS 1 SPI identity and reset
+PASS 2 local shared-pair self-echo pattern=0 boost=0
+PASS 3 local shared-pair self-echo pattern=1 boost=0
+PASS 4 local shared-pair self-echo pattern=2 boost=0
+PASS 5 local shared-pair self-echo pattern=3 boost=0
+PASS 6 local shared-pair self-echo pattern=4 boost=0
+PASS 7 local shared-pair self-echo pattern=0 boost=1
+PASS 8 local shared-pair self-echo pattern=1 boost=1
+PASS 9 local shared-pair self-echo pattern=2 boost=1
+PASS 10 local shared-pair self-echo pattern=3 boost=1
+PASS 11 local shared-pair self-echo pattern=4 boost=1
+PASS 12 remote reply one-bit corruption boost=0
+PASS 13 remote reply bad framing boost=0
+PASS 14 remote shared-pair fault=1 boost=0
+PASS 15 remote shared-pair fault=2 boost=0
+PASS 16 remote shared-pair fault=3 boost=0
+PASS 17 remote shared-pair fault=5 boost=0
+PASS 18 remote reply one-bit corruption boost=1
+PASS 19 remote reply bad framing boost=1
+PASS 20 remote shared-pair fault=1 boost=1
+PASS 21 remote shared-pair fault=2 boost=1
+PASS 22 remote shared-pair fault=3 boost=1
+PASS 23 remote shared-pair fault=5 boost=1
+PASS 24 normal TX ignores local echo boost=0
+PASS 25 normal TX ignores local echo boost=1
+PASS 26 independent RX clock factor=0.98
+PASS 27 independent RX clock factor=1.00
+PASS 28 independent RX clock factor=1.02
+PASS 29 normal receive overrun
+PASS 30 zero-length cannot falsely PASS
+PASS 31 invalid divider
+PASS 32 active config guard and abort
+PASS 33 reset during transmission
+PASS 34 project deselection
+PASS 35 clear and restart
+PASS 36 all 255 PRBS bytes independently decoded at TX pins
+PASS 37 no stale PASS after boost change
+PASS 38 mid-test disconnect boost=0
+PASS 39 25 kbit/s divider boost=0
+PASS 40 mid-test disconnect boost=1
+PASS 41 25 kbit/s divider boost=1
+PASS 42 RX-busy start rejected boost=0
+PASS 43 RX-busy start rejected boost=1
+PASS 44 truncated control transaction
+ALL_PASS tests=44
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/tb.sv:203: $finish called at 596431875000 (1ps)

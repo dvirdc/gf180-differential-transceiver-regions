@@ -31,7 +31,7 @@ jobs:
           top = json.loads(Path('info.yaml').read_text())['project']['top_module']
           assert re.fullmatch(r'tt_um_[a-zA-Z0-9_]+', top), top
           manifest = json.loads(Path('PROVENANCE.json').read_text())
-          for key in ('root_artifact_sha256', 'source_sha256'):
+          for key in ('root_artifact_sha256', 'source_sha256', 'verification_sha256'):
               entries = manifest[key]
               assert isinstance(entries, dict) and entries, key
               for name, expected in entries.items():

@@ -1,49 +1,23 @@
 #!/usr/bin/env python3
-"""Test the actual region-flow synthesized netlist; no resynthesis."""
+"""Source-bound mandatory public-pin tests of actual synthesized v2 netlist."""
 from pathlib import Path
-import subprocess,json,hashlib,collections,shutil,datetime,sys
-root=Path(__file__).resolve().parents[1]
-assert len(sys.argv)==2, 'usage: test_regions_mapped.py RUN'
-run=Path(sys.argv[1]).resolve(); steps=list(run.glob('*-yosys-synthesis')); assert len(steps)==1
-step=steps[0]; out=root/'build/regions-evidence'/(run.name+'-mapped'); assert not out.exists(); out.mkdir(parents=True)
-nl=step/'tt_um_dvirdc_gf180_diff8.nl.v'
-nj=nl.with_suffix(nl.suffix+'.json')
-def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
-shutil.copy2(nl,out/'actual-synthesis.nl.v')
-shutil.copy2(nj,out/'actual-synthesis.nl.v.json')
-shutil.copy2(step/'reports/stat.json',out/'synthesis-stat.json')
-pdk=root.parent/'toolchain/pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog'
-inputs=[out/'actual-synthesis.nl.v',root/'sim/phy_behavioral.v',root/'sim/tb.sv',pdk/'primitives.v',pdk/'gf180mcu_fd_sc_mcu7t5v0.v']
-j=json.loads((out/'actual-synthesis.nl.v.json').read_text())
-m=j['modules']['tt_um_dvirdc_gf180_diff8'];cells=m['cells'];clk=m['ports']['clk']['bits']
-ics={k:c for k,c in cells.items() if '__icg' in c['type'] or 'TE' in c.get('connections',{})}
-low_bits={'0'}
-for c in cells.values():
- if c['type'].endswith('__tiel'):low_bits.update(c['connections']['ZN'])
-records=[{'name':k,'type':c['type'],'connections':c['connections'],'TE_tied_low':all(x in low_bits for x in c['connections'].get('TE',[])) and bool(c['connections'].get('TE',[]))} for k,c in ics.items()]
-ffs={k:c for k,c in cells.items() if '__dff' in c['type']}
-summary={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'Actual completed LibreLane synthesis netlist; unchanged 44-test external-pin bench, FUNCTIONAL zero-delay GF cells and behavioral PHY. No resynthesis. Not extracted timing or analog qualification.','source_sha256':sha(root/'rtl/diff8_digital.v'),'inputs_sha256':{str(p):sha(p) for p in inputs},'netlist_sha256':sha(nl),'netlist_json_sha256':sha(nj),'clock_gates':records,'clock_gate_count':len(records),'expected_clock_gate_count':16,'all_present_ICGs_TE_tied_low':all(r['TE_tied_low'] for r in records) if records else None,'clock_gate_structural_expectation_passed':len(records)==16 and all(r['TE_tied_low'] for r in records),'flip_flops':len(ffs),'flip_flops_clocked_directly_by_clk':sum(c['connections'].get('CLK')==clk for c in ffs.values())}
-assert len(ics)==16 and len(ffs)==598
-assert summary['flip_flops_clocked_directly_by_clk']==0
-high_bits={'1'}
-for c in cells.values():
- if c['type'].endswith('__tieh'):high_bits.update(c['connections']['Z'])
-always_gate=cells['balanced_always_icg']
-assert all(x in high_bits for x in always_gate['connections']['E'])
-assert all(x in low_bits for x in always_gate['connections']['TE'])
-assert sum(c['connections']['CLK']==always_gate['connections']['Q'] for c in ffs.values())==317
-summary['always_enabled_ICG_drives_exactly_317_FF']=True
-exe=out/'functional.vvp'
-cmd=['iverilog','-g2012','-DFUNCTIONAL','-s','tb','-o',str(exe),*map(str,inputs)]
-summary['compile_command']=cmd
-c=subprocess.run(cmd,capture_output=True,text=True)
-(out/'compile.log').write_text(c.stdout+c.stderr);summary['compile_returncode']=c.returncode
-if c.returncode==0:
- r=subprocess.run(['vvp',str(exe)],capture_output=True,text=True,timeout=360)
- (out/'simulation.log').write_text(r.stdout+r.stderr)
- summary.update({'simulation_returncode':r.returncode,'tests_passed':44 if r.returncode==0 and 'ALL_PASS tests=44' in r.stdout else 0})
-summary['netlist_unchanged_after_simulation']=sha(nl)==summary['netlist_sha256']
-(out/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
-print(json.dumps(summary,indent=2))
-assert summary.get('tests_passed')==44
-assert summary['netlist_unchanged_after_simulation']
+import sys,json,shutil
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
+from halfduplex_acceptance import *
+from design_contract import load_contract
+require(len(sys.argv)==2,'usage: test_regions_mapped.py RUN');run=path(sys.argv[1]);steps=list(run.glob('*-yosys-synthesis'));require(len(steps)==1,'Exactly one synthesis stage required');step=steps[0]
+contract=load_contract(ROOT/'physical/design_2pin.json');receipt=verify_synthesis_binding(step,contract)
+nl=step/'tt_um_dvirdc_gf180_diff8.nl.v';nj=nl.with_suffix('.v.json');structure=derive_structure(nj,contract)
+base=ROOT/'build/regions-evidence'/(run.name+'-mapped');out=new_attempt(base)
+pdk=ROOT.parent/'toolchain/pdk/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/verilog'
+original=[nl,nj,receipt,pdk/'primitives.v',pdk/'gf180mcu_fd_sc_mcu7t5v0.v',ROOT/'physical/design_2pin.json',ROOT/'tools/synthesize_balanced_clockgate.py']
+extra_inputs=[path(p) for p in structure['registered_serial']['catalogue_files_sha256']]+[Path(p) for p in structure['registered_serial']['library_files_sha256']]
+external_before={str(p):sha(p) for p in original+extra_inputs}
+for p in original:shutil.copy2(p,out/p.name)
+inputs=[out/nl.name,ROOT/'sim/phy_behavioral.v',out/'primitives.v',out/'gf180mcu_fd_sc_mcu7t5v0.v'];before=source_hashes()
+suites={name:run_suite(out,name,inputs,['-DFUNCTIONAL']) for name in ('baseline_public','two_node_public')}
+unchanged=before==source_hashes() and external_before=={str(p):sha(p) for p in original+extra_inputs}
+files=[ROOT/f for f in SOURCE_FILES]+[path(p) for p in structure['registered_serial']['catalogue_files_sha256']]+[p for p in out.iterdir() if p.suffix!='.vvp']
+summary={'schema_version':2,'design_id':DESIGN,'kind':'actual_mapped','run':relative(run),'simulation_inputs':[relative(p) for p in inputs],'copy_chain':[{'source':str(p),'copy':relative(out/p.name),'sha256':external_before[str(p)]} for p in original],'passed':all(x['passed'] for x in suites.values()) and unchanged,'tests':sum(x['tests'] for x in suites.values()),'tests_passed':sum(x['tests'] for x in suites.values()),'boundary_tests':0,'inventory':INVENTORY,'inventory_sha256':inventory_sha(),'source_sha256':before,'inputs_unchanged':unchanged,'input_sha256':{**before,**external_before},'files_sha256':hashes(files),'suites':suites,'netlist_sha256':sha(nl),'netlist_json_sha256':sha(nj),'design_contract_sha256':contract['_binding']['sha256'],'structural':structure,'scope':__doc__}
+(out/'summary.json').write_text(json.dumps(summary,indent=2)+'\n');(base/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+print(json.dumps({'passed':summary['passed'],'tests':summary['tests'],'output':str(out),'structural_counts':{k:v for k,v in structure.items() if k!='gate_consumers'}},indent=2));raise SystemExit(0 if summary['passed'] else 1)

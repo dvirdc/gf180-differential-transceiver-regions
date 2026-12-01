@@ -4,11 +4,11 @@
 module diff8_digital(input wire clk, rst_n, ena,
  input wire [7:0] ui_in, uio_in,
  output wire [7:0] uo_out, uio_out, uio_oe,
- input wire phy_rx, output wire phy_tx, phy_boost);
+ input wire phy_rx, output wire phy_tx, phy_boost, phy_tx_en);
  wire reset_n = rst_n & ena;
  reg [15:0] baud_div, div_count;
  wire tick16 = div_count==0;
- reg boost; reg [2:0] pattern;
+ reg boost, remote_echo; reg [2:0] pattern;
  reg [7:0] tx_register, rx_register;
  reg [31:0] target_count;
  reg running, done, fail, command_error, overflow, rx_ready;
@@ -23,7 +23,6 @@ module diff8_digital(input wire clk, rst_n, ena,
  wire [31:0] snap_bits=(|snap_bytes[31:29])?32'hffffffff:{snap_bytes[28:0],3'b000};
  reg [31:0] snap_framing,snap_timeouts,snap_overruns;
  reg snapshot_valid;
- wire capture_snapshot=bus_wr && bus_address==3 && bus_data==16;
  reg [7:0] bad_expected,bad_actual;
  reg [1:0] bist_state;
  reg [9:0] wait_ticks; reg [5:0] gap_ticks;
@@ -35,8 +34,12 @@ module diff8_digital(input wire clk, rst_n, ena,
  reg [19:0] heartbeat;
  wire passed = done && !fail && !overflow && target_count!=0 && checked_bytes==target_count;
  assign phy_boost = boost;
- diff8_uart_tx tx(.clk(clk),.reset_n(reset_n),.tick16(tick16),.start(tx_start),.data(tx_data),.serial(phy_tx),.busy(tx_busy));
- diff8_uart_rx rx(.clk(clk),.reset_n(reset_n),.tick16(tick16),.serial(phy_rx),.data(rx_data),.valid(rx_valid),.frame_error(rx_frame_error),.busy(rx_busy));
+ // The analog receiver stays attached. Suppress self-echo digitally except
+ // during local BIST; resetting its decoder also discards a partial own frame.
+ wire rx_listen = !tx_busy || (running && !remote_echo);
+ wire remote_wait = running && remote_echo && bist_state==2 && !tx_busy && !tx_start;
+ diff8_uart_tx tx(.clk(clk),.reset_n(reset_n),.tick16(tick16),.start(tx_start),.data(tx_data),.serial(phy_tx),.busy(tx_busy),.drive_en(phy_tx_en));
+ diff8_uart_rx rx(.clk(clk),.reset_n(reset_n && rx_listen),.tick16(tick16),.serial(phy_rx),.data(rx_data),.valid(rx_valid),.frame_error(rx_frame_error),.busy(rx_busy));
  function [31:0] inc32; input [31:0] x; begin inc32=(&x)?x:x+1'b1; end endfunction
  function [31:0] addsmall; input [31:0] x; input [3:0] n;
   begin addsmall=(x>32'hffffffff-{28'b0,n})?32'hffffffff:x+{28'b0,n}; end endfunction
@@ -59,13 +62,14 @@ module diff8_digital(input wire clk, rst_n, ena,
  reg sck_old; reg [4:0] spi_count; reg [6:0] spi_shift; reg [7:0] spi_reply;
  reg [6:0] spi_address; reg spi_write;
  reg bus_wr,bus_rd; reg [6:0] bus_address; reg [7:0] bus_data;
+ wire capture_snapshot=bus_wr && bus_address==3 && bus_data==16;
  wire sck_rise=sck_pipe[1] && !sck_old;
  wire sck_fall=!sck_pipe[1] && sck_old;
  wire [6:0] incoming_address={spi_shift[5:0],mosi_pipe[1]};
  function [7:0] read_register; input [6:0] address;
   begin case(address)
    0:read_register=8'hd8;
-   1:read_register=8'h01;
+   1:read_register=8'h02;
    2:read_register={7'b0,boost};
    4:read_register=tx_register;
    5:read_register=rx_register;
@@ -74,6 +78,8 @@ module diff8_digital(input wire clk, rst_n, ena,
    8:read_register=target_count[7:0]; 9:read_register=target_count[15:8];
    10:read_register=target_count[23:16]; 11:read_register=target_count[31:24];
    12:read_register=baud_div[7:0]; 13:read_register=baud_div[15:8];
+   14:read_register={7'b0,remote_echo};
+   15:read_register={5'b0,remote_wait,rx_busy,phy_tx_en};
    16:read_register=snap_bytes[7:0];17:read_register=snap_bytes[15:8];18:read_register=snap_bytes[23:16];19:read_register=snap_bytes[31:24];
    20:read_register=snap_bits[7:0];21:read_register=snap_bits[15:8];22:read_register=snap_bits[23:16];23:read_register=snap_bits[31:24];
    24:read_register=snap_error_bytes[7:0];25:read_register=snap_error_bytes[15:8];26:read_register=snap_error_bytes[23:16];27:read_register=snap_error_bytes[31:24];
@@ -114,7 +120,7 @@ module diff8_digital(input wire clk, rst_n, ena,
  end
  always @(posedge clk or negedge reset_n) begin
   if(!reset_n) begin
-   baud_div<=1;boost<=0;pattern<=0;tx_register<=8'ha5;rx_register<=0;
+   baud_div<=1;boost<=0;remote_echo<=0;pattern<=0;tx_register<=8'ha5;rx_register<=0;
    target_count<=32;running<=0;done<=0;fail<=0;command_error<=0;overflow<=0;rx_ready<=0;
    checked_bytes<=0;error_bytes<=0;error_bits<=0;framing_errors<=0;timeout_seen<=1'b0;overruns<=0;
    bad_expected<=0;bad_actual<=0;bist_state<=0;wait_ticks<=0;gap_ticks<=0;
@@ -136,7 +142,7 @@ module diff8_digital(input wire clk, rst_n, ena,
     else case(bist_state)
      1:if(!tx_busy && !tx_start) begin
       tx_data<=pattern_byte(pattern,sent_bytes[2:0],tx_sequence,tx_register);tx_start<=1;
-      tx_sequence<=lfsr_next(tx_sequence);sent_bytes<=sent_bytes+3'd1;wait_ticks<=0;bist_state<=2;
+      tx_sequence<=lfsr_next(tx_sequence);sent_bytes<=sent_bytes+3'd1;wait_ticks<=0;gap_ticks<=0;bist_state<=2;
      end
      2:if(rx_valid)begin
       checked_bytes<=(&checked_bytes)?checked_bytes:checked_bytes_increment;
@@ -149,11 +155,19 @@ module diff8_digital(input wire clk, rst_n, ena,
       end
       if(checked_bytes_increment==target_count)begin running<=0;done<=1;bist_state<=0;end
       else begin gap_ticks<=0;bist_state<=3;end
+     end else if(remote_echo && (tx_busy || tx_start))begin
+      wait_ticks<=0;gap_ticks<=0;
      end else if(tick16)begin
-      if(wait_ticks==511)begin timeout_seen<=1'b1;fail<=1;done<=1;running<=0;bist_state<=0;end
-      else wait_ticks<=wait_ticks+1'b1;
+      // The gap counter is otherwise unused in receive-wait. Reuse it as a
+      // /64 prescaler for the host-driven remote reply: 512*64 ticks after
+      // release. Local self-echo retains the original 512-tick deadline.
+      if(remote_echo)gap_ticks<=gap_ticks+1'b1;
+      if(!remote_echo || (&gap_ticks))begin
+       if(wait_ticks==511)begin timeout_seen<=1'b1;fail<=1;done<=1;running<=0;bist_state<=0;end
+       else wait_ticks<=wait_ticks+1'b1;
+      end
      end
-     3:if(tick16 && !tx_busy) begin if(gap_ticks==31)bist_state<=1;else gap_ticks<=gap_ticks+1'b1;end
+     3:if(tick16 && !tx_busy) begin if(gap_ticks==(remote_echo ? 6'd47 : 6'd31))bist_state<=1;else gap_ticks<=gap_ticks+1'b1;end
      default:begin fail<=1;done<=1;running<=0;end
     endcase
    end
@@ -169,7 +183,7 @@ module diff8_digital(input wire clk, rst_n, ena,
        done<=0;fail<=0;command_error<=0;overflow<=0;rx_ready<=0;
        checked_bytes<=0;error_bytes<=0;error_bits<=0;framing_errors<=0;timeout_seen<=1'b0;overruns<=0;
       end else begin command_error<=1;fail<=1;end
-      4:if(!running && !tx_busy && !tx_start)begin tx_data<=tx_register;tx_start<=1;done<=0;end
+      4:if(!running && !tx_busy && !rx_busy && !tx_start)begin tx_data<=tx_register;tx_start<=1;done<=0;end
         else begin command_error<=1;fail<=1;end
       8:begin running<=0;done<=1;fail<=1;bist_state<=0;end
       16:begin end // Captured in the separate snapshot bank below.
@@ -186,6 +200,7 @@ module diff8_digital(input wire clk, rst_n, ena,
      10:target_count[23:16]<=bus_data;11:target_count[31:24]<=bus_data;
      12:if({baud_div[15:8],bus_data}!=0)baud_div[7:0]<=bus_data;else begin command_error<=1;fail<=1;end
      13:if({bus_data,baud_div[7:0]}!=0)baud_div[15:8]<=bus_data;else begin command_error<=1;fail<=1;end
+     14:if(bus_data<=1)remote_echo<=bus_data[0];else begin command_error<=1;fail<=1;end
      default:begin command_error<=1;fail<=1;end
      endcase
     end
@@ -203,7 +218,7 @@ module diff8_digital(input wire clk, rst_n, ena,
   end
  end
  assign uo_out={rx_valid,phy_tx,heartbeat[19],fail,passed,running,phy_rx,spi_reply[7]};
- assign uio_out={7'b0,boost};assign uio_oe=8'h01;
+ assign uio_out={6'b0,phy_tx_en,boost};assign uio_oe=8'h03;
  wire unused=&{1'b0,ui_in[7:3],uio_in};
 endmodule
 `default_nettype wire

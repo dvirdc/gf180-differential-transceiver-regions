@@ -34,6 +34,11 @@
 import os
 import json
 import shutil
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from design_contract import load_contract, validate_config_rtl, sha as contract_sha
 from typing import List, Optional
 
 import click
@@ -467,8 +472,39 @@ def synthesize(
     direct = [c for c in top.selected_cells() if "__dff" in str(c.type)
               and c.hasPort(ys.IdString("\\CLK"))
               and c.getPort(ys.IdString("\\CLK")) == clk]
-    if len(direct) != 317:
-        raise RuntimeError(f"Unexpected direct DFF count: {len(direct)}")
+    native_ffs = [c for c in top.selected_cells() if "__dff" in str(c.type)]
+    functional_icgs = [c for c in top.selected_cells() if "__icgtp_" in str(c.type)]
+    observed = {"flip_flops": len(native_ffs),
+                "functional_clock_gates": len(functional_icgs),
+                "balanced_direct_flip_flops": len(direct),
+                "total_clock_gates": len(functional_icgs) + 1}
+    inventory_path = Path(step_dir) / "balanced_clock_inventory.json"
+    contract_path = config.get("DESIGN_CONTRACT")
+    discovery = config.get("SYNTH_BALANCED_CLOCK_DISCOVERY", False)
+    contract = load_contract(contract_path) if contract_path else None
+    if contract:
+        validate_config_rtl(contract, config["VERILOG_FILES"])
+    inventory = {"schema_version": 1,
+                 "stage": "after native dfflibmap, before one always-enabled balancing ICG",
+                 "observed_mapping": observed,
+                 "direct_ff_instances": sorted(str(c.name) for c in direct),
+                 "native_ff_instances": sorted(str(c.name) for c in native_ffs),
+                 "functional_icg_instances": sorted(str(c.name) for c in functional_icgs),
+                 "rtl_inputs_sha256": {str(p): contract_sha(p) for p in config["VERILOG_FILES"]},
+                 "synthesis_driver_sha256": contract_sha(__file__),
+                 "contract": contract["_binding"] if contract else None,
+                 "discovery_only": discovery}
+    inventory_path.write_text(json.dumps(inventory, indent=2) + "\n")
+    if discovery:
+        if contract:
+            raise RuntimeError("Discovery cannot also accept a reviewed design contract")
+        d.run_pass("write_json", str(Path(step_dir) / "pre_balanced_clock.nl.json"))
+        raise RuntimeError("Intentional discovery-only stop: inspect balanced_clock_inventory.json and pre_balanced_clock.nl.json; no physical candidate was produced")
+    expected = contract["expected_mapping"] if contract else {
+        "flip_flops": 598, "functional_clock_gates": 15,
+        "balanced_direct_flip_flops": 317, "total_clock_gates": 16}
+    if observed != expected:
+        raise RuntimeError(f"Native clock/state inventory differs from reviewed expectations: observed={observed}, expected={expected}")
     gateclk = ys.SigSpec(top.addWire(ys.IdString("\\balanced_always_clk")))
     gate = top.addCell(ys.IdString("\\balanced_always_icg"),
                       ys.IdString("\\gf180mcu_fd_sc_mcu7t5v0__icgtp_1"))

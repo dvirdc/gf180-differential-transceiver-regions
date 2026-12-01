@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "selected_gds_sha256": "d45e568f22e0e08ffc3465b5ac601921355e8775bcb4c4af2c9c96a067ad1bee",
+  "regenerated_gds_sha256": "6c2e6dbaecc694a65256f9e184535d5d67e9b15697a72e1ca36b9e23c9a0aa99",
+  "selected_lef_sha256": "e2e67a4c877223d18df0dc702a595c38d3344afc267b27196021b8d104db6686",
+  "regenerated_lef_sha256": "e2e67a4c877223d18df0dc702a595c38d3344afc267b27196021b8d104db6686",
+  "cell_polygon_xor": "empty on every layer for every cell, including complete top hierarchy",
+  "hierarchy_and_labels": "exact match",
+  "lef_bytes": "exact match",
+  "routing_metadata": "exact match",
+  "cells": [
+    "gf180_diff_phy",
+    "nfet_03v3_w12_l0p28",
+    "nfet_03v3_w24_l1",
+    "nfet_03v3_w4_l0p28",
+    "pfet_03v3_w10_l0p28",
+    "pfet_03v3_w12_l1",
+    "pfet_03v3_w24_l0p28",
+    "ppolyf_u_1k_w1_l1",
+    "ppolyf_u_1k_w1_l20",
+    "ppolyf_u_1k_w1_l32",
+    "ppolyf_u_1k_w1_l33"
+  ],
+  "scope": "Reproduction equivalence only; separate new half-duplex DRC/LVS/PEX and fresh electrical matrices remain the qualification evidence."
+}

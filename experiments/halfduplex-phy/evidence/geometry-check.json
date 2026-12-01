@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "gds_sha256": "d45e568f22e0e08ffc3465b5ac601921355e8775bcb4c4af2c9c96a067ad1bee",
+  "lef_sha256": "e2e67a4c877223d18df0dc702a595c38d3344afc267b27196021b8d104db6686",
+  "pin_windows_checked": 8,
+  "macro_declared_um": [
+    140,
+    67
+  ],
+  "m4_obstruction_covers_all_m4": true,
+  "scope": "Exact GDS drawing containment for all M3 LEF pin windows and the M4 obstruction; GDS labels present."
+}

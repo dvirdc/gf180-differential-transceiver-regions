@@ -1,3 +1,5 @@
+> CI candidate notice: this branch selects the two-pin Run254 layout. Older release/rebuild descriptions below are historical; use README.md, docs/info.md and docs/VERIFICATION.md for current candidate identity and limitations.
+
 # GF26e local EDA environment
 
 This Mac ARM64 setup uses the exact GF26e PDK `1689ac3f2dc763876eaf967227c7dfe831b031ae` and official LibreLane 3.1.0.dev3 ARM64 image runtime. The commands below use the default `../toolchain` directory. `tools/run_librelane.py` accepts `GF_TOOLCHAIN` for its runtime mount, but the actual-mapped regression currently uses the default directory; routed tests select their model directory through `PDK_ROOT`. Keep the default layout for the complete documented sequence. No SKY130 PDK or electrical library is used by the GF design.

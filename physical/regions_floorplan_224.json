@@ -1,0 +1,61 @@
+{
+  "description": "GF26e 1x2 phase82: native capacity with seven functional regions; 82 rows from 3.36 through 324.80 um. Fixed PHY, ports, die and circuit preserved. Full physical qualification is required.",
+  "regions": {
+    "spi": {
+      "bbox_um": [
+        182.56,
+        215.04,
+        346.08,
+        324.8
+      ]
+    },
+    "snapshot": {
+      "bbox_um": [
+        0.56,
+        215.04,
+        182.56,
+        324.8
+      ]
+    },
+    "counters": {
+      "bbox_um": [
+        0.56,
+        117.04,
+        346.08,
+        215.04
+      ]
+    },
+    "bist": {
+      "bbox_um": [
+        0.56,
+        77.84,
+        346.08,
+        117.04
+      ]
+    },
+    "tx": {
+      "bbox_um": [
+        145.04,
+        3.36,
+        243.6,
+        77.84
+      ]
+    },
+    "rx": {
+      "bbox_um": [
+        243.6,
+        3.36,
+        320.88,
+        77.84
+      ]
+    },
+    "infrastructure": {
+      "bbox_um": [
+        320.88,
+        3.36,
+        346.08,
+        77.84
+      ]
+    }
+  }
+}

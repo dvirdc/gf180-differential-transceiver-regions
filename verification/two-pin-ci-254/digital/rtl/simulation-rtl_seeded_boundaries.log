@@ -1,0 +1,9 @@
+PASS 1 checked_byte_saturates
+PASS 2 payload_bits_derived_saturate
+PASS 3 error_byte_saturates
+PASS 4 error_bits_add_saturates
+PASS 5 framing_saturates
+PASS 6 overrun_saturates
+PASS 7 snapshot_full_width_coherent
+ALL_PASS tests=7
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/tb_halfduplex.sv:139: $finish called at 22043125000 (1ps)

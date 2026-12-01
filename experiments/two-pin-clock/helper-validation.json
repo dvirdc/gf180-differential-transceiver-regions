@@ -1,0 +1,53 @@
+{
+  "helper_sources_sha256": {
+    "README.md": "7e1b682270f116255770cab68bbf54141e60621aec3777db01a7703999d72bae",
+    "audit_body.tcl": "f1cccc307f089bb73e873d0a79aa57ed55405282fc618246c679cb523444989a",
+    "clock_common.py": "5cf8f488119c08dcd8282a71c211c9028447ccb85eed3db5040cdd4f2e78b7a1",
+    "run_audit.py": "93ab276f4f1993e260c3f5d04ccec006c3b94f787669a97b0242ebfce7be8877",
+    "summarize_audit.py": "7316b8981de46cc4160afa4807a6cb9923f8cc7c9dec56b95bee01a1458e00a3",
+    "test_clock_inventory.py": "ac098c80886cbaad1a87a32144ecfabbd7cba9f39af3ecaf9e9320852fd814ef",
+    "test_serial_guard.py": "07a225983c151ee285fb6001ba8ab5441fd645fccf34be3734dda74acb77165e"
+  },
+  "scope": "Clock audit machinery guard/regression validation only; not candidate routed qualification",
+  "syntax_ast_parse_passed": true,
+  "test_receipts": {
+    "inventory": {
+      "inputs_sha256": {
+        "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/experiments/two-pin-clock/clock_common.py": "5cf8f488119c08dcd8282a71c211c9028447ccb85eed3db5040cdd4f2e78b7a1",
+        "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/experiments/two-pin-clock/test_clock_inventory.py": "ac098c80886cbaad1a87a32144ecfabbd7cba9f39af3ecaf9e9320852fd814ef",
+        "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/verification/regions-1x2/implementation/routed.pnl.v": "3670388b66a16ce52c9fb624ebf0537c8da63d2c989286881a2cb5d67f994173",
+        "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/verification/regions-1x2/implementation/synthesis.nl.v": "251903c41aa3a7218147985d22281871f588be17d59c3665a33f666e46278760"
+      },
+      "scope": "Audit machinery regression/negative tests using archived four-pin evidence only; no new candidate qualification",
+      "tests": {
+        "archived_real_routed_inventory": true,
+        "rejects_FF_bypassing_ICG": true,
+        "rejects_TE_tied_high": true,
+        "rejects_balancing_E_tied_low": true,
+        "rejects_changed_enable_classification": true,
+        "rejects_wrong_balanced_membership": true,
+        "rejects_wrong_ff_count": true
+      },
+      "tests_passed": 7
+    },
+    "serial": {
+      "inputs_sha256": {
+        "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/experiments/two-pin-clock/clock_common.py": "5cf8f488119c08dcd8282a71c211c9028447ccb85eed3db5040cdd4f2e78b7a1",
+        "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/experiments/two-pin-clock/test_serial_guard.py": "07a225983c151ee285fb6001ba8ab5441fd645fccf34be3734dda74acb77165e",
+        "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/physical/design-evidence-2pin/repair-family-proof/catalogue.json": "089c1861b5a176277fe0db3deae5925f8b41765aaaf4e4531aa475cbf77a2065"
+      },
+      "scope": "Guard tests only; not routed candidate qualification",
+      "tests": {
+        "actual_native_clear_and_preset_recovery_removal_models": true,
+        "registered_FF_plus_positive_buffer": true,
+        "rejects_busy_decode": true,
+        "rejects_inversion": true,
+        "rejects_multiple_FF_drivers": true,
+        "rejects_multiple_buffer_drivers": true,
+        "rejects_tristate": true
+      },
+      "tests_passed": 7
+    }
+  },
+  "tests_passed": 14
+}

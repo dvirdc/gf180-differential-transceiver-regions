@@ -1,0 +1,432 @@
+timestamp 0
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+parameters nfet_03v3_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters nfet_03v3 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_03v3_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters pfet_03v3 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters ppolyf_u_1k l=r_length w=r_width
+port "busn" 5 26800 9540 27200 9660 m3
+port "busp" 4 26800 9740 27200 9860 m3
+port "tx_en" 3 26800 11940 27200 12060 m3
+port "dout" 6 26800 10540 27200 10660 m3
+port "boost" 2 26800 9140 27200 9260 m3
+port "din" 1 26800 10140 27200 10260 m3
+port "VDPWR" 7 26800 12740 27200 12860 m3
+port "VGND" 8 26800 12940 27200 13060 m3
+node "a_25980_1700#" 32000 0 25980 1700 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1280000 13200 0 0 0 0 0 0 0 0 0 0
+node "a_25180_1600#" 33000 0 25180 1600 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1320000 13600 0 0 0 0 0 0 0 0 0 0
+node "a_24380_1600#" 33000 0 24380 1600 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1320000 13600 0 0 0 0 0 0 0 0 0 0
+node "a_23580_1700#" 32000 0 23580 1700 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1280000 13200 0 0 0 0 0 0 0 0 0 0
+node "a_22780_2900#" 20000 0 22780 2900 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 800000 8400 0 0 0 0 0 0 0 0 0 0
+node "a_21980_1700#" 32000 0 21980 1700 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1280000 13200 0 0 0 0 0 0 0 0 0 0
+node "a_21180_1700#" 32000 0 21180 1700 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1280000 13200 0 0 0 0 0 0 0 0 0 0
+node "a_20380_2900#" 20000 0 20380 2900 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 800000 8400 0 0 0 0 0 0 0 0 0 0
+node "a_19580_2900#" 20000 0 19580 2900 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 800000 8400 0 0 0 0 0 0 0 0 0 0
+node "a_18780_4800#" 1000 0 18780 4800 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 40000 800 0 0 0 0 0 0 0 0 0 0
+node "xrc2.P" 171 9278.07 17980 4678 p 0 0 0 0 0 0 0 0 0 0 0 0 97600 2576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 68272 2544 923840 23736 6508800 108960 974400 16480 0 0
+equiv "xrc2.P" "xrbp.N"
+equiv "xrc2.P" "xrbn.N"
+equiv "xrc2.P" "xrc1.N"
+node "a_17980_4800#" 1000 0 17980 4800 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 40000 800 0 0 0 0 0 0 0 0 0 0
+node "a_17180_1700#" 32000 0 17180 1700 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1280000 13200 0 0 0 0 0 0 0 0 0 0
+node "a_15580_1700#" 32000 0 15580 1700 hires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1280000 13200 0 0 0 0 0 0 0 0 0 0
+node "xrt.P" 785 12045.1 13380 2500 ndif 0 0 0 0 844800 19552 0 0 0 0 0 0 24400 644 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 463740 20140 450080 11732 6508800 108960 974400 16480 0 0
+equiv "xrt.P" "xn1.S"
+equiv "xrt.P" "xn2.S"
+node "xp2.G" 818 9979.65 13092 2500 ndif 0 0 0 0 422400 9776 211200 4976 0 0 0 0 1033600 11136 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 378896 16804 1108480 28352 6508800 108960 974400 16480 0 0
+equiv "xp2.G" "xn1.D"
+equiv "xp2.G" "xp1.G"
+equiv "xp2.G" "xp1.D"
+node "busn" 670 12204.5 26800 9540 m3 0 0 0 0 314400 5062 628800 9862 0 0 0 0 1045600 11656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 603896 17058 1275200 32680 6508800 108960 974400 16480 0 0
+equiv "busn" "xoe_n_xn.S"
+equiv "busn" "xoe_n_xp.S"
+equiv "busn" "xn1.G"
+equiv "busn" "xid_nu.N"
+equiv "busn" "xid_nd.P"
+node "xrn2.N" 516 8751.87 11521 3700 ndif 0 0 0 0 314400 5062 628800 9862 0 0 0 0 73200 1932 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 599652 16644 612640 16116 6508800 108960 974400 16480 0 0
+equiv "xrn2.N" "xoe_n_xn.D"
+equiv "xrn2.N" "xoe_n_xp.D"
+equiv "xrn2.N" "xrn.N"
+equiv "xrn2.N" "xrbn.P"
+node "busp" 670 12413 26800 9740 m3 0 0 0 0 314400 5062 628800 9862 0 0 0 0 1045600 11656 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 603896 17058 1259200 32280 6508800 108960 974400 16480 0 0
+equiv "busp" "xoe_p_xn.S"
+equiv "busp" "xoe_p_xp.S"
+equiv "busp" "xn2.G"
+equiv "busp" "xid_pu.N"
+equiv "busp" "xid_pd.P"
+node "xrp2.N" 516 8607.39 9921 3700 ndif 0 0 0 0 314400 5062 628800 9862 0 0 0 0 73200 1932 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 599652 16644 596640 15716 6508800 108960 974400 16480 0 0
+equiv "xrp2.N" "xoe_p_xn.D"
+equiv "xrp2.N" "xoe_p_xp.D"
+equiv "xrp2.N" "xrp.N"
+equiv "xrp2.N" "xrbp.P"
+node "xrn2.P" 458 17792.2 8508 3700 ndif 0 0 0 0 314400 5062 628800 9862 0 0 0 0 24400 644 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 565516 15372 1266080 32132 6508800 108960 974400 16480 0 0
+equiv "xrn2.P" "xtn_xn.S"
+equiv "xrn2.P" "xtn_xp.S"
+node "xrp2.P" 458 9323.29 6908 3700 ndif 0 0 0 0 314400 5062 628800 9862 0 0 0 0 24400 644 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 565516 15372 1218080 30932 6508800 108960 974400 16480 0 0
+equiv "xrp2.P" "xtp_xn.S"
+equiv "xrp2.P" "xtp_xp.S"
+node "xoe_n_xp.G" 1571 8229.49 5881 2600 ndif 0 0 0 0 104800 1862 262000 4262 0 0 0 0 594672 21160 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 253312 7568 1024000 26080 6508800 108960 974400 16480 0 0
+equiv "xoe_n_xp.G" "xie_xp.D"
+equiv "xoe_n_xp.G" "xie_xn.D"
+equiv "xoe_n_xp.G" "xoe_p_xp.G"
+node "tx_en" 1294 11643.4 26800 11940 m3 0 0 0 0 0 0 0 0 0 0 0 0 539744 19120 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 65728 2944 1622400 41040 6508800 108960 974400 16480 0 0
+equiv "tx_en" "xie_xp.G"
+equiv "tx_en" "xie_xn.G"
+equiv "tx_en" "xoe_p_xn.G"
+equiv "tx_en" "xoe_n_xn.G"
+node "dout" 200 5871.78 26800 10540 m3 0 0 0 0 104800 1862 262000 4262 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 220448 6096 278400 7120 6508800 108960 974400 16480 0 0
+equiv "dout" "xout_xp.D"
+equiv "dout" "xout_xn.D"
+node "xout_xn.G" 683 8194.63 4201 2600 ndif 0 0 0 0 104800 1862 262000 4262 0 0 0 0 213872 7560 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 253312 7568 899200 22800 6508800 108960 974400 16480 0 0
+equiv "xout_xn.G" "xbuf_xp.D"
+equiv "xout_xn.G" "xbuf_xn.D"
+equiv "xout_xn.G" "xout_xp.G"
+node "xbuf_xn.G" 683 8225.08 3361 2600 ndif 0 0 0 0 104800 1862 262000 4262 0 0 0 0 213872 7560 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 253312 7568 883200 22400 6508800 108960 974400 16480 0 0
+equiv "xbuf_xn.G" "xis_xp.D"
+equiv "xbuf_xn.G" "xis_xn.D"
+equiv "xbuf_xn.G" "xbuf_xp.G"
+node "xp2.D" 1083 9703.01 3469 2429 p 0 0 0 0 422400 9776 211200 4976 0 0 0 0 213872 7560 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 369136 16176 905600 23120 6508800 108960 974400 16480 0 0
+equiv "xp2.D" "xis_xp.G"
+equiv "xp2.D" "xis_xn.G"
+equiv "xp2.D" "xn2.D"
+node "xtn_xp.G" 1567 7151.6 2521 2600 ndif 0 0 0 0 104800 1862 262000 4262 0 0 0 0 594672 21160 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 253312 7568 704000 18080 6508800 108960 974400 16480 0 0
+equiv "xtn_xp.G" "xib_xp.D"
+equiv "xtn_xp.G" "xib_xn.D"
+equiv "xtn_xp.G" "xtp_xp.G"
+node "boost" 1285 8957.98 26800 9140 m3 0 0 0 0 0 0 0 0 0 0 0 0 539744 19120 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 65728 2944 950400 24240 6508800 108960 974400 16480 0 0
+equiv "boost" "xib_xp.G"
+equiv "boost" "xib_xn.G"
+equiv "boost" "xtp_xn.G"
+equiv "boost" "xtn_xn.G"
+node "xrp.P" 632 9612.15 1681 2600 ndif 0 0 0 0 419200 6924 890800 14124 0 0 0 0 24400 644 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 785964 21468 1048480 26852 6508800 108960 974400 16480 0 0
+equiv "xrp.P" "xi1_xp.D"
+equiv "xrp.P" "xi1_xn.D"
+equiv "xrp.P" "xtp_xn.D"
+equiv "xrp.P" "xtp_xp.D"
+node "xrn.P" 1132 11621.3 841 2600 ndif 0 0 0 0 419200 6924 890800 14124 0 0 0 0 238272 8204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 818828 22940 1733280 44132 6508800 108960 974400 16480 0 0
+equiv "xrn.P" "xi0_xp.D"
+equiv "xrn.P" "xi0_xn.D"
+equiv "xrn.P" "xi1_xp.G"
+equiv "xrn.P" "xi1_xn.G"
+equiv "xrn.P" "xtn_xn.D"
+equiv "xrn.P" "xtn_xp.D"
+node "din" 529 6305.32 26800 10140 m3 0 0 0 0 0 0 0 0 0 0 0 0 213872 7560 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 32864 1472 540800 13680 6508800 108960 974400 16480 0 0
+equiv "din" "xi0_xp.G"
+equiv "din" "xi0_xn.G"
+node "VDPWR" 100149 164973 26800 12740 m3 32181036 109960 0 0 10051200 204800 2256400 39786 0 0 0 0 73200 1932 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8779044 246908 12100640 306516 6508800 108960 974400 16480 0 0
+equiv "VDPWR" "xi0_xp.B"
+equiv "VDPWR" "xi0_xp.S"
+equiv "VDPWR" "xi1_xp.B"
+equiv "VDPWR" "xi1_xp.S"
+equiv "VDPWR" "xib_xp.B"
+equiv "VDPWR" "xib_xp.S"
+equiv "VDPWR" "xis_xp.B"
+equiv "VDPWR" "xis_xp.S"
+equiv "VDPWR" "xbuf_xp.B"
+equiv "VDPWR" "xbuf_xp.S"
+equiv "VDPWR" "xout_xp.B"
+equiv "VDPWR" "xout_xp.S"
+equiv "VDPWR" "xie_xp.B"
+equiv "VDPWR" "xie_xp.S"
+equiv "VDPWR" "xtp_xp.B"
+equiv "VDPWR" "xtn_xp.B"
+equiv "VDPWR" "xoe_p_xp.B"
+equiv "VDPWR" "xoe_n_xp.B"
+equiv "VDPWR" "xp1.B"
+equiv "VDPWR" "xp1.S"
+equiv "VDPWR" "xp2.B"
+equiv "VDPWR" "xp2.S"
+equiv "VDPWR" "xrc1.P"
+equiv "VDPWR" "xid_pu.P"
+equiv "VDPWR" "xid_nu.P"
+substrate "VGND" 21888 0 26800 12940 m3 0 0 0 0 733600 13034 18435456 467696 0 0 0 0 97600 2576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12933808 484620 15272320 387728 6508800 108960 974400 16480 0 0
+equiv "VGND" "xi0_xn.B"
+equiv "VGND" "xi0_xn.S"
+equiv "VGND" "xi1_xn.B"
+equiv "VGND" "xi1_xn.S"
+equiv "VGND" "xib_xn.B"
+equiv "VGND" "xib_xn.S"
+equiv "VGND" "xis_xn.B"
+equiv "VGND" "xis_xn.S"
+equiv "VGND" "xbuf_xn.B"
+equiv "VGND" "xbuf_xn.S"
+equiv "VGND" "xout_xn.B"
+equiv "VGND" "xout_xn.S"
+equiv "VGND" "xie_xn.B"
+equiv "VGND" "xie_xn.S"
+equiv "VGND" "xtp_xn.B"
+equiv "VGND" "xtn_xn.B"
+equiv "VGND" "xoe_p_xn.B"
+equiv "VGND" "xoe_n_xn.B"
+equiv "VGND" "xn1.B"
+equiv "VGND" "xn2.B"
+equiv "VGND" "xrp.B"
+equiv "VGND" "xrn.B"
+equiv "VGND" "xrbp.B"
+equiv "VGND" "xrbn.B"
+equiv "VGND" "xrc1.B"
+equiv "VGND" "xrc2.B"
+equiv "VGND" "xrc2.N"
+equiv "VGND" "xrp2.B"
+equiv "VGND" "xrn2.B"
+equiv "VGND" "xrt.B"
+equiv "VGND" "xrt.N"
+equiv "VGND" "xid_pu.B"
+equiv "VGND" "xid_pd.B"
+equiv "VGND" "xid_pd.N"
+equiv "VGND" "xid_nu.B"
+equiv "VGND" "xid_nd.B"
+equiv "VGND" "xid_nd.N"
+cap "xrn.P" "xrp.P" 1666.95
+cap "xrn.P" "xtn_xp.G" 609.848
+cap "xrn.P" "xbuf_xn.G" 394.375
+cap "xrn.P" "xp2.D" 482.619
+cap "xrn.P" "xout_xn.G" 403.8
+cap "xrn.P" "xoe_n_xp.G" 487.292
+cap "xrn.P" "xrp2.P" 578.126
+cap "xrn.P" "xrn2.P" 4363.69
+cap "xrn.P" "xrp2.N" 541.7
+cap "xrn.P" "xrn2.N" 1014.92
+cap "xrn.P" "xp2.G" 472.342
+cap "xrn.P" "xrt.P" 356.325
+cap "xrn.P" "xrc2.P" 464.006
+cap "xrn.P" "boost" 416.897
+cap "xrn.P" "busn" 349.42
+cap "xrn.P" "busp" 382.67
+cap "xrn.P" "din" 25276.7
+cap "xrn.P" "dout" 23928.3
+cap "xrn.P" "tx_en" 515.705
+cap "xrn.P" "VDPWR" 10462.3
+cap "xrp.P" "xtn_xp.G" 473.732
+cap "xrp.P" "xbuf_xn.G" 393.294
+cap "xrp.P" "xp2.D" 416.759
+cap "xrp.P" "xout_xn.G" 380.552
+cap "xrp.P" "xoe_n_xp.G" 449.459
+cap "xrp.P" "xrp2.P" 4057.58
+cap "xrp.P" "xrn2.P" 277.743
+cap "xrp.P" "xrp2.N" 931.3
+cap "xrp.P" "xrn2.N" 433.89
+cap "xrp.P" "xp2.G" 24152.6
+cap "xrp.P" "xrt.P" 338.163
+cap "xrp.P" "xrc2.P" 435.136
+cap "xrp.P" "boost" 277.178
+cap "xrp.P" "busn" 313.645
+cap "xrp.P" "busp" 329.604
+cap "xrp.P" "din" 276.098
+cap "xrp.P" "dout" 23780.1
+cap "xrp.P" "tx_en" 484.59
+cap "xrp.P" "VDPWR" 6989.51
+cap "xtn_xp.G" "xbuf_xn.G" 215.864
+cap "xtn_xp.G" "xp2.D" 221.378
+cap "xtn_xp.G" "xout_xn.G" 201.898
+cap "xtn_xp.G" "xoe_n_xp.G" 264.331
+cap "xtn_xp.G" "xrp2.P" 643.018
+cap "xtn_xp.G" "xrn2.P" 671.13
+cap "xtn_xp.G" "xrp2.N" 162.205
+cap "xtn_xp.G" "xrn2.N" 162.204
+cap "xtn_xp.G" "xp2.G" 409.953
+cap "xtn_xp.G" "xrt.P" 153.776
+cap "xtn_xp.G" "xrc2.P" 175.869
+cap "xtn_xp.G" "boost" 25090.5
+cap "xtn_xp.G" "busn" 23826.6
+cap "xtn_xp.G" "busp" 240.715
+cap "xtn_xp.G" "din" 456.032
+cap "xtn_xp.G" "dout" 206.183
+cap "xtn_xp.G" "tx_en" 310.156
+cap "xtn_xp.G" "VDPWR" 5463.58
+cap "xbuf_xn.G" "xp2.D" 25249.4
+cap "xbuf_xn.G" "xout_xn.G" 25198.9
+cap "xbuf_xn.G" "xoe_n_xp.G" 359.013
+cap "xbuf_xn.G" "xrp2.P" 310.561
+cap "xbuf_xn.G" "xrn2.P" 332.178
+cap "xbuf_xn.G" "xrp2.N" 387.241
+cap "xbuf_xn.G" "xrn2.N" 350.64
+cap "xbuf_xn.G" "xp2.G" 346.553
+cap "xbuf_xn.G" "xrt.P" 342.215
+cap "xbuf_xn.G" "xrc2.P" 333.271
+cap "xbuf_xn.G" "boost" 242.212
+cap "xbuf_xn.G" "busn" 344.394
+cap "xbuf_xn.G" "busp" 346.611
+cap "xbuf_xn.G" "din" 166.083
+cap "xbuf_xn.G" "dout" 292.39
+cap "xbuf_xn.G" "tx_en" 364.445
+cap "xbuf_xn.G" "VDPWR" 7579.74
+cap "xp2.D" "xout_xn.G" 504.543
+cap "xp2.D" "xoe_n_xp.G" 454.757
+cap "xp2.D" "xrp2.P" 310.561
+cap "xp2.D" "xrn2.P" 332.539
+cap "xp2.D" "xrp2.N" 515.225
+cap "xp2.D" "xrn2.N" 393.169
+cap "xp2.D" "xp2.G" 24276.4
+cap "xp2.D" "xrt.P" 1641.65
+cap "xp2.D" "xrc2.P" 334.896
+cap "xp2.D" "boost" 270.357
+cap "xp2.D" "busn" 357.366
+cap "xp2.D" "busp" 938.216
+cap "xp2.D" "din" 157.745
+cap "xp2.D" "dout" 233.503
+cap "xp2.D" "tx_en" 608.933
+cap "xp2.D" "VDPWR" 7437.5
+cap "xout_xn.G" "xoe_n_xp.G" 423.454
+cap "xout_xn.G" "xrp2.P" 310.786
+cap "xout_xn.G" "xrn2.P" 332.403
+cap "xout_xn.G" "xrp2.N" 405.526
+cap "xout_xn.G" "xrn2.N" 326.664
+cap "xout_xn.G" "xp2.G" 361.904
+cap "xout_xn.G" "xrt.P" 23788.8
+cap "xout_xn.G" "xrc2.P" 332.497
+cap "xout_xn.G" "boost" 215.531
+cap "xout_xn.G" "busn" 344.455
+cap "xout_xn.G" "busp" 346.232
+cap "xout_xn.G" "din" 187.051
+cap "xout_xn.G" "dout" 1502.95
+cap "xout_xn.G" "tx_en" 422.258
+cap "xout_xn.G" "VDPWR" 7436.8
+cap "xoe_n_xp.G" "xrp2.P" 377.673
+cap "xoe_n_xp.G" "xrn2.P" 411.937
+cap "xoe_n_xp.G" "xrp2.N" 489.325
+cap "xoe_n_xp.G" "xrn2.N" 24068.1
+cap "xoe_n_xp.G" "xp2.G" 422.085
+cap "xoe_n_xp.G" "xrt.P" 438.264
+cap "xoe_n_xp.G" "xrc2.P" 392.397
+cap "xoe_n_xp.G" "boost" 253.719
+cap "xoe_n_xp.G" "busn" 655.851
+cap "xoe_n_xp.G" "busp" 655.507
+cap "xoe_n_xp.G" "din" 246.678
+cap "xoe_n_xp.G" "dout" 275.984
+cap "xoe_n_xp.G" "tx_en" 25167.7
+cap "xoe_n_xp.G" "VDPWR" 7102.88
+cap "xrp2.P" "xrn2.P" 24035.6
+cap "xrp2.P" "xrp2.N" 1102.67
+cap "xrp2.P" "xrn2.N" 270.358
+cap "xrp2.P" "xp2.G" 371.847
+cap "xrp2.P" "xrt.P" 268.437
+cap "xrp2.P" "xrc2.P" 333.576
+cap "xrp2.P" "boost" 24145.7
+cap "xrp2.P" "busn" 346.677
+cap "xrp2.P" "busp" 341.635
+cap "xrp2.P" "din" 363.264
+cap "xrp2.P" "dout" 285.903
+cap "xrp2.P" "tx_en" 430.979
+cap "xrp2.P" "VDPWR" 4311.2
+cap "xrn2.P" "xrp2.N" 578.896
+cap "xrn2.P" "xrn2.N" 1059.05
+cap "xrn2.P" "xp2.G" 406.641
+cap "xrn2.P" "xrt.P" 315.412
+cap "xrn2.P" "xrc2.P" 287.141
+cap "xrn2.P" "boost" 627.824
+cap "xrn2.P" "busn" 369.091
+cap "xrn2.P" "busp" 536.878
+cap "xrn2.P" "din" 369.414
+cap "xrn2.P" "dout" 271.579
+cap "xrn2.P" "tx_en" 477.449
+cap "xrn2.P" "VDPWR" 4611.1
+cap "xrp2.N" "xrn2.N" 24032.7
+cap "xrp2.N" "xp2.G" 371.907
+cap "xrp2.N" "xrt.P" 404.874
+cap "xrp2.N" "xrc2.P" 497.591
+cap "xrp2.N" "boost" 147.894
+cap "xrp2.N" "busn" 389.957
+cap "xrp2.N" "busp" 3270.54
+cap "xrp2.N" "din" 256.913
+cap "xrp2.N" "dout" 278.262
+cap "xrp2.N" "tx_en" 385.426
+cap "xrp2.N" "VDPWR" 28064.5
+cap "xrn2.N" "xp2.G" 371.561
+cap "xrn2.N" "xrt.P" 462.1
+cap "xrn2.N" "xrc2.P" 737.774
+cap "xrn2.N" "boost" 147.843
+cap "xrn2.N" "busn" 3357.79
+cap "xrn2.N" "busp" 494.135
+cap "xrn2.N" "din" 258.084
+cap "xrn2.N" "dout" 267.663
+cap "xrn2.N" "tx_en" 395.937
+cap "xrn2.N" "VDPWR" 4486.36
+cap "xp2.G" "xrt.P" 1494.11
+cap "xp2.G" "xrc2.P" 400.573
+cap "xp2.G" "boost" 388.47
+cap "xp2.G" "busn" 1193.56
+cap "xp2.G" "busp" 426.78
+cap "xp2.G" "din" 218.664
+cap "xp2.G" "dout" 294.665
+cap "xp2.G" "tx_en" 416.585
+cap "xp2.G" "VDPWR" 7790.81
+cap "xrt.P" "xrc2.P" 283.793
+cap "xrt.P" "boost" 147.041
+cap "xrt.P" "busn" 869.993
+cap "xrt.P" "busp" 869.241
+cap "xrt.P" "din" 138.211
+cap "xrt.P" "dout" 169.567
+cap "xrt.P" "tx_en" 24041.7
+cap "xrt.P" "VDPWR" 1665.78
+cap "xrc2.P" "boost" 105.715
+cap "xrc2.P" "busn" 297.775
+cap "xrc2.P" "busp" 23873.9
+cap "xrc2.P" "din" 23975.2
+cap "xrc2.P" "dout" 353.761
+cap "xrc2.P" "tx_en" 439.747
+cap "xrc2.P" "VDPWR" 1351.22
+cap "boost" "busn" 171.88
+cap "boost" "busp" 164.219
+cap "boost" "din" 198.685
+cap "boost" "dout" 130.811
+cap "boost" "tx_en" 308.67
+cap "boost" "VDPWR" 4426.66
+cap "busn" "busp" 24152.6
+cap "busn" "din" 353.656
+cap "busn" "dout" 303.961
+cap "busn" "tx_en" 584.958
+cap "busn" "VDPWR" 5021.12
+cap "busp" "din" 352.216
+cap "busp" "dout" 303.441
+cap "busp" "tx_en" 591.626
+cap "busp" "VDPWR" 4603.35
+cap "din" "dout" 116.982
+cap "din" "tx_en" 293.834
+cap "din" "VDPWR" 3994.56
+cap "dout" "tx_en" 312.972
+cap "dout" "VDPWR" 3610.58
+cap "tx_en" "VDPWR" 6721.63
+device rsubckt ppolyf_u_1k 25980 1700 25981 1701 l=6400 w=200 "VGND" "a_25980_1700#" 0 0 "busn" 200 24400,644 "VGND" 200 24400,644
+device rsubckt ppolyf_u_1k 25180 1600 25181 1601 l=6600 w=200 "VGND" "a_25180_1600#" 0 0 "VDPWR" 200 24400,644 "busn" 200 24400,644
+device rsubckt ppolyf_u_1k 24380 1600 24381 1601 l=6600 w=200 "VGND" "a_24380_1600#" 0 0 "busp" 200 24400,644 "VGND" 200 24400,644
+device rsubckt ppolyf_u_1k 23580 1700 23581 1701 l=6400 w=200 "VGND" "a_23580_1700#" 0 0 "VDPWR" 200 24400,644 "busp" 200 24400,644
+device rsubckt ppolyf_u_1k 22780 2900 22781 2901 l=4000 w=200 "VGND" "a_22780_2900#" 0 0 "xrt.P" 200 24400,644 "VGND" 200 24400,644
+device rsubckt ppolyf_u_1k 21980 1700 21981 1701 l=6400 w=200 "VGND" "a_21980_1700#" 0 0 "xrn2.P" 200 24400,644 "xrn2.N" 200 24400,644
+device rsubckt ppolyf_u_1k 21180 1700 21181 1701 l=6400 w=200 "VGND" "a_21180_1700#" 0 0 "xrp2.P" 200 24400,644 "xrp2.N" 200 24400,644
+device rsubckt ppolyf_u_1k 20380 2900 20381 2901 l=4000 w=200 "VGND" "a_20380_2900#" 0 0 "xrc2.P" 200 24400,644 "VGND" 200 24400,644
+device rsubckt ppolyf_u_1k 19580 2900 19581 2901 l=4000 w=200 "VGND" "a_19580_2900#" 0 0 "VDPWR" 200 24400,644 "xrc2.P" 200 24400,644
+device rsubckt ppolyf_u_1k 18780 4800 18781 4801 l=200 w=200 "VGND" "a_18780_4800#" 0 0 "xrn2.N" 200 24400,644 "xrc2.P" 200 24400,644
+device rsubckt ppolyf_u_1k 17980 4800 17981 4801 l=200 w=200 "VGND" "a_17980_4800#" 0 0 "xrp2.N" 200 24400,644 "xrc2.P" 200 24400,644
+device rsubckt ppolyf_u_1k 17180 1700 17181 1701 l=6400 w=200 "VGND" "a_17180_1700#" 0 0 "xrn.P" 200 24400,644 "xrn2.N" 200 24400,644
+device msubckt pfet_03v3 16380 3700 16381 3701 l=200 w=2400 "VDPWR" "xp2.G" 400 0 "xp2.D" 2400 211200,4976 "VDPWR" 2400 211200,4976
+device rsubckt ppolyf_u_1k 15580 1700 15581 1701 l=6400 w=200 "VGND" "a_15580_1700#" 0 0 "xrp.P" 200 24400,644 "xrp2.N" 200 24400,644
+device msubckt pfet_03v3 14780 3700 14781 3701 l=200 w=2400 "VDPWR" "xp2.G" 400 0 "xp2.G" 2400 211200,4976 "VDPWR" 2400 211200,4976
+device msubckt nfet_03v3 13980 2500 13981 2501 l=200 w=4800 "VGND" "busp" 400 0 "xp2.D" 4800 422400,9776 "xrt.P" 4800 422400,9776
+device msubckt nfet_03v3 13180 2500 13181 2501 l=200 w=4800 "VGND" "busn" 400 0 "xp2.G" 4800 422400,9776 "xrt.P" 4800 422400,9776
+device msubckt pfet_03v3 12452 2500 12453 2501 l=56 w=4800 "VDPWR" "xoe_n_xp.G" 112 0 "xrn2.N" 4800 628800,9862 "busn" 4800 628800,9862
+device msubckt nfet_03v3 11652 3700 11653 3701 l=56 w=2400 "VGND" "tx_en" 112 0 "xrn2.N" 2400 314400,5062 "busn" 2400 314400,5062
+device msubckt pfet_03v3 10852 2500 10853 2501 l=56 w=4800 "VDPWR" "xoe_n_xp.G" 112 0 "xrp2.N" 4800 628800,9862 "busp" 4800 628800,9862
+device msubckt nfet_03v3 10052 3700 10053 3701 l=56 w=2400 "VGND" "tx_en" 112 0 "xrp2.N" 2400 314400,5062 "busp" 2400 314400,5062
+device msubckt pfet_03v3 9252 2500 9253 2501 l=56 w=4800 "VDPWR" "xtn_xp.G" 112 0 "xrn.P" 4800 628800,9862 "xrn2.P" 4800 628800,9862
+device msubckt nfet_03v3 8452 3700 8453 3701 l=56 w=2400 "VGND" "boost" 112 0 "xrn.P" 2400 314400,5062 "xrn2.P" 2400 314400,5062
+device msubckt pfet_03v3 7652 2500 7653 2501 l=56 w=4800 "VDPWR" "xtn_xp.G" 112 0 "xrp.P" 4800 628800,9862 "xrp2.P" 4800 628800,9862
+device msubckt nfet_03v3 6852 3700 6853 3701 l=56 w=2400 "VGND" "boost" 112 0 "xrp.P" 2400 314400,5062 "xrp2.P" 2400 314400,5062
+device msubckt nfet_03v3 6012 2600 6013 2601 l=56 w=800 "VGND" "tx_en" 112 0 "xoe_n_xp.G" 800 104800,1862 "VGND" 800 104800,1862
+device msubckt nfet_03v3 5172 2600 5173 2601 l=56 w=800 "VGND" "xout_xn.G" 112 0 "dout" 800 104800,1862 "VGND" 800 104800,1862
+device msubckt nfet_03v3 4332 2600 4333 2601 l=56 w=800 "VGND" "xbuf_xn.G" 112 0 "xout_xn.G" 800 104800,1862 "VGND" 800 104800,1862
+device msubckt nfet_03v3 3492 2600 3493 2601 l=56 w=800 "VGND" "xp2.D" 112 0 "xbuf_xn.G" 800 104800,1862 "VGND" 800 104800,1862
+device msubckt nfet_03v3 2652 2600 2653 2601 l=56 w=800 "VGND" "boost" 112 0 "xtn_xp.G" 800 104800,1862 "VGND" 800 104800,1862
+device msubckt nfet_03v3 1812 2600 1813 2601 l=56 w=800 "VGND" "xrn.P" 112 0 "xrp.P" 800 104800,1862 "VGND" 800 104800,1862
+device msubckt nfet_03v3 972 2600 973 2601 l=56 w=800 "VGND" "din" 112 0 "xrn.P" 800 104800,1862 "VGND" 800 104800,1862
+device msubckt pfet_03v3 6012 5000 6013 5001 l=56 w=2000 "VDPWR" "tx_en" 112 0 "xoe_n_xp.G" 2000 262000,4262 "VDPWR" 2000 262000,4262
+device msubckt pfet_03v3 5172 5000 5173 5001 l=56 w=2000 "VDPWR" "xout_xn.G" 112 0 "dout" 2000 262000,4262 "VDPWR" 2000 262000,4262
+device msubckt pfet_03v3 4332 5000 4333 5001 l=56 w=2000 "VDPWR" "xbuf_xn.G" 112 0 "xout_xn.G" 2000 262000,4262 "VDPWR" 2000 262000,4262
+device msubckt pfet_03v3 3492 5000 3493 5001 l=56 w=2000 "VDPWR" "xp2.D" 112 0 "xbuf_xn.G" 2000 262000,4262 "VDPWR" 2000 262000,4262
+device msubckt pfet_03v3 2652 5000 2653 5001 l=56 w=2000 "VDPWR" "boost" 112 0 "xtn_xp.G" 2000 262000,4262 "VDPWR" 2000 262000,4262
+device msubckt pfet_03v3 1812 5000 1813 5001 l=56 w=2000 "VDPWR" "xrn.P" 112 0 "xrp.P" 2000 262000,4262 "VDPWR" 2000 262000,4262
+device msubckt pfet_03v3 972 5000 973 5001 l=56 w=2000 "VDPWR" "din" 112 0 "xrn.P" 2000 262000,4262 "VDPWR" 2000 262000,4262

@@ -1,0 +1,655 @@
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addf_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:185: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addf_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:350: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addf_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:514: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addf_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:591: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addh_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:670: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addh_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:749: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addh_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:827: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__addh_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:880: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and2_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:943: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and2_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1006: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and2_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1068: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and2_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1103: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and3_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1169: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and3_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1235: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and3_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1300: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and3_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1335: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and4_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1404: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and4_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1473: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and4_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1541: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__and4_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1576: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__antenna inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1631: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__antenna_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1663: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi21_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1742: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi21_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1821: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi21_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1899: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi21_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:1954: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi22_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2075: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi22_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2196: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi22_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2316: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi22_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2383: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi211_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2478: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi211_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2573: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi211_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2667: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi211_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2726: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi221_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:2887: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi221_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:3048: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi221_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:3208: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi221_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:3279: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi222_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:3576: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi222_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:3873: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi222_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4169: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__aoi222_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4260: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4320: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4380: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_3 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4440: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4500: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4560: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_12 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4620: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4680: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_20 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4739: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__buf_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4774: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4837: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4900: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_3 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:4963: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5026: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5089: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_12 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5152: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5214: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__bufz_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5257: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5317: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5377: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_3 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5437: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5497: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5557: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_12 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5617: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5677: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_20 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5736: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkbuf_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5771: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5831: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5891: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_3 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:5951: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6011: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6071: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_12 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6131: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6191: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_20 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6250: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__clkinv_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6285: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6393: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6501: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6609: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6617: warning: implicit definition of wire 'MGM_CLK0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6619: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6621: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6650: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:6833: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7016: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7199: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7207: warning: implicit definition of wire 'MGM_CLK0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7209: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7211: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7213: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7242: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:7634: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8026: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8418: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8426: warning: implicit definition of wire 'MGM_CLK0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8428: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8430: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8432: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8434: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8463: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8646: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:8829: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9012: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffnsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9020: warning: implicit definition of wire 'MGM_CLK0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9022: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9024: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9026: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9055: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9163: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9271: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9379: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9387: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9389: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9418: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9601: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9784: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9967: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9975: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9977: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:9979: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:10008: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:10400: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:10792: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11184: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffrsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11192: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11194: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11196: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11198: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11227: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11410: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11593: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11776: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dffsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11784: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11786: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11788: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11817: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlya_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11877: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlya_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11937: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlya_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:11996: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlya_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12031: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyb_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12091: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyb_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12151: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyb_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12210: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyb_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12245: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyc_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12305: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyc_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12365: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyc_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12424: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyc_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12459: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyd_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12519: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyd_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12579: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyd_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12638: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__dlyd_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12673: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__endcap inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12727: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__endcap_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12758: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12813: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12868: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12923: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:12978: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13033: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_32 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13088: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_64 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13142: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fill_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13173: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fillcap_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13228: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fillcap_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13283: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fillcap_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13338: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fillcap_32 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13393: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fillcap_64 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13447: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__fillcap_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13478: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__filltie inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13532: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__filltie_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13563: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__hold inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13618: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__hold_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13625: warning: implicit definition of wire 'MGM_WB_0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13654: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtn_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13795: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtn_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:13936: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtn_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14077: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtn_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14085: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14087: warning: implicit definition of wire 'IQ3'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14120: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtp_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14261: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtp_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14402: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtp_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14543: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__icgtp_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14551: warning: implicit definition of wire 'MGM_EN0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14553: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14555: warning: implicit definition of wire 'IQ2'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14584: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14644: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14704: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_3 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14764: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14824: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14884: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_12 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:14944: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15004: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_20 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15063: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__inv_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15098: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15161: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15224: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_3 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15287: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15350: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_8 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15413: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_12 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15476: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_16 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15538: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__invz_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15585: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15676: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15767: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15858: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15866: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15868: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:15897: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16044: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16191: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16338: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16346: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16348: warning: implicit definition of wire 'IQ2'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16377: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16661: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:16945: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17229: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latrsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17237: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17239: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17241: warning: implicit definition of wire 'IQ2'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17270: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17417: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17564: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17711: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__latsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17719: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17721: warning: implicit definition of wire 'IQ2'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17750: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux2_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17839: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux2_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:17928: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux2_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:18016: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux2_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:18067: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux4_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:18412: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux4_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:18757: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux4_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19101: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__mux4_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19160: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand2_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19223: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand2_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19286: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand2_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19348: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand2_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19391: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand3_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19457: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand3_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19523: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand3_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19588: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand3_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19635: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand4_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19704: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand4_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19773: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand4_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19841: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nand4_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19892: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor2_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:19955: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor2_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20018: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor2_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20080: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor2_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20123: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor3_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20189: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor3_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20255: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor3_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20320: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor3_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20367: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor4_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20436: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor4_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20505: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor4_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20573: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__nor4_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20624: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai21_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20703: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai21_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20782: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai21_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20860: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai21_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:20911: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai22_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21032: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai22_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21153: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai22_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21273: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai22_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21332: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai31_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21430: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai31_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21528: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai31_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21625: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai31_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21680: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai32_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:21849: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai32_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:22018: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai32_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:22186: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai32_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:22249: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai33_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:22498: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai33_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:22747: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai33_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:22995: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai33_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23062: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai211_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23157: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai211_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23252: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai211_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23346: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai211_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23401: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai221_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23562: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai221_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23723: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai221_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23883: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai221_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:23946: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai222_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:24243: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai222_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:24540: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai222_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:24836: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__oai222_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:24907: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or2_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:24970: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or2_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25033: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or2_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25095: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or2_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25130: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or3_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25196: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or3_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25262: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or3_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25327: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or3_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25362: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or4_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25431: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or4_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25500: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or4_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25568: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__or4_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25603: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:25986: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:26369: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:26752: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:26784: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:26786: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:26815: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:27667: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:28519: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:29371: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:29379: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:29405: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:29407: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:29436: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:31449: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:33462: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:35475: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:35483: warning: implicit definition of wire 'MGM_P0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:35485: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:35511: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:35513: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:35542: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffsnq_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:36406: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffsnq_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:37270: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffsnq_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38134: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__sdffsnq_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38142: warning: implicit definition of wire 'MGM_C0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38168: warning: implicit definition of wire 'MGM_D0'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38170: warning: implicit definition of wire 'IQ1'.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38199: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__tieh inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38254: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__tieh_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38288: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__tiel inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38343: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__tiel_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38377: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor2_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38450: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor2_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38523: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor2_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38595: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor2_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38646: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor3_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38775: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor3_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:38904: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor3_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39032: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xnor3_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39095: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor2_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39168: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor2_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39241: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor2_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39313: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor2_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39364: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor3_1 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39493: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor3_2 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39622: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor3_4 inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/gf180mcu_fd_sc_mcu7t5v0.v:39750: warning: timescale for gf180mcu_fd_sc_mcu7t5v0__xor3_func inherited from another file.
+/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/sim/phy_behavioral.v:4: ...: The inherited timescale is here.
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module tt_um_dvirdc_gf180_diff8 declared here: /Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/rtl/regions_254/attempt-001/tt_um_dvirdc_gf180_diff8.pnl.v:1

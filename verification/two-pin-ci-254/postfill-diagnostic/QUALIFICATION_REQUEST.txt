@@ -1,0 +1,52 @@
+GF180MCUD Dummy COMP electrical-qualification request — Run254
+
+Needed input
+A supported, calibrated extraction deck or field-solver process description for
+GF180MCUD, 5LM_1TM_11K, that represents Dummy COMP GDS22/4 electrically.
+A layer mapping alone is insufficient. Please provide the modeled doping,
+conductivity/substrate treatment, dielectric stack and min/nom/max variation
+coverage applicable to this fill, with supported tool/version instructions.
+
+Validation reproducer
+base.gds: 20um x1um M1 wire.
+dummy.gds: same wire plus one5um x5um actual22/4 square.
+poly_positive.gds: same footprint represented by conductive Poly2, positive control.
+long_positive.gds: doubled wire length, positive control.
+Cell name control; all dimensions and generation commands in generate_controls.py.
+The real candidate contains36 added squares,900um2 total, bbox
+(27.2,44.8)-(141.0,70.6)um. actual-fill.json records each square.
+
+Observed in pinned stack
+Magic8.3.706 imports22/4 as filldiff, explicitly calls it non-electrical,
+and returns identical wire R/C for pre/post controls in all five styles.
+OpenROADdcf36133... / OpenRCX: native tech LEF has no DummyCOMP layer;
+a synthetic MASTERSLICE preserves the square, but all three extracted
+SPEF networks remain exactly unchanged. Positive wire controls work.
+controls-summary.json and raw logs preserve these observations.
+
+Acceptance required before production promotion
+1. Prove actual22/4 geometry survives import, and its electrical effect is
+   represented by the supported model on the small controls; positive controls
+   must remain sensitive. Unchanged output from an ignored layer is not evidence.
+2. Extract the exact final candidate GDS below with documented min/nom/max R/C
+   and coupling, retaining a complete model/tool/input hash manifest.
+3. Run all nine digital RC/PVT timing corners, slew/cap, clock/reset/pulse checks,
+   and relevant analog PHY/loopback/peer/turnaround checks against those views.
+   Resolve parasitic mapping and analog/digital boundary coverage explicitly.
+4. If all gates pass, finish release docs, authorized exact-head GitHub checks,
+   and normal non-force promotion. No shuttle submission is authorized here.
+
+Preserved final candidate
+build/regions_254-candidate-01/gds/tt_um_dvirdc_gf180_diff8.gds
+SHA256592f8a3d1953992bdbf4e2e4e6728a73a7c93fd01c544cb4251d886d73b3b546
+Unfilled comparison SHA256
+3c4b1e8d94e1f7e6d3cc82aef885ef29d1972a69e47b2eb6ba39ab878d277014
+PDKrevision1689ac3f2dc763876eaf967227c7dfe831b031ae
+Dockerimage sha256:0dc868008fbb4b5b4f7f8a9bf263a3b214fddcdaf970bf8510dd6f1411f4d345
+
+Diagnostic evidence is separate
+conditional-bound.json derives a pessimistic local-model envelope and
+phy_pex_cap_stress.spice adds3.57pF to each of77 non-supply PEX nodes.
+This does not model manufactured fill, substrate coupling, stress, long-range
+fields or digital clock/data skew. It is not a waiver or post-fill signoff.
+The production GDS/netlists, archived bundle and four-pin fallback are unchanged.

@@ -1,0 +1,32 @@
+Half-duplex transient verification ff_T-40_V3.6_b1_vh3.3_offset+0mV
+.option seed=123
+.include "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice"
+.lib "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" ff
+.lib "/Users/dvirdc/Projects/gf180-phys/toolchain/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" res_ff
+.param sw_stat_global=0 sw_stat_mismatch=0
+.temp -40
+.include "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/experiments/halfduplex-phy/build/transient-pex-selfecho/input.spice"
+.include "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin/analog/access-switch/tt_asw_5v0.spice"
+vdda vdda 0 3.6
+vddb vddb 0 3.6
+vh vh 0 3.3
+vda da 0 PWL(0 3.6 4e-05 3.6 4.001e-05 0 5e-05 0 5.001e-05 3.6 6e-05 3.6 6.001e-05 0 7e-05 0 7.001e-05 3.6 8e-05 3.6 8.001e-05 0 9e-05 0 9.001e-05 0 0.0001 0 0.00010001 3.6 0.00011 3.6 0.00011001 0 0.00012 0 0.00012001 3.6 0.00013 3.6 0.00013001 3.6 0.00014 3.6 0.00014001 0 0.00015 0 0.00015001 0 0.00016 0 0.00016001 0 0.00017 0 0.00017001 0 0.00018 0 0.00018001 0 0.00019 0 0.00019001 0 0.0002 0 0.00020001 0 0.00021 0 0.00021001 0 0.00022 0 0.00022001 0 0.00023 0 0.00023001 3.6 0.00024 3.6 0.00024001 0 0.00025 0 0.00025001 3.6 0.00026 3.6 0.00026001 3.6 0.00027 3.6 0.00027001 3.6 0.00028 3.6 0.00028001 3.6 0.00029 3.6 0.00029001 3.6 0.0003 3.6 0.00030001 3.6 0.00031 3.6 0.00031001 3.6 0.00032 3.6 0.00032001 3.6 0.00033 3.6 0.00033001 3.6 0.00076 3.6 0.00076001 0 0.00078 0 0.00078001 3.6 0.0008 3.6 0.00080001 0 0.00082 0 0.00082001 3.6 0.00084 3.6 0.00084001 0 0.00086 0 0.00086001 3.6 0.0009 3.6)
+vea ea 0 PWL(0 0 2e-05 0 2.001e-05 3.6 0.00036 3.6 0.00036001 0 0.0009 0)
+vba ba 0 PWL(0 3.6 0.00077 3.6 0.00077001 0 0.00079 0 0.00079001 3.6 0.00081 3.6 0.00081001 0 0.00083 0 0.00083001 3.6 0.00085 3.6 0.00085001 0 0.00087 0 0.00087001 3.6 0.0009 3.6)
+xpa da ba ea ap an qa vdda 0 phy_pex
+* One real PHY only; its two access switches load the externally accessible pair.
+xsap 0 vdda vh vdda ap lp tt_asw_5v0
+xsan 0 vdda vh vdda an ln tt_asw_5v0
+* External carrier load, after the two access switches.
+cap lp 0 20p
+can ln 0 20p
+rleak lp ln 1meg
+cqa qa 0 5p
+.control
+set wr_vecnames
+set wr_singlescale
+tran 50n 0.0009
+wrdata wave.dat v(da) v(ea) v(ba) v(ap) v(an) v(qa) v(lp) v(ln) i(vdda) i(vddb) i(vh)
+quit
+.endc
+.end

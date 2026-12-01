@@ -1,0 +1,57 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795895694
+<< checkpaint >>
+rect -2346 -5618 2346 5618
+<< pwell >>
+rect -336 -3608 336 3608
+<< psubdiff >>
+rect -312 3512 312 3584
+rect -312 3468 -240 3512
+rect -312 -3468 -299 3468
+rect -253 -3468 -240 3468
+rect 240 3468 312 3512
+rect -312 -3512 -240 -3468
+rect 240 -3468 253 3468
+rect 299 -3468 312 3468
+rect 240 -3512 312 -3468
+rect -312 -3584 312 -3512
+<< psubdiffcont >>
+rect -299 -3468 -253 3468
+rect 253 -3468 299 3468
+<< polysilicon >>
+rect -100 3359 100 3372
+rect -100 3313 -87 3359
+rect 87 3313 100 3359
+rect -100 3250 100 3313
+rect -100 -3313 100 -3250
+rect -100 -3359 -87 -3313
+rect 87 -3359 100 -3313
+rect -100 -3372 100 -3359
+<< polycontact >>
+rect -87 3313 87 3359
+rect -87 -3359 87 -3313
+<< nhighres >>
+rect -100 -3250 100 3250
+<< metal1 >>
+rect -299 3525 299 3571
+rect -299 3468 -253 3525
+rect 253 3468 299 3525
+rect -98 3313 -87 3359
+rect 87 3313 98 3359
+rect -98 -3359 -87 -3313
+rect 87 -3359 98 -3313
+rect -299 -3525 -253 -3468
+rect 253 -3525 299 -3468
+rect -299 -3571 299 -3525
+<< labels >>
+rlabel polycontact 0 3336 0 3336 0 P
+port 1 nsew
+rlabel polycontact 0 -3336 0 -3336 0 N
+port 2 nsew
+rlabel psubdiffcont -276 0 -276 0 0 B
+port 4 nsew
+<< properties >>
+string FIXED_BBOX -276 -3548 276 3548
+<< end >>

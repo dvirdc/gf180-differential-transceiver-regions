@@ -1,0 +1,44 @@
+{
+  "name": "typical_T-40_V3.6_b1_vh3.3_offset+0mV",
+  "corner": "typical",
+  "temperature_C": -40,
+  "supply_V": 3.6,
+  "boost": 1,
+  "switch_VAPWR_V": 3.3,
+  "receiver_offset_mV": 0.0,
+  "deck_sha256": "3a4af675e3eb31f13fb1b3120cdfbee0f687189ef6123abefb9a6b218994319b",
+  "log_sha256": "6d0cac91780c853d50dc1d44003525241df98986cd1875a282c6c1e3aa5da54d",
+  "passed": true,
+  "errors": [],
+  "checked_bit_decisions": 30,
+  "local_echo_bit_decisions": 30,
+  "remote_bit_decisions": 0,
+  "active_differential_min_V": 0.2326244799999999,
+  "active_differential_max_V": 0.24060017999999994,
+  "common_mode_min_V": 1.79666537,
+  "common_mode_max_V": 1.801839395,
+  "idle_differential_min_V": 0.04789480999999984,
+  "disabled_toggle_max_diff_change_V": 0.00484441999999996,
+  "disabled_toggle_min_output_V": 3.58249427,
+  "max_total_core_current_A": 0.00368175565,
+  "settling": [
+    {
+      "endpoint": "a",
+      "event": "enable",
+      "event_s": 2e-05,
+      "last_out_of_tolerance_after_event_s": 8.834299999999808e-08,
+      "observation_end_after_event_s": 1.9e-05,
+      "passed": true
+    },
+    {
+      "endpoint": "a",
+      "event": "disable",
+      "event_s": 0.00036,
+      "last_out_of_tolerance_after_event_s": 1.776306999999957e-06,
+      "observation_end_after_event_s": 1.9e-05,
+      "passed": true
+    }
+  ],
+  "samples_sha256": "9037158b002c38447d1275698598ab7d9f9aa10beef7b8cbf1c9f070875dd0a3",
+  "wave_sha256": "b7eb585ed1dabdabd7b7a9978cdcabb9cc65b8167e1e6ecd12026bfce7035bc0"
+}

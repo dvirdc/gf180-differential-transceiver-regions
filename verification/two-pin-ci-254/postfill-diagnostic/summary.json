@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-01T02:23:24.316640+00:00",
+  "run": "regions_254",
+  "status": "POSTFILL_DIAGNOSTICS_COMPLETE_QUALIFICATION_BLOCKED",
+  "all_this_pass_jobs_finished": true,
+  "full_postfill_electrical_qualified": false,
+  "release_gate_passed": false,
+  "candidate_gds_sha256": "592f8a3d1953992bdbf4e2e4e6728a73a7c93fd01c544cb4251d886d73b3b546",
+  "original_candidate_bundle_and_four_pin_fallback_unchanged": true,
+  "prelaunch_inputs_unchanged": 51,
+  "controls": {
+    "magic_cases": 20,
+    "magic_styles": 5,
+    "rcx_attempts": 18,
+    "rc_corners": 3,
+    "native_dummy_fill_modeled_electrically": false,
+    "report": "controls-summary.json"
+  },
+  "diagnostic_envelope": {
+    "total_model_envelope_fF": 1782.9457356701946,
+    "load_pF_per_non_supply_PEX_node": 3.57,
+    "loaded_nodes_per_PHY": 77,
+    "total_added_pF_per_PHY": 274.89,
+    "qualification_claim": false,
+    "report": "conditional-bound.json"
+  },
+  "analog_stress": [
+    {
+      "topology": "two-peer",
+      "passed": true,
+      "cases": 60,
+      "checked_bit_decisions": 7200,
+      "worst_guard_settling_us": 4.415448999999959,
+      "min_active_differential_V": 0.07504032999999999,
+      "max_active_differential_V": 0.23544006000000017,
+      "summary": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-postfill-experiment-01/analog-stress/build/transient-two-peer/summary.json",
+      "summary_sha256": "08da83ff9c37811d98bf27bc596df4d0d4c9cdc7ad3c2fb72ba5db30c5465dbc"
+    },
+    {
+      "topology": "selfecho",
+      "passed": true,
+      "cases": 60,
+      "checked_bit_decisions": 1800,
+      "worst_guard_settling_us": 4.415094999999964,
+      "min_active_differential_V": 0.08558419000000006,
+      "max_active_differential_V": 0.24979810999999996,
+      "summary": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-postfill-experiment-01/analog-stress/build/transient-selfecho/summary.json",
+      "summary_sha256": "920f9cf423b182b8c1a4b0ddf51623f2414588ae1f9cfb2fb254d2f5f7064fcc"
+    }
+  ],
+  "total_stress_cases": 120,
+  "total_checked_bit_decisions": 9000,
+  "digital_STA_after_fill": {
+    "performed": false,
+    "reason": "No validated fill-aware extraction path. Existing nine-corner timing remains explicitly pre-fill."
+  },
+  "optional_full_layout_surrogate": {
+    "cap_ext_generated": true,
+    "subsequent_power_RC_stopped": true,
+    "full_netlist_conversion_returncodes": [
+      139,
+      139
+    ],
+    "used_for_conclusion": false,
+    "receipt": "surrogate-conversion-attempts.json"
+  },
+  "github": {
+    "account": "dvirdc",
+    "repository": "dvirdc/gf180-differential-transceiver-regions",
+    "visibility": "public",
+    "main_sha": "ea80171721fee65be51519bd60f6f5bb45b41446",
+    "local_sha": "ea80171721fee65be51519bd60f6f5bb45b41446",
+    "branch": "design/gf26e-2pin-error-counter-hold-254",
+    "commit_push_dispatch_or_promotion_performed": false,
+    "read_only_verified_this_pass": true
+  },
+  "blocker": "Pinned Magic treats filldiff as non-electrical; pinned OpenRCX has no calibrated Dummy COMP electrical representation. A conditional model stress is not final-GDS extraction or a conservative digital hold/skew proof.",
+  "next_step": "Obtain supported GF180MCUD fill-aware extraction deck/process model, validate it using the packaged controls, then extract exact candidate and rerun all9 timing corners plus applicable PHY tests before release checks/main promotion.",
+  "request": "QUALIFICATION_REQUEST.txt",
+  "previous_local_delivery_report": "/Users/dvirdc/Projects/gf180-phys/gf180-differential-transceiver-2pin-error-counter-hold/build/regions_254-delivery-01/summary.json"
+}

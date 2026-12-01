@@ -1,0 +1,50 @@
+{
+  "scope": "Nine extracted min/nom/max RC corners before additive Dummy COMP fill; no post-fill RC/SDF claim.",
+  "corners": [
+    {
+      "corner": "max_ff_n40C_3v60",
+      "setup_slack_ns": 513.5693899957134,
+      "hold_slack_ns": 0.03392086707532497
+    },
+    {
+      "corner": "max_ss_125C_3v00",
+      "setup_slack_ns": 487.46501548372584,
+      "hold_slack_ns": 0.9781349340677384
+    },
+    {
+      "corner": "max_tt_025C_3v30",
+      "setup_slack_ns": 505.6586048559602,
+      "hold_slack_ns": 0.31059644624261107
+    },
+    {
+      "corner": "min_ff_n40C_3v60",
+      "setup_slack_ns": 515.1660079898312,
+      "hold_slack_ns": 0.08458922690616695
+    },
+    {
+      "corner": "min_ss_125C_3v00",
+      "setup_slack_ns": 492.578820119329,
+      "hold_slack_ns": 1.1213972290386833
+    },
+    {
+      "corner": "min_tt_025C_3v30",
+      "setup_slack_ns": 508.35491566246066,
+      "hold_slack_ns": 0.38783821696400844
+    },
+    {
+      "corner": "nom_ff_n40C_3v60",
+      "setup_slack_ns": 514.4626843483751,
+      "hold_slack_ns": 0.06243095106480938
+    },
+    {
+      "corner": "nom_ss_125C_3v00",
+      "setup_slack_ns": 490.33782511078084,
+      "hold_slack_ns": 1.0599610378320719
+    },
+    {
+      "corner": "nom_tt_025C_3v30",
+      "setup_slack_ns": 507.17893897980935,
+      "hold_slack_ns": 0.3546829597081179
+    }
+  ]
+}

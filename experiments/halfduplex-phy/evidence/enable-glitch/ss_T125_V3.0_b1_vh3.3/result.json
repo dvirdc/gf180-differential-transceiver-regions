@@ -1,0 +1,111 @@
+{
+  "case": "ss_T125_V3.0_b1_vh3.3",
+  "source_pex_sha256": "46d69751fefc73f73bed85e63a1c8e0bc0d0a5db5eda4157e9bc880fad86db43",
+  "receivers": {
+    "a": {
+      "minimum_output_fraction_VDD": 0.002497499696666667,
+      "last_below_0p8_after_enable_s": 1.971240999999991e-07,
+      "below_0p5_span_s": 1.337999999999976e-07,
+      "clock_phase_probes": 32,
+      "clock_phases_that_can_sample_low": [
+        {
+          "phase_of_clock": 0.125,
+          "sampled_low_times_s": [
+            2.0078125000000002e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.15625,
+          "sampled_low_times_s": [
+            2.009765625e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.1875,
+          "sampled_low_times_s": [
+            2.01171875e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.21875,
+          "sampled_low_times_s": [
+            2.0136718750000003e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.25,
+          "sampled_low_times_s": [
+            2.0156250000000002e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.28125,
+          "sampled_low_times_s": [
+            2.017578125e-05
+          ]
+        }
+      ],
+      "no_sampled_false_start_for_any_probe": false,
+      "settled_high_before_first_guard_bit": true
+    },
+    "b": {
+      "minimum_output_fraction_VDD": 0.0024665862066666666,
+      "last_below_0p8_after_enable_s": 2.0060009999999765e-07,
+      "below_0p5_span_s": 1.324825000000003e-07,
+      "clock_phase_probes": 32,
+      "clock_phases_that_can_sample_low": [
+        {
+          "phase_of_clock": 0.125,
+          "sampled_low_times_s": [
+            2.0078125000000002e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.15625,
+          "sampled_low_times_s": [
+            2.009765625e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.1875,
+          "sampled_low_times_s": [
+            2.01171875e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.21875,
+          "sampled_low_times_s": [
+            2.0136718750000003e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.25,
+          "sampled_low_times_s": [
+            2.0156250000000002e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.28125,
+          "sampled_low_times_s": [
+            2.017578125e-05
+          ]
+        },
+        {
+          "phase_of_clock": 0.3125,
+          "sampled_low_times_s": [
+            2.01953125e-05
+          ]
+        }
+      ],
+      "no_sampled_false_start_for_any_probe": false,
+      "settled_high_before_first_guard_bit": true
+    }
+  },
+  "all_receivers_avoid_false_start_phase_probe": false,
+  "settled_high_before_first_guard_bit": true,
+  "files_sha256": {
+    "test.spice": "26258450cbce6371a25f16ab6855469c333ab132bf8e0884a0b586d30d2de295",
+    "ngspice.log": "4df8b5eb69079deb04051f06c5f832f69e9127c4f5c8653af3a0bf722cb82bf5"
+  },
+  "wave_sha256": "f6eeb887b47ce7fe70095ca1f80d5c92db10c4e5ab9b819c40f86d14fe4855cf"
+}

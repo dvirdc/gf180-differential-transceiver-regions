@@ -1,0 +1,82 @@
+{
+  "pdk_revision": "1689ac3f2dc763876eaf967227c7dfe831b031ae",
+  "technology_sha256": {
+    "libs.tech/magic/gf180mcuD.tech": "3393fd8c487b80926d0a0235694a3523df8a8d88614c773b814a02d8f2070a25",
+    "libs.tech/magic/gf180mcuD-GDS.tech": "e62d657d57fd328e1f7a7de55b9caba90b84e98a8c981a2ade87302725702b2f",
+    "libs.tech/netgen/gf180mcuD_setup.tcl": "eb6217e33acb2c81680351745bc184a2ee37b31a25d37f4dce423f61ba466fe4"
+  },
+  "cells": {
+    "nfet_03v3_w4_l0p28": {
+      "type": "nfet_03v3",
+      "w_um": 4,
+      "l_um": 0.28,
+      "mag_sha256": "8ea2ae9bda531a078d1b85620c0f5baea5c4e1a54dde2e15a75f811bfb88dd8f",
+      "gds_sha256": "fd2439ae8106c3b199c4a7b955eae37b85b82d6d33441f87e2f8023bfe77769f"
+    },
+    "pfet_03v3_w10_l0p28": {
+      "type": "pfet_03v3",
+      "w_um": 10,
+      "l_um": 0.28,
+      "mag_sha256": "0b1bf8ad20ffd332fb993d2cb110dfe381383260dfb1d13ea4165baf27f14300",
+      "gds_sha256": "f9891a31eb60e87ce0ebef783819405a4743f451998ef09c2ce3879303bd37ab"
+    },
+    "nfet_03v3_w12_l0p28": {
+      "type": "nfet_03v3",
+      "w_um": 12,
+      "l_um": 0.28,
+      "mag_sha256": "575f59a9bb474308623560e102882d1d75740c21dc29fe6f7bcc797041fc23d1",
+      "gds_sha256": "8c5268bb08e6bd33b094e8a886bc08cc7aa65265028276d9977af8c7f988330b"
+    },
+    "pfet_03v3_w24_l0p28": {
+      "type": "pfet_03v3",
+      "w_um": 24,
+      "l_um": 0.28,
+      "mag_sha256": "bd98a13684d64d92625ffffb3c65cb4c69566f7da02beda07ab2f131a2d8defe",
+      "gds_sha256": "332784072ac85e355c46e30d6405a17d0fec038a36818734df3e1336884308e4"
+    },
+    "nfet_03v3_w24_l1": {
+      "type": "nfet_03v3",
+      "w_um": 24,
+      "l_um": 1,
+      "mag_sha256": "70df93d24f51ac8005c3d7a76a995e6c06bbe01cf45ba47fbedde9b2db49c9c0",
+      "gds_sha256": "f46ab5367eb763fef4d9378343a90c031ea8dfe7b01c931710da88c848118b4c"
+    },
+    "pfet_03v3_w12_l1": {
+      "type": "pfet_03v3",
+      "w_um": 12,
+      "l_um": 1,
+      "mag_sha256": "0ef0eaca212907dc27fa79d3a55dbfeb9b72c00585deb10bf25e215b163e0fa7",
+      "gds_sha256": "40f534374cdb1114847acf9cd24b93daa12078a9298e92ea71941193265e8692"
+    },
+    "ppolyf_u_1k_w1_l32": {
+      "type": "ppolyf_u_1k",
+      "w_um": 1,
+      "l_um": 32,
+      "mag_sha256": "fef2447bd532fcab55c3433513b108333b90b1a335daf947b56d678b4269cb1d",
+      "gds_sha256": "514032cbcd3a6b7e767993ed6fcc66ee80b1733d729af0b938a80d634dfea38c"
+    },
+    "ppolyf_u_1k_w1_l20": {
+      "type": "ppolyf_u_1k",
+      "w_um": 1,
+      "l_um": 20,
+      "mag_sha256": "d3f9b8d687577de08371da4619f188cae0939b74d07d0bd89f139f542d53907a",
+      "gds_sha256": "0e195a8c1fc5a1be94a7d6b8e7833ded86b3e920cc2be16cef84f16b26d63a37"
+    },
+    "ppolyf_u_1k_w1_l1": {
+      "type": "ppolyf_u_1k",
+      "w_um": 1,
+      "l_um": 1,
+      "mag_sha256": "ee431ce17927bba90b58cc4a2d2d1a72033ca8423316aa7046d45b94d5ad76d1",
+      "gds_sha256": "0a195c07355f98d6dc6f50a635acb341b57db5841ac8754d5df9470d2f68a2dd"
+    },
+    "ppolyf_u_1k_w1_l33": {
+      "type": "ppolyf_u_1k",
+      "w_um": 1,
+      "l_um": 33,
+      "mag_sha256": "b475cecf370e9320a70332677996c447c7f3a68e45d7f50ff0fac3fda9db33a9",
+      "gds_sha256": "e963403c6118f8b10e0f67b1ca13d444a07de8af602f13eab9e25932afbc0ca3"
+    }
+  },
+  "drc_errors": 0,
+  "scope": "Primitive cells freshly generated under the GF26e pinned PDK; not a connected macro qualification."
+}
