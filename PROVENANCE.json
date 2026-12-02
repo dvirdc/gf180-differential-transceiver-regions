@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "status": "TWO_PIN_CI_CANDIDATE_LOCAL_CHECKS_PASSED_POSTFILL_UNQUALIFIED",
+  "status": "TWO_PIN_MAIN_SUBMISSION_LOCAL_CHECKS_PASSED_POSTFILL_UNQUALIFIED",
   "bundle_only": false,
   "target": "ttgf26e",
   "pdk_revision": "1689ac3f2dc763876eaf967227c7dfe831b031ae",
@@ -19,12 +19,12 @@
     ".github/workflows/gds.yaml": "87962c67d3909b302526f58f0fb561d3622f38670c403f7122c84ed60b0ef0ec",
     ".github/workflows/rtl.yaml": "e6137c7dcdc22778024c428574cbfbd3150355ea3179c411068c6676dc77c644",
     ".gitignore": "5ccccf5c9d0c123ed2ca344b6cd4f0f2b016ba9183b36baca0fa1c1a69a6b2c5",
-    "COMPACT_EXPERIMENT.md": "2ed1e5960c17e5fc6602c3790d70536355ff7ea708cdbb55f9907c830d27d904",
+    "COMPACT_EXPERIMENT.md": "fea68399d6d62e77e6970bf34edcc79d0321dc5e60f74a8644c99d59c407826e",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "PORT_STATUS.md": "12bd5e4121564a433378a40e54e0bb56da01dd957163505c3653abf1213ea63d",
-    "README.md": "94bd4af7e2fb9c2e961c714512851cc6001cd3c202f9d4706d4e1fca313e5bbf",
+    "PORT_STATUS.md": "f7e6819f869cf5fd17db9d73d394b85e134212afdecdeff95d369e70167806cb",
+    "README.md": "408aef53e3a8f1a853098fbe41dbe503bbfd295f55f5aca2b1b3ed6c9b4ce6a9",
     "REGISTERS.md": "348b63bfde15d4b4690416b29a2cc03b5f0b2caeb88395926a436021f771a1ac",
-    "analog/FILL.md": "cfce972ef94a79d13be5582a1c76bafd4ba2c22e995cc84fc982a7b4f3766bf8",
+    "analog/FILL.md": "ea3b00971f14822e523d27b748330d92a48bedbd3a8b044471de4d1109b78c77",
     "analog/README.md": "1c4e719c9c3797ddfc9390d0e62864c2cf2e8ca41bcad89bffdd0b5debc2f698",
     "analog/access-switch/SOURCE.json": "fb4d010b4ba49378fa162b50a3983507fb93541e6a58199d55b20bb5469f90a3",
     "analog/access-switch/tt_asw_5v0.gds": "d3691b3e58f9d49cba32c09cf5749f336a20832c77fcb3d373edcdb35cf4f4ef",
@@ -45,10 +45,10 @@
     "analog/layout/magic/ppolyf_u_1k_w1_l32.mag": "fef2447bd532fcab55c3433513b108333b90b1a335daf947b56d678b4269cb1d",
     "analog/layout/magic/ppolyf_u_1k_w1_l33.mag": "b475cecf370e9320a70332677996c447c7f3a68e45d7f50ff0fac3fda9db33a9",
     "analog/phy.spice": "2f9ba3236639287334e1fde48fd77d0c0bc347a5f36712737644b51ef632a01a",
-    "analog/provenance.json": "b71381fd47f917757501b92be70088833d4005d564328fc97bfdde584f060015",
+    "analog/provenance.json": "0434795ae48b6019c8254986ee777d73357f1d526f33af085dabe94c666f772c",
     "docs/REGIONS.md": "659a522930f911d66f4d01122e2c67b475c4a152f9087f5a98b864a7d037f3f8",
-    "docs/TARGET.md": "0e87a5fe4d47421f0b864dd85e2aa42287efe05faab2a87f814c195f763fde43",
-    "docs/VERIFICATION.md": "dbff36d01ab6f4fdd4f223e10dcde16e35ec21722349eb636ec2b823adfd442f",
+    "docs/TARGET.md": "970886388c58474860c25380132f4de572de27f61e22e59a1f6868a04845083f",
+    "docs/VERIFICATION.md": "b271c410a503542f113cd1ed6765ca059e51fbebd5afb32a9188b105e431a690",
     "docs/gds-1x2.png": "568947045d8ecc1ac56076edfab83b0ad9d73b73c217650014c34f83b9966e19",
     "docs/gds-regions-1x2-annotated-screen.png": "aad40a3b50c16392df16b9c6f1267f8e80dd42de9265db3c252a9d53327bcb31",
     "docs/gds-regions-1x2-annotated.png": "0b843605b51c52e04a4b9cc872341e3adbe3113cf4762c9edc1ba9e6f51e0d31",
@@ -56,7 +56,7 @@
     "docs/gds-regions-1x2.png": "aca82e0ddc8fcdb045e481ad8491bedc6070b71c1e47b210c21824633850e99e",
     "docs/gds-regions-2x2-annotated.png": "014633c10850fb0d64343ee4f039a825ccd17e5892bd72b4397ea73dbb84cc3c",
     "docs/gds-regions-2x2.png": "ab6e71664d3d8ec693a4478ff70f15841eb732e4b475fd6772efa15438fefe52",
-    "docs/info.md": "59e3eeb8cb57c02f9455ffdfac10f1817af1906a30d0c92e78389661c4d2e3f2",
+    "docs/info.md": "09223336b6df78c11564429b45148293bfbea902a34695ae183238330aa70e1d",
     "experiments/compact-logic/README.md": "bcc7de2494531c710b48baecbe047e85a998baac7b173aa87b105b2c89ef2ab6",
     "experiments/compact-logic/SHA256.json": "8dc031380bb3fa04356b91d4617a58896fb21f49f37bff16f37061a99c523ea6",
     "experiments/compact-logic/balanced-clockgate/README.md": "7a753d6d283cbb3a181a23c88358dd685ee3421a201ea5de9fcc837cd29a33fd",
@@ -5188,7 +5188,7 @@
     "tools/Dockerfile": "e26e6770b4bf45560f0bd4404272707e7780360ffacb600197858e51d522b4a3",
     "tools/GF26E_PDK.json": "6fcd2ebe9a3a90e80d563cad9f64bb1ca817c966f3642286fd47160cf41afc54",
     "tools/LIBRELANE_PROVENANCE.json": "13b141e674f19aafcdc8fe2acfa0451668467c282a8beaa6fc92e3279555f1c0",
-    "tools/README.md": "ae10c33c27963a8798fd85d1bb7c0a1d9de7619f439193eb85196ff9e9db26fe",
+    "tools/README.md": "1393ea6e0ddff693cd1171364a9c5addb889a14733ee7a2885a4fe4e35f0edef",
     "tools/audit_compact_density.py": "ebab566376cb852b574aefe7830860b0ecd237a91b4657c6074050f39d47bad0",
     "tools/audit_regions.py": "de0f7a6df06d6bf73da69a724c13f676ac387dc807ebf898f84b2ae3fbe04115",
     "tools/boundary_intervals.py": "d28b9617096d89f7d2ab95ef86a7fdad2b19d084dcbc9a9d542814f4b1e9eb00",
@@ -5445,11 +5445,23 @@
     "tools/verify_digital_tap_coverage.py": "b83a5b0d43d40153f7ba142bc372586160539ebd1c5c2bd62c061809dbd267fe"
   },
   "full_postfill_electrical_qualified": false,
-  "main_promotion": false,
+  "main_promotion": true,
   "limitations": [
     "Timing is based on extraction before additive Dummy COMP fill.",
     "Diagnostic load sensitivity is not post-fill extraction.",
     "GitHub results must be verified at the exact candidate commit.",
     "Shuttle integration and silicon characterization remain separate."
-  ]
+  ],
+  "promotion": {
+    "default_branch": "main",
+    "source_candidate_commit": "f8d8bb7e4f74cfc300e826377d1e4b01cac60b3a",
+    "previous_main_commit": "ea80171721fee65be51519bd60f6f5bb45b41446",
+    "changes_since_source_candidate": "Release documentation and provenance only; all five root artifacts unchanged.",
+    "source_candidate_actions": {
+      "gds_precheck": 46585403086,
+      "docs": 46585406000,
+      "rtl": 46585409799
+    },
+    "submission_commit_actions": "Verify all three push-triggered workflows at the exact main commit."
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "status": "TWO_PIN_CI_CANDIDATE",
+  "status": "TWO_PIN_SUBMISSION_BRANCH",
   "source": "experiments/halfduplex-phy",
   "canonical_sha256": {
     "analog/layout/gf180_diff_phy.pex.spice": "46d69751fefc73f73bed85e63a1c8e0bc0d0a5db5eda4157e9bc880fad86db43",

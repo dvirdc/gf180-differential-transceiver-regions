@@ -1,4 +1,4 @@
-> CI candidate notice: this branch selects the two-pin Run254 layout. Older release/rebuild descriptions below are historical; use README.md, docs/info.md and docs/VERIFICATION.md for current candidate identity and limitations.
+> Current submission-branch notice: main selects the two-pin Run254 layout. Older release/rebuild descriptions below are historical; use README.md, docs/info.md and docs/VERIFICATION.md for current candidate identity and limitations.
 
 # Integrated wrapper dummy COMP fill
 

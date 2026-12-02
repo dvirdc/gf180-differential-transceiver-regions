@@ -12,7 +12,7 @@ PASS requires DONE, the nonzero target count exactly reached, and no FAIL or OVE
 
 Seven digital placement regions retain SPI/configuration/timing, TX, RX, BIST/comparison, live counters, snapshot/readback and clock/reset support. They are one routed circuit, with shared interconnect and power. The source mapping contains 599 flip-flops and 16 native clock gates.
 
-The selected candidate is regions_254. Digital placement utilization is 90.6089%. Its exact filled GDS passes full transistor/resistor LVS and all 12 official GF26e prechecks locally. The 100-case RTL/host suite, 85 mapped cases, and 85 cases in each routed simulation mode pass. Nine routed timing corners pass before additive dummy-COMP fill; worst hold slack is +0.033920867 ns. Full post-fill electrical qualification remains unresolved. This is a CI candidate branch; inspect the Actions results at its exact commit.
+The selected candidate is regions_254. Digital placement utilization is 90.6089%. Its exact filled GDS passes full transistor/resistor LVS and all 12 official GF26e prechecks locally. The 100-case RTL/host suite, 85 mapped cases, and 85 cases in each routed simulation mode pass. Nine routed timing corners pass before additive dummy-COMP fill; worst hold slack is +0.033920867 ns. Full post-fill electrical qualification remains unresolved. The default submission branch, main, selects this two-pin layout; inspect the Actions results at its exact submission commit.
 
 ![Two-pin 1x2 regional layout](gds-regions-1x2-annotated.png)
 
